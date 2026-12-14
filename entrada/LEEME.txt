@@ -1,0 +1,7 @@
+Aquí van los anuncios tal como llegan, una carpeta por anuncio:
+  entrada/2026-12-14-<referencia>/texto.txt        texto de la página (Claude in Chrome o copiar y pegar)
+  entrada/2026-12-14-<referencia>/fotos_urls.txt   URLs de las fotos, una por línea
+  entrada/2026-12-14-<referencia>/*.html           página guardada (Guardar como > Página web completa)
+  entrada/2026-12-14-<referencia>/*.png            capturas
+Luego: ./pisos analiza entrada/2026-12-14-<referencia> --url <enlace>
+Esta carpeta no se sube a git (solo este archivo).

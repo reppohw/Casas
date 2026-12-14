@@ -1,0 +1,73 @@
+{
+  "id": "santa-maria-de-la-cabeza-4",
+  "nombre": "Paseo Sta. Mª de la Cabeza, 4º (Acacias)",
+  "url": null,
+  "creado": "2026-12-14T12:18:35",
+  "anuncio": {
+    "titulo": null,
+    "tipo": "piso",
+    "direccion": "Paseo de Santa María de la Cabeza",
+    "calle": "SANTA MARIA DE LA CABEZA",
+    "numero": null,
+    "barrio": "Acacias",
+    "distrito": "Arganzuela",
+    "precio": 549000,
+    "m2_construidos": 114,
+    "m2_utiles": null,
+    "habitaciones": 3,
+    "banos": 1,
+    "planta": 4,
+    "planta_texto": "Planta 4ª exterior",
+    "exterior": true,
+    "ascensor": true,
+    "anio": 1957,
+    "estado": "buen estado (reformado)",
+    "calefaccion": "central",
+    "aire": "solo en el salón",
+    "trastero": true,
+    "garaje": null,
+    "orientacion": null,
+    "terraza": null,
+    "conserje": null,
+    "cert_consumo_letra": null,
+    "cert_consumo": null,
+    "cert_emisiones_letra": null,
+    "cert_emisiones": null,
+    "descripcion": null,
+    "anunciante": null,
+    "tipo_anunciante": null,
+    "referencia": null,
+    "fecha": null,
+    "fecha_texto": null,
+    "precio_anterior": null,
+    "bajada_texto": null,
+    "sigla": "PS"
+  },
+  "historial_precio": [
+    {
+      "fecha": "2026-11-01",
+      "precio": 549000
+    }
+  ],
+  "manual": {
+    "comunidad_mes": 120,
+    "comunidad_incluye_calefaccion": true,
+    "ibi_anual": null,
+    "portal": null,
+    "ruido": null,
+    "derramas": null,
+    "ite_iee": null,
+    "sol_dic": null,
+    "sol_mar": null,
+    "sol_jun": null,
+    "notas": "Calefacción central sin repartidores de consumo. Recogida de basura en la puerta. Falta el número del portal para el Catastro."
+  },
+  "catastro": {},
+  "reforma": null,
+  "fotos": [],
+  "plano_original": "plano/plano.jpg",
+  "fuentes": {
+    "anuncio": "BRIEF.md (piso de prueba)"
+  },
+  "actualizado": "2026-12-14T12:18:35"
+}

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<consulta_coordenadas xmlns="http://www.catastro.meh.es/"><control><cucoor>1</cucoor><cuerr>0</cuerr></control>
+<coordenadas><coord><pc><pc1>0824111</pc1><pc2>VK4702D</pc2></pc><geo><xcen>-3.698123</xcen><ycen>40.398456</ycen><srs>EPSG:4326</srs></geo><ldt>CL TORRES MIRANDA 2 MADRID</ldt></coord></coordenadas></consulta_coordenadas>

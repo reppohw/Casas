@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<consulta_dnp xmlns="http://www.catastro.meh.es/">
+<control><cudnp>2</cudnp></control>
+<lrcdnp>
+<rcdnp><rc><pc1>1234501</pc1><pc2>VK4713S</pc2><car>0010</car><cc1>A</cc1><cc2>B</cc2></rc>
+<dt><loine><cp>28</cp><cm>79</cm></loine><locs><lous><lourb><dir><cv>1</cv><tv>CL</tv><nv>BATALLA DEL SALADO</nv><pnp>37</pnp></dir><loint><es>1</es><pt>03</pt><pu>A</pu></loint><dp>28045</dp></lourb></lous></locs></dt></rcdnp>
+<rcdnp><rc><pc1>1234501</pc1><pc2>VK4713S</pc2><car>0012</car><cc1>C</cc1><cc2>D</cc2></rc>
+<dt><loine><cp>28</cp><cm>79</cm></loine><locs><lous><lourb><dir><cv>1</cv><tv>CL</tv><nv>BATALLA DEL SALADO</nv><pnp>37</pnp></dir><loint><es>1</es><pt>03</pt><pu>B</pu></loint><dp>28045</dp></lourb></lous></locs></dt></rcdnp>
+</lrcdnp></consulta_dnp>

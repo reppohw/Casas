@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Lanzador: ./pisos <orden> ...   (usa el entorno .venv si existe)
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+PY="$DIR/.venv/bin/python3"
+[ -x "$PY" ] || PY="python3"
+PYTHONPATH="$DIR${PYTHONPATH:+:$PYTHONPATH}" exec "$PY" -m pisoslib "$@"

@@ -1,0 +1,91 @@
+{
+  "id": "torres-miranda-2-8d",
+  "nombre": "Torres Miranda 2, 8ºD (Acacias)",
+  "url": null,
+  "creado": "2026-12-14T12:18:35",
+  "anuncio": {
+    "titulo": null,
+    "tipo": "piso",
+    "direccion": "Calle de Torres Miranda, 2",
+    "calle": "TORRES MIRANDA",
+    "numero": "2",
+    "barrio": "Acacias",
+    "distrito": "Arganzuela",
+    "precio": 545000,
+    "m2_construidos": 110,
+    "m2_utiles": null,
+    "habitaciones": 3,
+    "banos": 1,
+    "planta": 8,
+    "planta_texto": "Planta 8ª interior",
+    "exterior": false,
+    "ascensor": null,
+    "anio": 1965,
+    "estado": null,
+    "calefaccion": null,
+    "aire": null,
+    "trastero": null,
+    "garaje": null,
+    "orientacion": "este (95°)",
+    "terraza": null,
+    "conserje": null,
+    "cert_consumo_letra": null,
+    "cert_consumo": null,
+    "cert_emisiones_letra": null,
+    "cert_emisiones": null,
+    "descripcion": null,
+    "anunciante": null,
+    "tipo_anunciante": null,
+    "referencia": null,
+    "fecha": null,
+    "fecha_texto": null,
+    "precio_anterior": null,
+    "bajada_texto": null,
+    "sigla": "CL"
+  },
+  "historial_precio": [
+    {
+      "fecha": "2026-11-01",
+      "precio": 545000
+    }
+  ],
+  "manual": {
+    "comunidad_mes": null,
+    "comunidad_incluye_calefaccion": null,
+    "ibi_anual": null,
+    "portal": null,
+    "ruido": null,
+    "derramas": null,
+    "ite_iee": null,
+    "sol_dic": null,
+    "sol_mar": null,
+    "sol_jun": null,
+    "notas": "Sin sol directo en invierno salvo Hab. 1. Cocina de 1,71 m de ancho. Plano PDF vectorial."
+  },
+  "catastro": {
+    "consultado": "(de un análisis anterior)",
+    "inmueble": {
+      "rc": "0824111VK4702D0043KR",
+      "uso": "Residencial",
+      "superficie": 110,
+      "superficie_vivienda": 99,
+      "superficie_comunes": 11,
+      "cuota": 1.53,
+      "anio": 1965,
+      "planta": "08",
+      "puerta": "D"
+    },
+    "edificio": {
+      "plantas_max": 10,
+      "nota": "planta baja + 9 alturas"
+    },
+    "seguro": true
+  },
+  "reforma": null,
+  "fotos": [],
+  "plano_original": null,
+  "fuentes": {
+    "anuncio": "BRIEF.md (piso de prueba)"
+  },
+  "actualizado": "2026-12-14T12:18:35"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "batalla-del-salado-37-3",
+  "nombre": "Batalla del Salado 37, 3º (Delicias)",
+  "url": null,
+  "creado": "2026-12-14T12:18:35",
+  "anuncio": {
+    "titulo": null,
+    "tipo": "piso",
+    "direccion": "Calle de la Batalla del Salado, 37",
+    "calle": "BATALLA DEL SALADO",
+    "numero": "37",
+    "barrio": "Delicias",
+    "distrito": "Arganzuela",
+    "precio": 585000,
+    "m2_construidos": 112,
+    "m2_utiles": null,
+    "habitaciones": null,
+    "banos": null,
+    "planta": 3,
+    "planta_texto": "Planta 3ª exterior",
+    "exterior": true,
+    "ascensor": null,
+    "anio": 1971,
+    "estado": "para reformar",
+    "calefaccion": "central",
+    "aire": null,
+    "trastero": null,
+    "garaje": null,
+    "orientacion": null,
+    "terraza": null,
+    "conserje": true,
+    "cert_consumo_letra": null,
+    "cert_consumo": null,
+    "cert_emisiones_letra": null,
+    "cert_emisiones": null,
+    "descripcion": null,
+    "anunciante": null,
+    "tipo_anunciante": null,
+    "referencia": null,
+    "fecha": null,
+    "fecha_texto": null,
+    "precio_anterior": null,
+    "bajada_texto": null,
+    "sigla": "CL"
+  },
+  "historial_precio": [
+    {
+      "fecha": "2026-11-01",
+      "precio": 585000
+    }
+  ],
+  "manual": {
+    "comunidad_mes": null,
+    "comunidad_incluye_calefaccion": null,
+    "ibi_anual": null,
+    "portal": null,
+    "ruido": null,
+    "derramas": null,
+    "ite_iee": null,
+    "sol_dic": null,
+    "sol_mar": null,
+    "sol_jun": null,
+    "notas": "Conserje. Ventanas de aluminio antiguas. Calefacción central."
+  },
+  "catastro": {
+    "consultado": "(de un análisis anterior)",
+    "inmueble": {
+      "superficie": 112,
+      "superficie_vivienda": 103,
+      "superficie_comunes": 9,
+      "anio": 1971,
+      "planta": "03"
+    },
+    "seguro": false,
+    "nota": "Encajan por superficie el 3ºA y el 3ºC. Confírmalo en la visita y fija la puerta con: ./pisos catastro batalla --puerta A"
+  },
+  "reforma": [
+    {
+      "concepto": "Reforma integral",
+      "cantidad": "=m2util",
+      "unidad": "m²",
+      "precio": "RefIntegral"
+    },
+    {
+      "concepto": "Ventanas nuevas (aluminio antiguo)",
+      "cantidad": 7,
+      "unidad": "ud",
+      "precio": "VentanaUd"
+    }
+  ],
+  "fotos": [],
+  "plano_original": null,
+  "fuentes": {
+    "anuncio": "BRIEF.md (piso de prueba)"
+  },
+  "actualizado": "2026-12-14T12:18:35"
+}

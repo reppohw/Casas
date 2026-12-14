@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+~$*.xlsx
+datos/.excel_generado
+datos/*/plano.anterior.json
+entrega/
+entrada/*
+!entrada/LEEME.txt

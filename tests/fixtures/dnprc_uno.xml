@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<consulta_dnp xmlns="http://www.catastro.meh.es/">
+<control><cudnp>1</cudnp><cucons>2</cucons><cucul>0</cucul></control>
+<bico><bi><idbi><cn>UR</cn><rc><pc1>0824111</pc1><pc2>VK4702D</pc2><car>0043</car><cc1>K</cc1><cc2>R</cc2></rc></idbi>
+<dt><loine><cp>28</cp><cm>79</cm></loine><locs><lous><lourb><dir><cv>1</cv><tv>CL</tv><nv>TORRES MIRANDA</nv><pnp>2</pnp></dir><loint><es>1</es><pt>08</pt><pu>D</pu></loint><dp>28045</dp></lourb></lous></locs></dt>
+<ldt>CL TORRES MIRANDA 2 Es:1 Pl:08 Pt:D 28045 MADRID (MADRID)</ldt>
+<debi><luso>Residencial</luso><sfc>110</sfc><cpt>1,530000</cpt><ant>1965</ant></debi></bi>
+<lcons><cons><lcd>VIVIENDA</lcd><dt><lourb><loint><es>1</es><pt>08</pt><pu>D</pu></loint></lourb></dt><dfcons><stl>99</stl></dfcons></cons>
+<cons><lcd>ELEMENTOS COMUNES</lcd><dfcons><stl>11</stl></dfcons></cons></lcons></bico></consulta_dnp>

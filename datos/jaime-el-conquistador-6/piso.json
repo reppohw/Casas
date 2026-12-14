@@ -1,0 +1,73 @@
+{
+  "id": "jaime-el-conquistador-6",
+  "nombre": "Jaime el Conquistador, 6º (Chopera)",
+  "url": null,
+  "creado": "2026-12-14T12:18:35",
+  "anuncio": {
+    "titulo": null,
+    "tipo": "piso",
+    "direccion": "Calle de Jaime el Conquistador",
+    "calle": "JAIME EL CONQUISTADOR",
+    "numero": null,
+    "barrio": "Chopera",
+    "distrito": "Arganzuela",
+    "precio": 545000,
+    "m2_construidos": 86,
+    "m2_utiles": null,
+    "habitaciones": 3,
+    "banos": 2,
+    "planta": 6,
+    "planta_texto": "Planta 6ª exterior",
+    "exterior": true,
+    "ascensor": null,
+    "anio": 1939,
+    "estado": "buen estado (reformado)",
+    "calefaccion": null,
+    "aire": "por conductos",
+    "trastero": null,
+    "garaje": null,
+    "orientacion": "oeste",
+    "terraza": null,
+    "conserje": null,
+    "cert_consumo_letra": null,
+    "cert_consumo": null,
+    "cert_emisiones_letra": null,
+    "cert_emisiones": null,
+    "descripcion": null,
+    "anunciante": null,
+    "tipo_anunciante": null,
+    "referencia": null,
+    "fecha": null,
+    "fecha_texto": null,
+    "precio_anterior": null,
+    "bajada_texto": null,
+    "sigla": "CL"
+  },
+  "historial_precio": [
+    {
+      "fecha": "2026-11-01",
+      "precio": 545000
+    }
+  ],
+  "manual": {
+    "comunidad_mes": null,
+    "comunidad_incluye_calefaccion": null,
+    "ibi_anual": null,
+    "portal": null,
+    "ruido": null,
+    "derramas": null,
+    "ite_iee": null,
+    "sol_dic": null,
+    "sol_mar": null,
+    "sol_jun": null,
+    "notas": "Reformado. Aire por conductos. Falta el número del portal para el Catastro."
+  },
+  "catastro": {},
+  "reforma": null,
+  "fotos": [],
+  "plano_original": null,
+  "fuentes": {
+    "anuncio": "BRIEF.md (piso de prueba)"
+  },
+  "actualizado": "2026-12-14T12:18:35"
+}

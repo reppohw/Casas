@@ -87,6 +87,8 @@ def cargar(pid: str) -> dict:
     p.setdefault("fotos", [])
     p.setdefault("fuentes", {})
     p.setdefault("reforma", None)
+    for sub in ("anuncio", "fotos", "plano", "catastro"):
+        (carpeta(pid) / sub).mkdir(parents=True, exist_ok=True)
     return p
 
 

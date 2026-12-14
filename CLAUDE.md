@@ -8,6 +8,20 @@ Versión actual: **v1** (anuncio, Catastro, Excel y editor de planos).
 **v2 (pendiente):** sol por ventana (OSM + NOAA), extracción automática de muros del PDF o de
 la imagen, encaje del plano en la huella del Catastro. No las implementes sin que te lo pidan.
 
+## Desde cualquier dispositivo (móvil, otros ordenadores, la nube)
+
+GitHub es la copia buena y el enlace del informe es lo que el usuario mira:
+- **Informe publicado:** artefacto «Comparativa de pisos», slug `fad8522d-6d76-4f42-ac0a-5d62c709a2e3`
+  (https://claude.ai/artifact/XyaHHxoF1hFkNVTGqBq19t). Republícalo siempre ahí, nunca crees otro.
+- **Al empezar:** `git pull` de la rama `claude/determined-feynman-dd6hh6` (otro dispositivo puede
+  haber añadido pisos).
+- **Al terminar cualquier cambio:** `python3 -m pytest -q`, commit y push a esa rama, y republica
+  `informe.html` en el artefacto de arriba (publish_files con slug y base_version). Dile al usuario
+  que recargue el enlace.
+- **Sin Claude in Chrome** (sesión en la nube, móvil): no intentes abrir Idealista. Pide capturas
+  o el texto copiado del anuncio, transcríbelo a `entrada/<…>/texto.txt` y sigue el flujo desde el
+  paso 2 con `--url`. Las fotos de las capturas sirven de plano (`--plano ruta.png`).
+
 ## Flujo «analiza <url>»
 
 1. **Leer el anuncio, de uno en uno, con Claude in Chrome y la sesión del usuario.**
@@ -37,6 +51,7 @@ la imagen, encaje del plano en la huella del Catastro. No las implementes sin qu
 6. **Resumen para el usuario:** precio, €/m² frente al barrio, lo que falta
    (`./pisos lista`), lo dudoso, y recuérdale los datos manuales de la visita
    (comunidad, ruido 1-5, derramas, ITE) y que puede calcar el plano con `./pisos plano <id>`.
+7. **Guardar y publicar:** commit + push y republicar el informe (ver «Desde cualquier dispositivo»).
 
 ## Reglas
 

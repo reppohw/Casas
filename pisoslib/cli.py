@@ -6,7 +6,8 @@
   catastro <piso> [--numero N | --numeros 31-45] [--planta P] [--puerta X] [--calle "..."] [--sigla PS]
   pon <piso> manual.ruido=4 anuncio.banos=2 ...  cambia datos (manual.* y anuncio.*)
   plano [<piso>]                                 abre el editor de planos en el navegador
-  excel                                          regenera comparativo.xlsx
+  excel                                          regenera comparativo.xlsx (e informe.html)
+  informe                                        genera informe.html: todo en una página
   lista                                          pisos y qué les falta
 """
 from __future__ import annotations
@@ -228,6 +229,8 @@ def cmd_analiza(a):
     _faltan(piso)
     if not a.sin_excel:
         excel.generar()
+        from . import informe
+        informe.generar()
 
 
 def _catastro(piso, a):
@@ -262,6 +265,8 @@ def cmd_catastro(a):
     _catastro(piso, a)
     if not a.sin_excel:
         excel.generar()
+        from . import informe
+        informe.generar()
 
 
 def cmd_pon(a):
@@ -288,6 +293,8 @@ def cmd_pon(a):
     modelo.guardar(piso)
     if not a.sin_excel:
         excel.generar()
+        from . import informe
+        informe.generar()
 
 
 def cmd_plano(a):
@@ -298,28 +305,17 @@ def cmd_plano(a):
 
 def cmd_excel(a):
     excel.generar(importar=not a.sin_importar)
+    from . import informe
+    informe.generar()
+
+
+def cmd_informe(_a):
+    from . import informe
+    informe.generar()
 
 
 def _faltan(piso) -> list[str]:
-    an, m = piso["anuncio"], piso["manual"]
-    f = []
-    for k, n in (("precio", "precio"), ("m2_construidos", "m²"), ("habitaciones", "habitaciones"), ("banos", "baños"),
-                 ("planta", "planta"), ("anio", "año"), ("estado", "estado"), ("calefaccion", "calefacción")):
-        if an.get(k) in (None, ""):
-            f.append(n)
-    if not (piso.get("catastro") or {}).get("inmueble"):
-        f.append("Catastro" + ("" if (an.get("numero") or m.get("portal")) else " (falta el nº del portal)"))
-    if not piso.get("fotos"):
-        f.append("fotos")
-    if not piso.get("plano_original"):
-        f.append("plano original")
-    pl = modelo.plano(piso["id"])
-    if not modelo.resumen_plano(pl):
-        f.append("plano calcado (m² útiles)")
-    if m.get("comunidad_mes") is None:
-        f.append("comunidad")
-    if m.get("ruido") is None:
-        f.append("ruido")
+    f = modelo.faltan(piso)
     if f:
         print("  Falta: " + ", ".join(f))
     return f
@@ -400,6 +396,9 @@ def main(argv=None) -> int:
     p = sp.add_parser("excel")
     p.add_argument("--sin-importar", action="store_true", help="no recuperar cambios hechos a mano en el Excel")
     p.set_defaults(f=cmd_excel)
+
+    p = sp.add_parser("informe", help="genera informe.html con todos los pisos (se abre con doble clic)")
+    p.set_defaults(f=cmd_informe)
 
     p = sp.add_parser("lista")
     p.set_defaults(f=cmd_lista)

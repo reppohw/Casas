@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comparativa de pisos</title>
+<meta name="claude:search" content="Informe que compara varios pisos en venta: puntuación ponderada, precio por metro cuadrado frente al barrio, hipoteca, cuota y entrada según ahorro y tipo de interés, y el plano a escala de cada piso con sus propuestas de reforma. Se ajustan el ahorro, el tipo y los pesos de cada criterio. Parecido a una ficha de agencia inmobiliaria o un cuadro comparativo de compra de vivienda.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#eef2f4);--mut:light-dark(#5b6670,#9fb0ba);--line:light-dark(#d5dde2,#2a3942);--panel:light-dark(#e3ecf0,#172630);--red:light-dark(#e3120b,#ff5a4e);--slate:light-dark(#2e6f8e,#7fb6d1);--wall:light-dark(#1e2326,#dfe6ea);--wall2:light-dark(#7d878e,#8796a0);--sun:#ffb300;--room:light-dark(#2e6f8e,#7fb6d1);--demo:#f0a400}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,5vw,52px);max-width:22ch}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:12px}
+h3{font-size:21px;margin-bottom:8px}
+p{margin:0 0 10px;max-width:68ch}
+a{color:var(--slate)}
+button,select,input{font:inherit;color:inherit}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin-inline:auto}
+.tab{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:14px;padding:4px 12px;margin-bottom:18px}
+.lead{color:var(--mut);font-size:17px;margin-top:12px}
+.nav{display:flex;gap:6px 18px;overflow-x:auto;padding:10px max(5vw,16px);border-block:1px solid var(--line);background:var(--bg);font-size:15px;white-space:nowrap}
+.nav a{flex:none;text-decoration:none;color:var(--ink);font-weight:500;padding:6px 0}
+.nav a:hover{color:var(--red)}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:3}}
+.panel{background:var(--panel)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px 48px}
+.rank{display:flex;flex-direction:column;gap:14px;margin-top:26px}
+.rk{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 4.2em;gap:12px;align-items:center;cursor:pointer;background:none;border:0;padding:0;text-align:left}
+.rk .n{font-weight:600;line-height:1.25}
+.rk .n small{display:block;color:var(--mut);font-weight:400;font-size:13px}
+.rk .b{height:30px;background:var(--line);position:relative}
+.rk .b i{position:absolute;inset:0 auto 0 0;background:var(--slate)}
+.rk:first-child .b i{background:var(--red)}
+.rk .v{font:600 24px "Source Serif 4",serif;text-align:right}
+.rk:focus-visible{outline:2px solid var(--slate);outline-offset:4px}
+@media(max-width:600px){.rk{grid-template-columns:minmax(0,1fr) 3.6em}.rk .b{grid-column:1/-1;grid-row:2;height:18px}}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:0;border-top:2px solid var(--ink);margin-top:30px}
+.fig{padding:12px 14px 4px 0;border-bottom:1px solid var(--line)}
+.fig b{display:block;font:600 30px/1.1 "Source Serif 4",serif}
+.fig span{color:var(--mut);font-size:14px}
+.ctrl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px 28px;margin:8px 0 22px}
+.ctrl label{display:block;font-size:14px;color:var(--mut);margin-bottom:2px}
+.ctrl output{font-weight:700;color:var(--ink);font-size:17px}
+input[type=range]{width:100%;accent-color:var(--red);height:32px}
+select{min-height:44px;border:1px solid var(--line);border-radius:6px;background:var(--bg);padding:6px 10px;font-size:16px}
+:focus-visible{outline:2px solid var(--slate);outline-offset:2px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+th:first-child,td:first-child{text-align:left}
+thead th{font-size:13px;color:var(--mut);font-weight:600;border-bottom:2px solid var(--ink)}
+td.neg{color:var(--red);font-weight:700}
+td.pos{color:var(--slate)}
+.piso{border-top:2px solid var(--ink);padding-top:22px;margin-top:40px}
+.piso:first-of-type{margin-top:0}
+.ph{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;align-items:baseline;margin-bottom:14px}
+.ph .sc{font:600 20px "Source Serif 4",serif;color:var(--red)}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:0 24px;margin-bottom:18px}
+.kv div{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}
+.kv dt,.kv span{color:var(--mut)}
+.kv b{font-weight:600;text-align:right}
+.plan{background:var(--bg);border:1px solid var(--line);position:relative}
+.plan svg{display:block;width:100%;height:auto;max-height:560px}
+.plan svg text{font-family:Inter,sans-serif;paint-order:stroke;stroke:var(--bg);stroke-linejoin:round}
+.pc{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pill{min-height:44px;padding:6px 14px;border:1px solid var(--line);background:var(--bg);border-radius:22px;cursor:pointer;font-size:15px}
+.pill[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.nota{background:var(--panel);padding:12px 14px;font-size:15px;margin:8px 0 0}
+.warn{border-left:4px solid var(--red);padding:8px 12px;background:var(--panel);font-size:15px;margin:10px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}
+.tags span{font-size:14px;padding:3px 10px;border:1px solid var(--red);color:var(--red);border-radius:14px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px 28px}
+.steps li{counter-increment:s;padding-top:12px;border-top:2px solid var(--ink)}
+.steps li::before{content:counter(s);font:600 30px "Source Serif 4",serif;color:var(--red);display:block}
+code{background:var(--panel);padding:2px 6px;border-radius:4px;font-size:14px;overflow-wrap:anywhere}
+pre{background:var(--panel);padding:12px 14px;overflow-x:auto;font-size:14px;margin:6px 0 4px}
+.copy{min-height:36px;padding:4px 12px;border:1px solid var(--line);background:var(--bg);border-radius:6px;cursor:pointer;font-size:14px}
+details{margin-top:18px}
+summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.muted{color:var(--mut);font-size:14px}
+.pesos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:4px 28px}
+footer{color:var(--mut);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-9em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band">
+ <div class="in">
+  <span class="tab">Pisos · Madrid</span>
+  <h1 id="titular">Comparativa de pisos</h1>
+  <p class="lead" id="sub"></p>
+  <div class="rank" id="rank"></div>
+  <div class="figs" id="figs"></div>
+ </div>
+</header>
+<nav class="nav" aria-label="Secciones">
+ <a href="#numeros">Tus números</a><a href="#tabla">Comparativa</a><a href="#pisos">Cada piso</a><a href="#pesos">Cómo puntúa</a><a href="#uso">Cómo se usa</a>
+</nav>
+
+<section class="band panel" id="numeros">
+ <div class="in">
+  <h2>¿Cuánto te cuesta cada uno al mes?</h2>
+  <p>Mueve el ahorro y el tipo de interés: todo se recalcula. Entrada es el dinero tuyo que pones (precio + ITP + gastos + reforma − hipoteca). En rojo, si tu ahorro no llega.</p>
+  <div class="ctrl">
+   <div><label for="ahorro">Ahorro que aportas <output id="oAhorro"></output></label><input type="range" id="ahorro" min="150000" max="350000" step="5000"></div>
+   <div><label for="tin">Tipo de interés fijo (TIN) <output id="oTin"></output></label><input type="range" id="tin" min="1.8" max="3.6" step="0.05"></div>
+   <div><label for="plazo">Plazo <output id="oPlazo"></output></label><input type="range" id="plazo" min="15" max="35" step="1"></div>
+  </div>
+  <div class="scroll"><table class="stack" id="tNum"></table></div>
+  <p class="muted" style="margin-top:10px" id="supNote"></p>
+ </div>
+</section>
+
+<section class="band" id="tabla">
+ <div class="in">
+  <h2>Los pisos, lado a lado</h2>
+  <div class="scroll"><table class="stack" id="tComp"></table></div>
+ </div>
+</section>
+
+<section class="band" id="pisos" style="padding-top:0">
+ <div class="in" id="fichas"></div>
+</section>
+
+<section class="band panel" id="pesos">
+ <div class="in">
+  <h2>Cómo se calcula la puntuación</h2>
+  <p>Cada criterio da de 0 a 10 puntos: 10 al mejor piso de la lista y 0 al peor. Si falta el dato, o solo un piso lo tiene, 5 puntos. La nota final es la media según los pesos. Cambia los pesos y mira cómo se mueve el ranking de arriba.</p>
+  <div class="pesos" id="wPesos"></div>
+  <p style="margin-top:12px"><button class="copy" id="resetPesos">Volver a los pesos del Excel</button></p>
+ </div>
+</section>
+
+<section class="band" id="uso">
+ <div class="in">
+  <h2>Cómo se usa, sin saber de ordenadores</h2>
+  <ol class="steps">
+   <li><b>Ver esto.</b> Esta página tiene toda la información. Ábrela en el móvil o en cualquier ordenador; no hace falta instalar nada.</li>
+   <li><b>Instalar una vez en tu Mac.</b> Abre la app Terminal, pega estas líneas una a una y pulsa Intro tras cada una:
+    <pre id="inst">cd ~/Downloads && unzip Sistema_pisos_v1.zip -d ~/Pisos
+cd ~/Pisos/Sistema_pisos_v1
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt</pre><button class="copy" data-copy="inst">Copiar</button></li>
+   <li><b>Añadir un piso.</b> En esa carpeta abre Claude Code y escribe <code>/analiza</code> y el enlace del anuncio. Claude abre el anuncio en tu Chrome, apunta los datos, busca el Catastro y actualiza el Excel y esta página.</li>
+   <li><b>Tras la visita.</b> Dile a Claude cosas como «en Torres Miranda la comunidad son 95 € y el ruido un 4», o escríbelo en las celdas amarillas del Excel <code>comparativo.xlsx</code>.</li>
+   <li><b>Probar reformas en el plano.</b> Pide a Claude «ábreme el plano de Torres Miranda» (o escribe <code>./pisos plano torres</code>). Se abre en el navegador y guarda solo.</li>
+   <li><b>El código.</b> Está guardado en GitHub: <a id="repo" href="#">reppohw/Casas</a>, rama <code>claude/determined-feynman-dd6hh6</code>. Ahí puedes ver cada archivo y cada cambio.</li>
+  </ol>
+ </div>
+</section>
+
+<footer class="band panel"><div class="in" id="pie"></div></footer>
+
+<script>
+{
+const D=/*__DATOS__*/null;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const eur=v=>v==null||isNaN(v)?'—':Math.round(v).toLocaleString('es-ES')+' €';
+const num=(v,d=0)=>v==null||v===''||isNaN(v)?'—':(+v).toLocaleString('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d});
+const pct=(v,d=0)=>v==null||isNaN(v)?'—':(v*100).toLocaleString('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d})+'%';
+const yn=v=>v===true?'sí':v===false?'no':(v??'—');
+const S=D.supuestos;const P=D.pisos;
+const fecha=new Date(D.generado+'T12:00:00').toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'});
+const KEY='informe-pisos';let st={ahorro:S.Ahorro,tin:S.TINFijo*100,plazo:S.Plazo,pesos:null};
+try{Object.assign(st,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const pesos=()=>D.pesos.map(p=>({...p,peso:st.pesos?.[p.clave]??p.peso}));
+
+// ---------------- cálculos (los mismos que el Excel)
+function fin(p){const a=p.anuncio,pr=a.precio;if(!pr)return{};const itp=pr*S.ITP,coste=pr+itp+S.GastosCompra+p.reforma_total;
+ const prest=Math.max(0,Math.min(S.FinMax*pr,coste-st.ahorro)),entrada=coste-prest,r=st.tin/100/12,n=st.plazo*12;
+ const cuota=prest>0?prest*r/(1-(1+r)**-n):0;return{itp,coste,prest,entrada,holgura:st.ahorro-entrada,cuota,ingresos:cuota/S.EsfuerzoMax}}
+function vals(p){const a=p.anuncio,m=p.manual;return{precio:a.precio,eurm2:a.precio&&a.m2_construidos?a.precio/a.m2_construidos:null,sol_dic:p.sol.sol_dic,ruido:m.ruido,banos:a.banos,dorm_min:p.dorm_min,reforma:p.reforma_total,gastos_mes:m.comunidad_mes==null&&m.ibi_anual==null?null:(+m.comunidad_mes||0)+(+m.ibi_anual||0)/12}}
+function puntos(){const W=pesos(),V=P.map(vals);const tot=W.reduce((s,w)=>s+(+w.peso||0),0);
+ return P.map((p,i)=>{let s=0;const det={};W.forEach(w=>{const xs=V.map(v=>v[w.col]).filter(x=>x!=null&&x!==''&&!isNaN(x));const x=V[i][w.col];let n=5;
+  if(x!=null&&x!==''&&!isNaN(x)&&xs.length>=2){const mx=Math.max(...xs),mn=Math.min(...xs);if(mx!==mn)n=w.mejor==='menor'?10*(mx-x)/(mx-mn):10*(x-mn)/(mx-mn)}det[w.clave]=n;s+=n*(+w.peso||0)});
+  return{s:tot?s/tot:0,det}})}
+
+// ---------------- cabecera y ranking
+function head(){const pt=puntos();const ord=P.map((p,i)=>({p,i,s:pt[i].s})).sort((a,b)=>b.s-a.s);const best=ord[0];
+ $('#titular').textContent=`${best.p.nombre.split(' (')[0]} va en cabeza, con ${num(best.s,1)} sobre 10`;
+ $('#sub').textContent=`${P.length} pisos comparados · datos del ${fecha} · pulsa un piso para ver su ficha y su plano.`;
+ $('#rank').innerHTML=ord.map(o=>{const a=o.p.anuncio;return`<button class="rk" data-go="${esc(o.p.id)}"><span class="n">${esc(o.p.nombre)}<small>${eur(a.precio)} · ${num(a.m2_construidos)} m² · ${a.habitaciones??'?'} hab. · ${a.banos??'?'} ${a.banos===1?'baño':'baños'}</small></span><span class="b"><i style="width:${o.s*10}%"></i></span><span class="v">${num(o.s,1)}</span></button>`}).join('');
+ const E=P.map(fin);const cuotas=E.map(e=>e.cuota).filter(x=>x!=null);const em=P.filter(p=>p.anuncio.precio&&p.anuncio.m2_construidos).map(p=>p.anuncio.precio/p.anuncio.m2_construidos);
+ const falta=E.filter(e=>e.holgura<0).length;
+ $('#figs').innerHTML=[[eur(Math.min(...P.map(p=>p.anuncio.precio||1e12))),'precio más bajo'],[num(Math.min(...em))+' – '+num(Math.max(...em))+' €','por m² construido'],[num(Math.min(...cuotas))+' – '+eur(Math.max(...cuotas)),'de cuota al mes, a '+num(st.tin,2)+'%'],[falta?`${falta} de ${P.length}`:'todos','pisos '+(falta?'en los que no llega el ahorro':'cubiertos con tu ahorro')]].map(([b,s])=>`<div class="fig"><b>${b}</b><span>${s}</span></div>`).join('');
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){document.getElementById('p-'+b.dataset.go)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+ const c=e.target.closest('[data-copy]');if(c){navigator.clipboard?.writeText(document.getElementById(c.dataset.copy).textContent).then(()=>{c.textContent='Copiado'},()=>{c.textContent='Selecciónalo y cópialo'})}});
+
+// ---------------- tus números
+['ahorro','tin','plazo'].forEach(k=>{const el=$('#'+k);el.value=st[k];el.oninput=()=>{st[k]=+el.value;save();upd()}});
+function numeros(){$('#oAhorro').textContent=eur(st.ahorro);$('#oTin').textContent=num(st.tin,2)+'%';$('#oPlazo').textContent=st.plazo+' años';
+ $('#tNum').innerHTML=`<thead><tr><th>Piso</th><th>Precio</th><th>ITP + gastos</th><th>Reforma</th><th>Hipoteca</th><th>Entrada</th><th>Te sobra / falta</th><th>Cuota al mes</th><th>Ingresos netos necesarios</th></tr></thead><tbody>${P.map(p=>{const f=fin(p);return`<tr><td><b>${esc(p.nombre.split(' (')[0])}</b></td><td>${eur(p.anuncio.precio)}</td><td>${eur(f.itp+S.GastosCompra)}</td><td>${eur(p.reforma_total)}</td><td>${eur(f.prest)}</td><td>${eur(f.entrada)}</td><td class="${f.holgura<0?'neg':''}">${f.holgura<0?'faltan '+eur(-f.holgura):eur(f.holgura)}</td><td><b>${eur(f.cuota)}</b></td><td>${eur(f.ingresos)}</td></tr>`}).join('')}</tbody>`;
+ $('#supNote').textContent=`Supuestos del Excel: ITP ${pct(S.ITP)}, otros gastos ${eur(S.GastosCompra)}, el banco presta como mucho el ${pct(S.FinMax)} del precio, la cuota no debe pasar del ${pct(S.EsfuerzoMax)} de los ingresos. Reformas estimadas con ${eur(S.RefIntegral)}/m² integral, ${eur(S.RefParcial)}/m² parcial y ${eur(S.BanoNuevo)} por un segundo baño.`}
+
+// ---------------- comparativa
+function comp(){const ref=D.barrios;
+ const rows=[['Barrio',p=>esc(p.anuncio.barrio??'—')],['Precio',p=>eur(p.anuncio.precio)],['m² construidos',p=>num(p.anuncio.m2_construidos)],['m² útiles',p=>num(p.m2util,1)],
+  ['€/m²',p=>{const a=p.anuncio;return a.precio&&a.m2_construidos?eur(a.precio/a.m2_construidos):'—'}],
+  ['Frente al barrio',p=>{const a=p.anuncio,r=ref[a.barrio];if(!(a.precio&&a.m2_construidos&&r))return'—';const d=a.precio/a.m2_construidos/r-1;return`<span class="${d<0?'pos':'neg'}">${d>0?'+':''}${pct(d)}</span>`}],
+  ['Habitaciones',p=>p.anuncio.habitaciones??'—'],['Baños',p=>p.anuncio.banos??'—'],['Dormitorio más pequeño',p=>p.dorm_min?num(p.dorm_min,1)+' m²':'—'],
+  ['Planta',p=>{const a=p.anuncio;return a.planta==null?'—':`${a.planta}ª ${a.exterior===false?'interior':a.exterior?'exterior':''}`}],['Año',p=>p.anuncio.anio??p.catastro.inmueble?.anio??'—'],
+  ['Estado',p=>esc(p.anuncio.estado??'—')],['Calefacción',p=>esc(p.anuncio.calefaccion??'—')],['Comunidad',p=>p.manual.comunidad_mes!=null?eur(p.manual.comunidad_mes)+'/mes':'—'],
+  ['Sol 21 dic',p=>p.sol.sol_dic!=null?num(p.sol.sol_dic,1)+' h':'—'],['Ruido (1–5)',p=>p.manual.ruido??'—'],['Reforma estimada',p=>eur(p.reforma_total)]];
+ $('#tComp').innerHTML=`<thead><tr><th></th>${P.map(p=>`<th>${esc(p.nombre.split(' (')[0])}</th>`).join('')}</tr></thead><tbody>${rows.map(([l,f])=>`<tr><td>${l}</td>${P.map(p=>`<td>${f(p)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+ $('#tComp').classList.toggle('stack',false)}
+
+// ---------------- plano (solo lectura)
+const MESES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const NS='http://www.w3.org/2000/svg';
+function bbox(pl){const xs=[],ys=[];(pl.muros||[]).forEach(w=>(w.p||[w.a,w.b]).forEach(q=>{xs.push(q[0]);ys.push(q[1])}));(pl.estancias||[]).forEach(r=>{xs.push(r.x,r.x+r.w);ys.push(r.y,r.y+r.h)});
+ if(!xs.length&&pl.fondo?.w){xs.push(pl.fondo.x,pl.fondo.x+pl.fondo.w);ys.push(pl.fondo.y,pl.fondo.y+pl.fondo.h)}return xs.length?[Math.min(...xs),Math.min(...ys),Math.max(...xs),Math.max(...ys)]:[0,0,10,6]}
+function winG(v){const dx=v.b[0]-v.a[0],dy=v.b[1]-v.a[1],L=Math.hypot(dx,dy)||1,ux=dx/L,uy=dy/L,s=v.lado||1;return{ux,uy,nx:s*uy,ny:-s*ux,cx:(v.a[0]+v.b[0])/2,cy:(v.a[1]+v.b[1])/2}}
+const LAB={bed150:'Cama 150',bed135:'Cama 135',bed90:'Cama 90',bunk:'Litera',ward:'Armario',night:'Mesilla',sofa3:'Sofá',sofaL:'Sofá',arm:'Butaca',tv:'TV',table6:'Mesa 6',table4:'Mesa 4',shelf:'Estantería',piano:'Piano',desk:'Escritorio',studio:'Mesa',chair:'Silla',counter:'Encimera',island:'Isla',fridge:'Frigo',wash:'Lavadora',shower:'Ducha',bath:'Bañera',wc:'WC',sink:'Lavabo'};
+function drawPlan(svg,pl,prop,month,bg){const hasSun=Object.keys(pl.sol||{}).length;const[x0,y0,x1,y1]=bbox(pl);const m=.5,top=hasSun?2.6:.5;
+ svg.setAttribute('viewBox',`${x0-m} ${y0-top} ${x1-x0+2*m} ${y1-y0+m+top}`);let h='';
+ const T=(x,y,s,fs,a='')=>`<text x="${x}" y="${y}" font-size="${fs}" stroke-width="${fs*.25}" fill="var(--ink)" ${a}>${esc(s)}</text>`;
+ if(bg&&pl.fondo?.src?.startsWith('data:')){const F=pl.fondo;h+=`<image href="${F.src}" x="${F.x}" y="${F.y}" width="${F.w}" height="${F.h}" opacity=".35" preserveAspectRatio="none"${F.rot?` transform="rotate(${F.rot} ${F.x+F.w/2} ${F.y+F.h/2})"`:''}/>`}
+ const rooms=prop?prop.items.filter(i=>i.t==='r'):pl.estancias||[];
+ rooms.forEach(r=>{const fs=Math.min(.26,Math.max(.12,Math.min(r.w,r.h)*.11));h+=`<rect x="${r.x}" y="${r.y}" width="${r.w}" height="${r.h}" fill="var(--room)" fill-opacity=".07"/>`+T(r.x+.12,r.y+.14+fs*.6,r.name,fs,'font-weight="700"')+T(r.x+.12,r.y+.14+fs*1.75,num(r.w*r.h,2)+' m²',fs*.8,'fill="var(--mut)"')});
+ if(hasSun)(pl.ventanas||[]).forEach(v=>{const d=pl.sol[v.id]?.[month];if(!d||!d[0])return;const G=winG(v),Dd=2.2,E=.6,a=Math.min(1,d[0]/7.3);
+  const pts=[v.a,v.b,[v.b[0]+G.nx*Dd+G.ux*E,v.b[1]+G.ny*Dd+G.uy*E],[v.a[0]+G.nx*Dd-G.ux*E,v.a[1]+G.ny*Dd-G.uy*E]];h+=`<polygon points="${pts.map(q=>q.join(',')).join(' ')}" fill="var(--sun)" fill-opacity="${.15+.45*a}"/>`;
+  const lx=G.cx+G.nx*Dd*.55,ly=G.cy+G.ny*Dd*.55;h+=T(lx,ly-.12,num(d[0],1)+' h',.28,'font-weight="700" text-anchor="middle"')+T(lx,ly+.2,`${d[1]}–${d[2]}`,.18,'fill="var(--mut)" text-anchor="middle"')});
+ const demo=prop?.demo||[];
+ (pl.muros||[]).forEach(w=>{const dm=demo.includes(w.id);const fill=dm?'var(--demo)':w.ext?'var(--wall)':'var(--wall2)';
+  if(w.p)h+=`<polygon points="${w.p.map(q=>q.join(',')).join(' ')}" fill="${fill}" ${dm?'fill-opacity=".55"':''}/>`;
+  else h+=`<line x1="${w.a[0]}" y1="${w.a[1]}" x2="${w.b[0]}" y2="${w.b[1]}" stroke="${fill}" stroke-width="${w.g}" stroke-linecap="square" ${dm?'stroke-opacity=".55" stroke-dasharray=".12 .06"':''}/>`});
+ (pl.huecos||[]).forEach(d=>{h+=`<path d="${esc(d)}" fill="none" stroke="var(--slate)" stroke-width=".015"/>`});
+ (pl.ventanas||[]).forEach(v=>{h+=`<line x1="${v.a[0]}" y1="${v.a[1]}" x2="${v.b[0]}" y2="${v.b[1]}" stroke="var(--slate)" stroke-width=".07"/>`});
+ if(prop)prop.items.forEach(i=>{
+  if(i.t==='w')h+=`<line x1="${i.x1}" y1="${i.y1}" x2="${i.x2}" y2="${i.y2}" stroke="var(--red)" stroke-width="${i.th}" stroke-linecap="square"/>`;
+  else if(i.t==='d'){const s=i.flip?-1:1;h+=`<g transform="translate(${i.x} ${i.y}) rotate(${i.rot||0})"><path d="M0 0L0 ${-s*i.w}A${i.w} ${i.w} 0 0 ${s>0?1:0} ${i.w} 0" fill="none" stroke="var(--red)" stroke-width=".02"/></g>`}
+  else if(i.t==='f'){const lab=i.label||LAB[i.k]||'';const fs=Math.min(.18,Math.max(.09,Math.min(i.h*.3,i.w/Math.max(4,lab.length)*1.7)));
+   h+=`<g transform="translate(${i.x} ${i.y}) rotate(${i.rot||0} ${i.w/2} ${i.h/2})"><rect width="${i.w}" height="${i.h}" rx=".03" fill="var(--bg)" stroke="var(--ink)" stroke-width=".02"/>${T(i.w/2,i.h/2,lab,fs,'text-anchor="middle" dominant-baseline="middle"')}</g>`}});
+ if(pl.arriba_az!=null){const az=pl.arriba_az;h+=`<g transform="translate(${x1} ${y0-(hasSun?2:.1)})"><circle r=".45" fill="var(--bg)" stroke="var(--line)" stroke-width=".02"/><g transform="rotate(${-az})"><path d="M0 -.38L.12 .08L0 0L-.12 .08Z" fill="var(--red)"/>${T(0,-.56,'N',.2,`font-weight="700" text-anchor="middle" dominant-baseline="middle" transform="rotate(${az} 0 -.56)"`)}</g></g>`}
+ svg.innerHTML=h}
+
+// ---------------- fichas
+const pv={};
+function ficha(p){const a=p.anuncio,c=p.catastro||{},inm=c.inmueble||{},m=p.manual,pl=p.plano;const f=fin(p);
+ const kv=(rows)=>`<dl class="kv">${rows.filter(r=>r[1]!=null&&r[1]!==''&&r[1]!=='—').map(([k,v])=>`<div><dt>${k}</dt><b>${v}</b></div>`).join('')}</dl>`;
+ let plan='';if(pl&&((pl.muros||[]).length||pl.fondo)){const props=pl.propuestas||[];const has=Object.keys(pl.sol||{}).length;
+  plan=`<div class="pc" role="group" aria-label="Versión del plano"><button class="pill" data-pl="${esc(p.id)}" data-v="-1" aria-pressed="true">Como está hoy</button>${props.map((q,i)=>`<button class="pill" data-pl="${esc(p.id)}" data-v="${i}" aria-pressed="false">${esc(q.name)}</button>`).join('')}</div>
+  ${has?`<div class="pc"><label for="m-${esc(p.id)}" class="muted" style="align-self:center">Sol el día 21 de</label><select id="m-${esc(p.id)}" data-mes="${esc(p.id)}">${MESES.map((n,i)=>`<option value="${i}">${n}</option>`).join('')}</select></div>`:''}
+  <div class="plan"><svg id="s-${esc(p.id)}" role="img" aria-label="Plano de ${esc(p.nombre)}"></svg></div><p class="nota" id="n-${esc(p.id)}" hidden></p>
+  <p class="muted" style="margin-top:6px">${esc(pl.origen||'Plano calcado a escala.')} Gris oscuro: fachada o estructura; gris claro: tabique; naranja: a derribar; rojo: nuevo${has?'; amarillo: sol directo':''}. Para editarlo: <code>./pisos plano ${esc(p.id.split('-')[0])}</code></p>`}
+ else plan=`<div class="warn">Todavía no hay plano a escala. Cuando tengas la imagen del plano, abre <code>./pisos plano ${esc(p.id.split('-')[0])}</code>, arrástrala encima y calca muros y estancias.</div>`;
+ const notas=(pl?.notas||[]).map(n=>`<h3 style="margin-top:18px">${esc(n.titulo)}</h3>${String(n.texto||'').split(/\n\n+/).map(t=>`<p>${esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>')}</p>`).join('')}`).join('');
+ const em=a.precio&&a.m2_construidos?a.precio/a.m2_construidos:null,rb=D.barrios[a.barrio];
+ return`<article class="piso" id="p-${esc(p.id)}"><div class="ph"><h2 style="margin:0">${esc(p.nombre)}</h2><span class="sc" id="sc-${esc(p.id)}"></span></div>
+ ${p.url?`<p><a href="${esc(p.url)}">Ver el anuncio</a></p>`:''}
+ ${p.faltan.length?`<div class="tags" aria-label="Falta">${p.faltan.map(x=>`<span>falta ${esc(x)}</span>`).join('')}</div>`:''}
+ <div class="grid2"><div>${plan}${notas}</div><div>
+ <h3>El anuncio</h3>${kv([['Precio',eur(a.precio)],['€/m²',em?eur(em)+(rb?` (barrio ${eur(rb)})`:''):null],['m² construidos',a.m2_construidos],['m² útiles',p.m2util?num(p.m2util,1):null],['Habitaciones',a.habitaciones],['Baños',a.banos],['Planta',a.planta_texto??a.planta],['Ascensor',a.ascensor==null?null:yn(a.ascensor)],['Año',a.anio],['Estado',esc(a.estado)],['Calefacción',esc(a.calefaccion)],['Aire',a.aire==null?null:esc(yn(a.aire))],['Trastero',a.trastero==null?null:yn(a.trastero)],['Garaje',esc(a.garaje)],['Orientación',esc(a.orientacion)],['Conserje',a.conserje==null?null:yn(a.conserje)],['Certificado',esc([a.cert_consumo_letra,a.cert_consumo&&a.cert_consumo+' kWh/m²'].filter(Boolean).join(' '))],['Anunciante',esc(a.anunciante)],['Referencia',esc(a.referencia)],['Fecha',esc(a.fecha)],['Precio antes',a.precio_anterior?eur(a.precio_anterior):null]])}
+ <h3>Catastro</h3>${inm.rc||inm.superficie?kv([['Referencia',esc(inm.rc)],['Superficie',inm.superficie?`${inm.superficie} m²${inm.superficie_vivienda?` (${inm.superficie_vivienda} + ${inm.superficie_comunes} comunes)`:''}`:null],['Cuota',inm.cuota!=null?num(inm.cuota,2)+'%':null],['Año',inm.anio],['Plantas del edificio',c.edificio?.plantas_max]])+(c.nota?`<div class="warn">${esc(c.nota)}</div>`:''):`<p class="muted">Sin consultar todavía${a.numero||m.portal?'':': falta el número del portal'}.</p>`}
+ <h3>Tras la visita</h3>${kv([['Comunidad',m.comunidad_mes!=null?eur(m.comunidad_mes)+'/mes':'— pendiente'],['Incluye calefacción',m.comunidad_incluye_calefaccion==null?null:yn(m.comunidad_incluye_calefaccion)],['IBI',m.ibi_anual!=null?eur(m.ibi_anual)+'/año':null],['Ruido (1–5)',m.ruido??'— pendiente'],['Derramas',esc(m.derramas)],['ITE / IEE',esc(m.ite_iee)],['Sol 21 dic / mar / jun',p.sol.sol_dic!=null?[p.sol.sol_dic,p.sol.sol_mar,p.sol.sol_jun].map(x=>num(x,1)).join(' / ')+' h':null]])}
+ ${m.notas?`<p class="nota">${esc(m.notas)}</p>`:''}
+ <h3 style="margin-top:18px">Reforma estimada: ${eur(p.reforma_total)}</h3>
+ <div class="scroll"><table><tbody>${p.reforma.map(r=>`<tr><td>${esc(r.concepto)}</td><td>${num(r.cantidad,r.unidad==='m²'?1:0)} ${esc(r.unidad)} × ${eur(r.precio)}</td><td>${eur(r.total)}</td></tr>`).join('')}</tbody></table></div>
+ <h3 style="margin-top:18px">Con tu ahorro de ${eur(st.ahorro)}</h3>${kv([['Hipoteca',eur(f.prest)],['Entrada (dinero tuyo)',eur(f.entrada)],['Cuota al mes',eur(f.cuota)],['Ingresos netos necesarios',eur(f.ingresos)+'/mes'],[f.holgura<0?'Te faltan':'Te sobran',eur(Math.abs(f.holgura))]])}
+ </div></div></article>`}
+function fichas(){$('#fichas').innerHTML=`<h2>Cada piso, con su plano</h2>`+P.map(ficha).join('');
+ P.forEach(p=>{pv[p.id]=pv[p.id]||{v:-1,mes:11,bg:true};const s=$('#m-'+p.id);if(s){s.value=pv[p.id].mes;s.onchange=()=>{pv[p.id].mes=+s.value;plano(p)}}plano(p)})}
+function plano(p){const svg=document.getElementById('s-'+p.id);if(!svg)return;const st2=pv[p.id],pl=p.plano;const prop=st2.v>=0?pl.propuestas[st2.v]:null;drawPlan(svg,pl,prop,st2.mes,true);
+ document.querySelectorAll(`[data-pl="${p.id}"]`).forEach(b=>b.setAttribute('aria-pressed',+b.dataset.v===st2.v));const n=document.getElementById('n-'+p.id);n.hidden=!prop?.nota;n.textContent=prop?.nota||''}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-pl]');if(!b)return;const p=P.find(x=>x.id===b.dataset.pl);pv[p.id].v=+b.dataset.v;plano(p)});
+
+// ---------------- pesos
+function wpesos(){$('#wPesos').innerHTML=pesos().map(w=>`<div class="ctrl" style="margin:0"><div><label for="w-${w.clave}">${esc(w.nombre)} <span class="muted">(mejor ${w.mejor==='menor'?'menos':'más'})</span> <output>${w.peso}</output></label><input type="range" id="w-${w.clave}" data-w="${w.clave}" min="0" max="40" step="1" value="${w.peso}"></div></div>`).join('');
+ $('#wPesos').querySelectorAll('[data-w]').forEach(el=>el.oninput=()=>{st.pesos={...(st.pesos||{}),[el.dataset.w]:+el.value};el.previousElementSibling.querySelector('output').textContent=el.value;save();head();scores()})}
+$('#resetPesos').onclick=()=>{st.pesos=null;save();wpesos();head();scores()};
+function scores(){const pt=puntos();P.forEach((p,i)=>{const e=document.getElementById('sc-'+p.id);if(e)e.textContent=num(pt[i].s,1)+' / 10'})}
+
+function upd(){head();numeros();fichas();scores()}
+$('#repo').href=D.repo;
+$('#pie').innerHTML=`Sistema de pisos ${esc(D.version)} · generado el ${esc(fecha)}. Los cuatro pisos de prueba salen del BRIEF; sus datos de sol, Catastro y planos vienen de análisis anteriores. Las cifras de reforma son estimaciones con los precios de la hoja Supuestos del Excel.`;
+head();numeros();comp();fichas();wpesos();scores();
+}
+</script>
+</body>
+</html>

@@ -141,3 +141,27 @@ def resumen_plano(pl: dict | None) -> dict:
         "dormitorio_min": round(min(dorm), 1) if dorm else None,
         "banos_plano": len(banos),
     }
+
+
+def faltan(piso: dict) -> list[str]:
+    """Lo que le falta a un piso para estar completo."""
+    an, m = piso["anuncio"], piso["manual"]
+    f = []
+    for k, n in (("precio", "precio"), ("m2_construidos", "m²"), ("habitaciones", "habitaciones"), ("banos", "baños"),
+                 ("planta", "planta"), ("anio", "año"), ("estado", "estado"), ("calefaccion", "calefacción")):
+        if an.get(k) in (None, ""):
+            f.append(n)
+    if not (piso.get("catastro") or {}).get("inmueble"):
+        f.append("Catastro" + ("" if (an.get("numero") or m.get("portal")) else " (falta el nº del portal)"))
+    if not piso.get("fotos"):
+        f.append("fotos")
+    if not piso.get("plano_original"):
+        f.append("plano original")
+    pl = plano(piso["id"])
+    if not resumen_plano(pl):
+        f.append("plano calcado (m² útiles)")
+    if m.get("comunidad_mes") is None:
+        f.append("comunidad")
+    if m.get("ruido") is None:
+        f.append("ruido")
+    return f

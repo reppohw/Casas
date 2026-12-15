@@ -1174,6 +1174,423 @@
         }
       ],
       "nota": "Tres cambios. 1) Cocina abierta al salón: se quita el tabique entre cocina y salón y la cocina se hace en L: frigorífico y 1,4 m de encimera en el hueco de la cocina actual y otros 1,9 m a lo largo de la pared del baño, ya en el salón (3,3 m de encimera en total, frente a unos 2 m hoy). 2) Aseo de 2,8 m² (2,09 × 1,34 m) en la parte de arriba de la cocina actual, con inodoro, lavabo y ducha de 80 × 120 cm, y puerta propia desde el recibidor. Queda pegado al patinillo (⊠) de esa esquina, por donde pueden ir los desagües. 3) El dormitorio 3 pasa de 5,9 a 7,1 m² (2,96 × 2,39 m) quedándose el final del pasillo y los dos armarios. El dormitorio 2 deja de abrir al pasillo y se le hace una puerta nueva desde el fondo del salón, con un armario nuevo de 1,8 m. Antes de dar nada por hecho, hay que confirmar con un técnico que el tabique cocina-salón no es de carga y que el patinillo admite el desagüe del aseo."
+    },
+    {
+      "id": "p3",
+      "name": "Tu esbozo: baño en la cocina, cocina en el salón",
+      "demo": [
+        "m11",
+        "m13",
+        "m14",
+        "m18",
+        "m19",
+        "m20",
+        "m24",
+        "m28"
+      ],
+      "items": [
+        {
+          "t": "r",
+          "name": "Recibidor",
+          "x": 0.2,
+          "y": 0.2,
+          "w": 8.58,
+          "h": 1.31,
+          "id": "s1"
+        },
+        {
+          "t": "r",
+          "name": "Dormitorio 1",
+          "x": 3.604,
+          "y": 1.613,
+          "w": 3.286,
+          "h": 2.937,
+          "id": "s2"
+        },
+        {
+          "t": "r",
+          "name": "Baño 2",
+          "x": 6.99,
+          "y": 1.613,
+          "w": 1.28,
+          "h": 2.937,
+          "id": "s3"
+        },
+        {
+          "t": "r",
+          "name": "Cocina",
+          "x": 8.38,
+          "y": 0.81,
+          "w": 2.05,
+          "h": 3.06,
+          "id": "s4"
+        },
+        {
+          "t": "r",
+          "name": "Salón",
+          "x": 10.43,
+          "y": 0.81,
+          "w": 4.73,
+          "h": 3.54,
+          "id": "s5"
+        },
+        {
+          "t": "r",
+          "name": "Salón (fondo)",
+          "x": 11.42,
+          "y": 4.35,
+          "w": 3.74,
+          "h": 0.75,
+          "id": "s6"
+        },
+        {
+          "t": "r",
+          "name": "Baño 1",
+          "x": 8.41,
+          "y": 3.92,
+          "w": 1.92,
+          "h": 1.34,
+          "id": "s7"
+        },
+        {
+          "t": "r",
+          "name": "Pasillo",
+          "x": 10.43,
+          "y": 4.35,
+          "w": 0.88,
+          "h": 2.79,
+          "id": "s8"
+        },
+        {
+          "t": "r",
+          "name": "Dormitorio 3",
+          "x": 8.36,
+          "y": 5.36,
+          "w": 2.07,
+          "h": 3.18,
+          "id": "s9"
+        },
+        {
+          "t": "r",
+          "name": "Dormitorio 3 (armario)",
+          "x": 10.43,
+          "y": 7.28,
+          "w": 0.94,
+          "h": 1.26,
+          "id": "s10"
+        },
+        {
+          "t": "r",
+          "name": "Dormitorio 2",
+          "x": 11.423,
+          "y": 5.86,
+          "w": 3.739,
+          "h": 2.68,
+          "id": "s11"
+        },
+        {
+          "t": "w",
+          "x1": 6.94,
+          "y1": 1.613,
+          "x2": 6.94,
+          "y2": 4.55,
+          "th": 0.1,
+          "id": "s12"
+        },
+        {
+          "t": "w",
+          "x1": 8.324,
+          "y1": 3.6,
+          "x2": 8.324,
+          "y2": 4.55,
+          "th": 0.108,
+          "id": "s13"
+        },
+        {
+          "t": "w",
+          "x1": 6.0,
+          "y1": 1.559,
+          "x2": 7.05,
+          "y2": 1.559,
+          "th": 0.108,
+          "id": "s14"
+        },
+        {
+          "t": "w",
+          "x1": 7.75,
+          "y1": 1.559,
+          "x2": 8.378,
+          "y2": 1.559,
+          "th": 0.108,
+          "id": "s15"
+        },
+        {
+          "t": "d",
+          "x": 7.05,
+          "y": 1.559,
+          "w": 0.7,
+          "rot": 0,
+          "flip": true,
+          "id": "s16"
+        },
+        {
+          "t": "f",
+          "k": "bed150",
+          "x": 4.9,
+          "y": 2.45,
+          "w": 1.5,
+          "h": 2.0,
+          "rot": 0,
+          "id": "s17"
+        },
+        {
+          "t": "f",
+          "k": "ward",
+          "x": 3.0,
+          "y": 2.9,
+          "w": 1.8,
+          "h": 0.6,
+          "rot": 90,
+          "id": "s18"
+        },
+        {
+          "t": "f",
+          "k": "wc",
+          "x": 7.745,
+          "y": 2.125,
+          "w": 0.4,
+          "h": 0.65,
+          "rot": 270,
+          "id": "s19"
+        },
+        {
+          "t": "f",
+          "k": "sink",
+          "x": 7.745,
+          "y": 2.875,
+          "w": 0.6,
+          "h": 0.45,
+          "rot": 270,
+          "id": "s20"
+        },
+        {
+          "t": "f",
+          "k": "shower",
+          "x": 7.03,
+          "y": 3.7,
+          "w": 1.2,
+          "h": 0.8,
+          "rot": 0,
+          "label": "Ducha 80×120",
+          "id": "s21"
+        },
+        {
+          "t": "f",
+          "k": "fridge",
+          "x": 8.38,
+          "y": 2.57,
+          "w": 0.7,
+          "h": 0.7,
+          "rot": 0,
+          "id": "s22"
+        },
+        {
+          "t": "f",
+          "k": "counter",
+          "x": 8.03,
+          "y": 1.6,
+          "w": 1.3,
+          "h": 0.6,
+          "rot": 90,
+          "label": "Encimera 1,3 m",
+          "id": "s23"
+        },
+        {
+          "t": "f",
+          "k": "counter",
+          "x": 8.98,
+          "y": 3.27,
+          "w": 1.42,
+          "h": 0.6,
+          "rot": 0,
+          "label": "Encimera 1,4 m",
+          "id": "s24"
+        },
+        {
+          "t": "f",
+          "k": "table6",
+          "x": 11.0,
+          "y": 1.9,
+          "w": 1.8,
+          "h": 0.9,
+          "rot": 0,
+          "id": "s25"
+        },
+        {
+          "t": "f",
+          "k": "sofa3",
+          "x": 12.6,
+          "y": 3.2,
+          "w": 2.2,
+          "h": 0.95,
+          "rot": 0,
+          "id": "s26"
+        },
+        {
+          "t": "f",
+          "k": "tv",
+          "x": 12.8,
+          "y": 0.85,
+          "w": 1.8,
+          "h": 0.45,
+          "rot": 0,
+          "id": "s27"
+        },
+        {
+          "t": "w",
+          "x1": 8.36,
+          "y1": 3.87,
+          "x2": 10.432,
+          "y2": 3.87,
+          "th": 0.1,
+          "id": "s28"
+        },
+        {
+          "t": "w",
+          "x1": 10.378,
+          "y1": 3.87,
+          "x2": 10.378,
+          "y2": 4.45,
+          "th": 0.108,
+          "id": "s29"
+        },
+        {
+          "t": "d",
+          "x": 10.378,
+          "y": 4.45,
+          "w": 0.7,
+          "rot": 90,
+          "flip": false,
+          "id": "s30"
+        },
+        {
+          "t": "w",
+          "x1": 10.378,
+          "y1": 5.15,
+          "x2": 10.378,
+          "y2": 6.333,
+          "th": 0.108,
+          "id": "s31"
+        },
+        {
+          "t": "w",
+          "x1": 8.36,
+          "y1": 5.31,
+          "x2": 10.432,
+          "y2": 5.31,
+          "th": 0.1,
+          "id": "s32"
+        },
+        {
+          "t": "f",
+          "k": "shower",
+          "x": 9.13,
+          "y": 3.95,
+          "w": 1.2,
+          "h": 0.8,
+          "rot": 0,
+          "label": "Ducha",
+          "id": "s33"
+        },
+        {
+          "t": "f",
+          "k": "wc",
+          "x": 8.535,
+          "y": 4.625,
+          "w": 0.4,
+          "h": 0.65,
+          "rot": 270,
+          "id": "s34"
+        },
+        {
+          "t": "f",
+          "k": "sink",
+          "x": 9.65,
+          "y": 4.78,
+          "w": 0.6,
+          "h": 0.45,
+          "rot": 180,
+          "id": "s35"
+        },
+        {
+          "t": "f",
+          "k": "bed135",
+          "x": 8.45,
+          "y": 6.45,
+          "w": 1.35,
+          "h": 1.95,
+          "rot": 0,
+          "id": "s36"
+        },
+        {
+          "t": "w",
+          "x1": 11.874,
+          "y1": 5.15,
+          "x2": 15.162,
+          "y2": 5.15,
+          "th": 0.1,
+          "id": "s37"
+        },
+        {
+          "t": "w",
+          "x1": 11.423,
+          "y1": 5.86,
+          "x2": 11.874,
+          "y2": 5.86,
+          "th": 0.135,
+          "id": "s38"
+        },
+        {
+          "t": "w",
+          "x1": 11.369,
+          "y1": 7.279,
+          "x2": 11.369,
+          "y2": 8.541,
+          "th": 0.108,
+          "id": "s39"
+        },
+        {
+          "t": "f",
+          "k": "ward",
+          "x": 11.95,
+          "y": 5.2,
+          "w": 3.15,
+          "h": 0.6,
+          "rot": 0,
+          "label": "Armario 3,1 m",
+          "id": "s40"
+        },
+        {
+          "t": "f",
+          "k": "bed150",
+          "x": 13.2,
+          "y": 6.4,
+          "w": 1.5,
+          "h": 2.0,
+          "rot": 0,
+          "id": "s41"
+        },
+        {
+          "id": "s99",
+          "t": "r",
+          "name": "Dormitorio 2 (armario)",
+          "x": 11.874,
+          "y": 5.2,
+          "w": 3.288,
+          "h": 0.6
+        }
+      ],
+      "nota": "Tu boceto, ajustado a las medidas. Dormitorio 1 de 7,0 a 9,7 m², quitando el tabique con la cocina. En el resto de la cocina, un baño de 1,28 × 2,94 m (3,8 m²) con inodoro, lavabo y ducha, que conserva la mitad de la ventana de la cocina; la pared nueva va al centro de esa ventana para no partir ninguna hoja. La cocina pasa al salón en L (1,3 + 1,4 m de encimera y frigorífico), pegada al baño para compartir tuberías. El baño actual sube 0,5 m hacia el salón (2,6 m², conserva su patinillo) y el dormitorio 3 crece hasta él y se queda también el armario del dormitorio 2: de 5,9 a unos 7,8 m². El dormitorio 2 gana un armario corrido de 3,1 m donde estaba el fondo del salón. La puerta del baño 1 pasa al principio del pasillo, así que la puerta salón-pasillo sobra o tiene que ser corredera. Pendiente de técnico: qué tabiques son de carga, el diámetro de la bajante de la cocina para el inodoro y la salida de humos de la campana."
     }
   ],
   "notas": [

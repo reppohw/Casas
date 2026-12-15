@@ -827,6 +827,353 @@
           "h": 2.61
         }
       ]
+    },
+    {
+      "id": "p2",
+      "name": "Cocina abierta + aseo + dormitorio 3 mayor",
+      "demo": [
+        "m13",
+        "m15",
+        "m20",
+        "m24",
+        "m25",
+        "m26",
+        "m27",
+        "m28"
+      ],
+      "items": [
+        {
+          "t": "r",
+          "name": "Recibidor",
+          "x": 0.2,
+          "y": 0.2,
+          "w": 8.58,
+          "h": 1.31,
+          "id": "q1"
+        },
+        {
+          "t": "r",
+          "name": "Dormitorio 1",
+          "x": 3.6,
+          "y": 1.62,
+          "w": 2.4,
+          "h": 2.93,
+          "id": "q2"
+        },
+        {
+          "t": "r",
+          "name": "Aseo",
+          "x": 6.18,
+          "y": 1.613,
+          "w": 2.09,
+          "h": 1.34,
+          "id": "q3"
+        },
+        {
+          "t": "r",
+          "name": "Cocina",
+          "x": 6.18,
+          "y": 3.05,
+          "w": 2.09,
+          "h": 1.5,
+          "id": "q4"
+        },
+        {
+          "t": "r",
+          "name": "Salón",
+          "x": 8.38,
+          "y": 0.81,
+          "w": 6.78,
+          "h": 3.54,
+          "id": "q5"
+        },
+        {
+          "t": "r",
+          "name": "Salón (fondo)",
+          "x": 11.42,
+          "y": 4.35,
+          "w": 3.74,
+          "h": 1.44,
+          "id": "q6"
+        },
+        {
+          "t": "r",
+          "name": "Baño",
+          "x": 8.36,
+          "y": 4.5,
+          "w": 1.96,
+          "h": 1.5,
+          "id": "q7"
+        },
+        {
+          "t": "r",
+          "name": "Pasillo",
+          "x": 10.43,
+          "y": 4.35,
+          "w": 0.88,
+          "h": 1.65,
+          "id": "q8"
+        },
+        {
+          "t": "r",
+          "name": "Dormitorio 3",
+          "x": 8.36,
+          "y": 6.153,
+          "w": 2.955,
+          "h": 2.388,
+          "id": "q9"
+        },
+        {
+          "t": "r",
+          "name": "Dormitorio 2",
+          "x": 11.423,
+          "y": 5.928,
+          "w": 3.739,
+          "h": 2.613,
+          "id": "q10"
+        },
+        {
+          "t": "w",
+          "x1": 6.0,
+          "y1": 1.559,
+          "x2": 6.2,
+          "y2": 1.559,
+          "th": 0.108,
+          "id": "q11"
+        },
+        {
+          "t": "w",
+          "x1": 6.9,
+          "y1": 1.559,
+          "x2": 8.378,
+          "y2": 1.559,
+          "th": 0.108,
+          "id": "q12"
+        },
+        {
+          "t": "d",
+          "x": 6.2,
+          "y": 1.559,
+          "w": 0.7,
+          "rot": 0,
+          "flip": true,
+          "id": "q13"
+        },
+        {
+          "t": "w",
+          "x1": 6.18,
+          "y1": 3.0,
+          "x2": 8.378,
+          "y2": 3.0,
+          "th": 0.1,
+          "id": "q14"
+        },
+        {
+          "t": "w",
+          "x1": 8.324,
+          "y1": 1.613,
+          "x2": 8.324,
+          "y2": 3.05,
+          "th": 0.108,
+          "id": "q15"
+        },
+        {
+          "t": "f",
+          "k": "shower",
+          "x": 7.27,
+          "y": 1.88,
+          "w": 1.2,
+          "h": 0.8,
+          "rot": 90,
+          "label": "Ducha 80×120",
+          "id": "q16"
+        },
+        {
+          "t": "f",
+          "k": "wc",
+          "x": 7.02,
+          "y": 1.66,
+          "w": 0.4,
+          "h": 0.65,
+          "rot": 0,
+          "id": "q17"
+        },
+        {
+          "t": "f",
+          "k": "sink",
+          "x": 6.25,
+          "y": 2.5,
+          "w": 0.6,
+          "h": 0.45,
+          "rot": 180,
+          "id": "q18"
+        },
+        {
+          "t": "f",
+          "k": "table6",
+          "x": 10.2,
+          "y": 1.6,
+          "w": 1.8,
+          "h": 0.9,
+          "rot": 0,
+          "id": "q22"
+        },
+        {
+          "t": "f",
+          "k": "sofa3",
+          "x": 12.4,
+          "y": 2.6,
+          "w": 2.2,
+          "h": 0.95,
+          "rot": 0,
+          "id": "q23"
+        },
+        {
+          "t": "f",
+          "k": "tv",
+          "x": 12.6,
+          "y": 0.85,
+          "w": 1.8,
+          "h": 0.45,
+          "rot": 0,
+          "id": "q24"
+        },
+        {
+          "t": "w",
+          "x1": 10.324,
+          "y1": 6.07,
+          "x2": 10.47,
+          "y2": 6.07,
+          "th": 0.17,
+          "id": "q25"
+        },
+        {
+          "t": "w",
+          "x1": 11.27,
+          "y1": 6.07,
+          "x2": 11.369,
+          "y2": 6.07,
+          "th": 0.17,
+          "id": "q26"
+        },
+        {
+          "t": "d",
+          "x": 10.47,
+          "y": 6.07,
+          "w": 0.8,
+          "rot": 0,
+          "flip": true,
+          "id": "q27"
+        },
+        {
+          "t": "w",
+          "x1": 11.369,
+          "y1": 6.07,
+          "x2": 11.369,
+          "y2": 8.541,
+          "th": 0.108,
+          "id": "q28"
+        },
+        {
+          "t": "f",
+          "k": "bed135",
+          "x": 8.55,
+          "y": 6.45,
+          "w": 1.35,
+          "h": 1.95,
+          "rot": 0,
+          "id": "q29"
+        },
+        {
+          "t": "f",
+          "k": "ward",
+          "x": 10.25,
+          "y": 7.45,
+          "w": 1.5,
+          "h": 0.6,
+          "rot": 90,
+          "label": "Armario 1,5 m",
+          "id": "q30"
+        },
+        {
+          "t": "w",
+          "x1": 11.423,
+          "y1": 5.86,
+          "x2": 11.95,
+          "y2": 5.86,
+          "th": 0.135,
+          "id": "q31"
+        },
+        {
+          "t": "w",
+          "x1": 12.75,
+          "y1": 5.86,
+          "x2": 15.162,
+          "y2": 5.86,
+          "th": 0.135,
+          "id": "q32"
+        },
+        {
+          "t": "d",
+          "x": 11.95,
+          "y": 5.86,
+          "w": 0.8,
+          "rot": 0,
+          "flip": true,
+          "id": "q33"
+        },
+        {
+          "t": "f",
+          "k": "bed150",
+          "x": 13.2,
+          "y": 6.4,
+          "w": 1.5,
+          "h": 2.0,
+          "rot": 0,
+          "id": "q34"
+        },
+        {
+          "t": "f",
+          "k": "ward",
+          "x": 10.85,
+          "y": 7.2,
+          "w": 1.8,
+          "h": 0.6,
+          "rot": 90,
+          "label": "Armario 1,8 m",
+          "id": "q35"
+        },
+        {
+          "id": "q90",
+          "t": "f",
+          "k": "fridge",
+          "x": 6.2,
+          "y": 3.83,
+          "w": 0.7,
+          "h": 0.7
+        },
+        {
+          "id": "q91",
+          "t": "f",
+          "k": "counter",
+          "x": 6.9,
+          "y": 3.93,
+          "w": 1.37,
+          "h": 0.6,
+          "label": "Encimera 1,4 m"
+        },
+        {
+          "id": "q92",
+          "t": "f",
+          "k": "counter",
+          "x": 8.4,
+          "y": 3.73,
+          "w": 1.9,
+          "h": 0.6,
+          "label": "Encimera 1,9 m"
+        }
+      ],
+      "nota": "Tres cambios. 1) Cocina abierta al salón: se quita el tabique entre cocina y salón y la cocina se hace en L: frigorífico y 1,4 m de encimera en el hueco de la cocina actual y otros 1,9 m a lo largo de la pared del baño, ya en el salón (3,3 m de encimera en total, frente a unos 2 m hoy). 2) Aseo de 2,8 m² (2,09 × 1,34 m) en la parte de arriba de la cocina actual, con inodoro, lavabo y ducha de 80 × 120 cm, y puerta propia desde el recibidor. Queda pegado al patinillo (⊠) de esa esquina, por donde pueden ir los desagües. 3) El dormitorio 3 pasa de 5,9 a 7,1 m² (2,96 × 2,39 m) quedándose el final del pasillo y los dos armarios. El dormitorio 2 deja de abrir al pasillo y se le hace una puerta nueva desde el fondo del salón, con un armario nuevo de 1,8 m. Antes de dar nada por hecho, hay que confirmar con un técnico que el tabique cocina-salón no es de carga y que el patinillo admite el desagüe del aseo."
     }
   ],
   "notas": [

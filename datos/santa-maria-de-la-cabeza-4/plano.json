@@ -1715,11 +1715,10 @@
   },
   {
    "id": "p4",
-   "name": "Tu esbozo 2: baño en la cocina + cocina abierta",
+   "name": "Tu esbozo 2 · A: dormitorio 3 grande, salón intacto",
    "demo": [
     "m13",
     "m14",
-    "m24",
     "m28"
    ],
    "items": [
@@ -1769,24 +1768,6 @@
      "h": 3.54
     },
     {
-     "id": "b5",
-     "t": "r",
-     "name": "Salón + cocina (fondo)",
-     "x": 11.42,
-     "y": 4.35,
-     "w": 3.74,
-     "h": 0.9
-    },
-    {
-     "id": "b5b",
-     "t": "r",
-     "name": "Salón + cocina (ventana)",
-     "x": 14.65,
-     "y": 5.25,
-     "w": 0.51,
-     "h": 0.54
-    },
-    {
      "id": "b6",
      "t": "r",
      "name": "Baño",
@@ -1803,51 +1784,6 @@
      "y": 4.35,
      "w": 0.88,
      "h": 2.79
-    },
-    {
-     "id": "b8",
-     "t": "r",
-     "name": "Dormitorio 3",
-     "x": 8.36,
-     "y": 6.15,
-     "w": 1.96,
-     "h": 2.39
-    },
-    {
-     "id": "b9",
-     "t": "r",
-     "name": "Dormitorio 3 (ampliación)",
-     "x": 10.32,
-     "y": 7.28,
-     "w": 0.41,
-     "h": 1.26
-    },
-    {
-     "id": "b10",
-     "t": "r",
-     "name": "Dormitorio 3 (armario)",
-     "x": 10.73,
-     "y": 7.28,
-     "w": 0.6,
-     "h": 1.26
-    },
-    {
-     "id": "b11",
-     "t": "r",
-     "name": "Dormitorio 2",
-     "x": 11.42,
-     "y": 5.93,
-     "w": 3.74,
-     "h": 2.61
-    },
-    {
-     "id": "b13",
-     "t": "r",
-     "name": "Dormitorio 2 (armario)",
-     "x": 11.87,
-     "y": 5.35,
-     "w": 2.68,
-     "h": 0.58
     },
     {
      "id": "n1",
@@ -1902,51 +1838,6 @@
      "x2": 8.325,
      "y2": 4.55,
      "th": 0.11
-    },
-    {
-     "id": "n7",
-     "t": "w",
-     "x1": 11.87,
-     "y1": 5.3,
-     "x2": 14.6,
-     "y2": 5.3,
-     "th": 0.1
-    },
-    {
-     "id": "n8",
-     "t": "w",
-     "x1": 14.6,
-     "y1": 5.25,
-     "x2": 14.6,
-     "y2": 5.93,
-     "th": 0.1
-    },
-    {
-     "id": "n9",
-     "t": "w",
-     "x1": 14.6,
-     "y1": 5.86,
-     "x2": 15.162,
-     "y2": 5.86,
-     "th": 0.135
-    },
-    {
-     "id": "n10",
-     "t": "w",
-     "x1": 11.423,
-     "y1": 5.86,
-     "x2": 11.874,
-     "y2": 5.86,
-     "th": 0.135
-    },
-    {
-     "id": "n11",
-     "t": "w",
-     "x1": 11.37,
-     "y1": 7.28,
-     "x2": 11.37,
-     "y2": 8.541,
-     "th": 0.08
     },
     {
      "id": "f1",
@@ -2053,7 +1944,52 @@
      "rot": 0
     },
     {
-     "id": "f11",
+     "id": "c1",
+     "t": "r",
+     "name": "Dormitorio 3",
+     "x": 8.36,
+     "y": 6.15,
+     "w": 1.96,
+     "h": 2.39
+    },
+    {
+     "id": "c2",
+     "t": "r",
+     "name": "Dormitorio 3 (ampliación)",
+     "x": 10.32,
+     "y": 7.28,
+     "w": 1.98,
+     "h": 1.26
+    },
+    {
+     "id": "c3",
+     "t": "r",
+     "name": "Dormitorio 3 (armario)",
+     "x": 12.3,
+     "y": 7.28,
+     "w": 0.6,
+     "h": 1.26
+    },
+    {
+     "id": "c4",
+     "t": "w",
+     "x1": 11.42,
+     "y1": 7.21,
+     "x2": 13.0,
+     "y2": 7.21,
+     "th": 0.14
+    },
+    {
+     "id": "c5",
+     "t": "w",
+     "x1": 12.95,
+     "y1": 7.21,
+     "x2": 12.95,
+     "y2": 8.541,
+     "th": 0.1
+    },
+    {
+     "id": "c6",
      "t": "f",
      "k": "bed135",
      "x": 8.45,
@@ -2063,39 +1999,461 @@
      "rot": 0
     },
     {
-     "id": "f12",
+     "id": "c7",
+     "t": "f",
+     "k": "desk",
+     "x": 10.55,
+     "y": 7.33,
+     "w": 1.2,
+     "h": 0.6,
+     "rot": 0
+    },
+    {
+     "id": "c8",
      "t": "f",
      "k": "ward",
-     "x": 10.43,
-     "y": 7.625,
+     "x": 12.0,
+     "y": 7.61,
      "w": 1.2,
      "h": 0.6,
      "rot": 90,
-     "label": "Armario"
+     "label": "Armario 1,2 m"
     },
     {
-     "id": "f13",
+     "id": "a1",
+     "t": "r",
+     "name": "Salón + cocina (fondo)",
+     "x": 11.42,
+     "y": 4.35,
+     "w": 3.74,
+     "h": 1.44
+    },
+    {
+     "id": "a2",
+     "t": "r",
+     "name": "Dormitorio 2",
+     "x": 13.0,
+     "y": 5.93,
+     "w": 2.16,
+     "h": 2.61
+    },
+    {
+     "id": "a3",
+     "t": "r",
+     "name": "Dormitorio 2 (entrada)",
+     "x": 11.42,
+     "y": 5.93,
+     "w": 1.58,
+     "h": 1.21
+    },
+    {
+     "id": "a4",
      "t": "f",
      "k": "ward",
-     "x": 11.92,
-     "y": 5.35,
-     "w": 2.6,
-     "h": 0.55,
+     "x": 12.15,
+     "y": 5.95,
+     "w": 1.4,
+     "h": 0.6,
      "rot": 0,
-     "label": "Armario 2,6 m"
+     "label": "Armario 1,4 m"
     },
     {
-     "id": "f14",
+     "id": "a5",
      "t": "f",
      "k": "bed150",
-     "x": 13.2,
-     "y": 6.4,
+     "x": 13.64,
+     "y": 5.95,
      "w": 1.5,
      "h": 2.0,
      "rot": 0
     }
    ],
-   "nota": "Tu esbozo 2, ajustado a las ventanas del plano. La pared que dibujaste entre el dormitorio 1 y el baño caía justo en medio de la ventana de la cocina (6,50–7,45 m), así que el baño 2 va en horizontal, arriba, pegado al recibidor: 2,09 × 1,39 m (2,9 m²) con ducha de 80 × 120, inodoro y lavabo, donde ya están el agua y el desagüe de la cocina. No tiene ventana, así que lleva extractor a conducto (lo permite la normativa, el CTE). Se entra desde el recibidor, no desde la cocina ni un dormitorio, sin tocar la caja con aspa (⊠) del recibidor. El dormitorio 1 se queda con la parte de abajo de la cocina y con su ventana: 10,3 m² y dos ventanas. La cocina va en L en la esquina del salón, contra la pared del baño 2 (encimera de 2,65 m con el fregadero) y la del baño 1 (1,35 m con la placa); se cierra el hueco de la puerta actual de la cocina. La isla (1,8 × 0,9) deja 1 m de paso por los dos lados. Dormitorio 2: armario de 60 cm de fondo y 2,6 m de largo en el fondo del salón, parando antes de la ventana del fondo, que sigue siendo del salón; el fondo del salón se queda en una franja de 0,9 m. Dormitorio 3: se tira el tabique entre los dos armarios de 50 cm del fondo del pasillo y se hace uno de 60 cm hacia el dormitorio 3; el dormitorio 2 pierde su armario pequeño pero gana el de 2,6 m. No hace falta quitarle la franja al dormitorio 2. Pendiente de técnico: tabiques de carga, bajantes, salida de humos de la campana y declaración responsable."
+   "nota": "Izquierda: baño 2 de 2,9 m² arriba, pegado al recibidor y con puerta a él, sobre el agua de la cocina actual; sin ventana, con extractor. Dormitorio 1 con el resto de la cocina y su ventana: 10,3 m². Cocina en L contra las paredes de los dos baños y una isla con 1 m de paso. Dormitorio 3: se queda con toda la franja de abajo, los dos armarios del fondo del pasillo y 1,5 m del dormitorio 2, hasta 7,9 m² (antes 5,9), con armario de 60 cm y sitio para un escritorio; el radiador de esa franja pasa a ser suyo. Dormitorio 2: pierde esa franja y se queda en 7,5 m² con armario de 1,4 m y la cama de 150 junto a su ventana. El fondo del salón no se toca y conserva su ventana; no hay armario contra ninguna ventana. Pendiente de técnico: tabiques de carga, bajantes, salida de humos de la campana."
+  },
+  {
+   "id": "p5",
+   "name": "Tu esbozo 2 · B: el dormitorio 2 se queda el fondo del salón",
+   "demo": [
+    "m13",
+    "m14",
+    "m24",
+    "m28"
+   ],
+   "items": [
+    {
+     "id": "b1",
+     "t": "r",
+     "name": "Recibidor",
+     "x": 0.2,
+     "y": 0.2,
+     "w": 8.58,
+     "h": 1.31
+    },
+    {
+     "id": "b2",
+     "t": "r",
+     "name": "Dormitorio 1",
+     "x": 3.604,
+     "y": 1.613,
+     "w": 2.396,
+     "h": 2.937
+    },
+    {
+     "id": "b2b",
+     "t": "r",
+     "name": "Dormitorio 1 (ventana)",
+     "x": 6.0,
+     "y": 3.1,
+     "w": 2.27,
+     "h": 1.45
+    },
+    {
+     "id": "b3",
+     "t": "r",
+     "name": "Baño 2",
+     "x": 6.18,
+     "y": 1.613,
+     "w": 2.09,
+     "h": 1.387
+    },
+    {
+     "id": "b4",
+     "t": "r",
+     "name": "Salón + cocina",
+     "x": 8.38,
+     "y": 0.81,
+     "w": 6.78,
+     "h": 3.54
+    },
+    {
+     "id": "b6",
+     "t": "r",
+     "name": "Baño",
+     "x": 8.36,
+     "y": 4.5,
+     "w": 1.96,
+     "h": 1.48
+    },
+    {
+     "id": "b7",
+     "t": "r",
+     "name": "Pasillo",
+     "x": 10.43,
+     "y": 4.35,
+     "w": 0.88,
+     "h": 2.79
+    },
+    {
+     "id": "n1",
+     "t": "w",
+     "x1": 6.09,
+     "y1": 1.613,
+     "x2": 6.09,
+     "y2": 3.05,
+     "th": 0.18
+    },
+    {
+     "id": "n2",
+     "t": "w",
+     "x1": 6.0,
+     "y1": 3.05,
+     "x2": 8.27,
+     "y2": 3.05,
+     "th": 0.1
+    },
+    {
+     "id": "n3",
+     "t": "w",
+     "x1": 6.0,
+     "y1": 1.559,
+     "x2": 6.35,
+     "y2": 1.559,
+     "th": 0.108
+    },
+    {
+     "id": "n4",
+     "t": "w",
+     "x1": 7.05,
+     "y1": 1.559,
+     "x2": 8.378,
+     "y2": 1.559,
+     "th": 0.108
+    },
+    {
+     "id": "n5",
+     "t": "d",
+     "x": 6.35,
+     "y": 1.559,
+     "w": 0.7,
+     "rot": 0,
+     "flip": true
+    },
+    {
+     "id": "n6",
+     "t": "w",
+     "x1": 8.325,
+     "y1": 3.63,
+     "x2": 8.325,
+     "y2": 4.55,
+     "th": 0.11
+    },
+    {
+     "id": "f1",
+     "t": "f",
+     "k": "shower",
+     "x": 7.42,
+     "y": 1.66,
+     "w": 0.8,
+     "h": 1.2,
+     "rot": 0,
+     "label": "Ducha 80×120"
+    },
+    {
+     "id": "f2",
+     "t": "f",
+     "k": "wc",
+     "x": 6.25,
+     "y": 2.3,
+     "w": 0.4,
+     "h": 0.65,
+     "rot": 270
+    },
+    {
+     "id": "f3",
+     "t": "f",
+     "k": "sink",
+     "x": 6.75,
+     "y": 2.5,
+     "w": 0.6,
+     "h": 0.45,
+     "rot": 180
+    },
+    {
+     "id": "f4",
+     "t": "f",
+     "k": "counter",
+     "x": 7.355,
+     "y": 2.725,
+     "w": 2.65,
+     "h": 0.6,
+     "rot": 90,
+     "label": "Encimera 2,65 m + fregadero"
+    },
+    {
+     "id": "f5",
+     "t": "f",
+     "k": "counter",
+     "x": 8.98,
+     "y": 3.75,
+     "w": 1.35,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Placa"
+    },
+    {
+     "id": "f6",
+     "t": "f",
+     "k": "island",
+     "x": 9.98,
+     "y": 1.85,
+     "w": 1.8,
+     "h": 0.9,
+     "rot": 0,
+     "label": "Isla"
+    },
+    {
+     "id": "f7",
+     "t": "f",
+     "k": "table6",
+     "x": 12.3,
+     "y": 1.3,
+     "w": 1.8,
+     "h": 0.9,
+     "rot": 0
+    },
+    {
+     "id": "f8",
+     "t": "f",
+     "k": "sofa3",
+     "x": 12.6,
+     "y": 3.2,
+     "w": 2.2,
+     "h": 0.95,
+     "rot": 0
+    },
+    {
+     "id": "f9",
+     "t": "f",
+     "k": "bed150",
+     "x": 4.0,
+     "y": 2.45,
+     "w": 1.5,
+     "h": 2.0,
+     "rot": 0
+    },
+    {
+     "id": "f10",
+     "t": "f",
+     "k": "desk",
+     "x": 6.6,
+     "y": 3.85,
+     "w": 1.2,
+     "h": 0.6,
+     "rot": 0
+    },
+    {
+     "id": "c1",
+     "t": "r",
+     "name": "Dormitorio 3",
+     "x": 8.36,
+     "y": 6.15,
+     "w": 1.96,
+     "h": 2.39
+    },
+    {
+     "id": "c2",
+     "t": "r",
+     "name": "Dormitorio 3 (ampliación)",
+     "x": 10.32,
+     "y": 7.28,
+     "w": 1.98,
+     "h": 1.26
+    },
+    {
+     "id": "c3",
+     "t": "r",
+     "name": "Dormitorio 3 (armario)",
+     "x": 12.3,
+     "y": 7.28,
+     "w": 0.6,
+     "h": 1.26
+    },
+    {
+     "id": "c4",
+     "t": "w",
+     "x1": 11.42,
+     "y1": 7.21,
+     "x2": 13.0,
+     "y2": 7.21,
+     "th": 0.14
+    },
+    {
+     "id": "c5",
+     "t": "w",
+     "x1": 12.95,
+     "y1": 7.21,
+     "x2": 12.95,
+     "y2": 8.541,
+     "th": 0.1
+    },
+    {
+     "id": "c6",
+     "t": "f",
+     "k": "bed135",
+     "x": 8.45,
+     "y": 6.3,
+     "w": 1.35,
+     "h": 1.95,
+     "rot": 0
+    },
+    {
+     "id": "c7",
+     "t": "f",
+     "k": "desk",
+     "x": 10.55,
+     "y": 7.33,
+     "w": 1.2,
+     "h": 0.6,
+     "rot": 0
+    },
+    {
+     "id": "c8",
+     "t": "f",
+     "k": "ward",
+     "x": 12.0,
+     "y": 7.61,
+     "w": 1.2,
+     "h": 0.6,
+     "rot": 90,
+     "label": "Armario 1,2 m"
+    },
+    {
+     "id": "d1",
+     "t": "r",
+     "name": "Salón + cocina (fondo)",
+     "x": 11.42,
+     "y": 4.35,
+     "w": 3.74,
+     "h": 0.3
+    },
+    {
+     "id": "d2",
+     "t": "w",
+     "x1": 11.42,
+     "y1": 4.7,
+     "x2": 15.162,
+     "y2": 4.7,
+     "th": 0.1
+    },
+    {
+     "id": "d3",
+     "t": "w",
+     "x1": 11.423,
+     "y1": 5.86,
+     "x2": 11.874,
+     "y2": 5.86,
+     "th": 0.135
+    },
+    {
+     "id": "d4",
+     "t": "r",
+     "name": "Dormitorio 2",
+     "x": 11.87,
+     "y": 4.75,
+     "w": 3.29,
+     "h": 2.39
+    },
+    {
+     "id": "d5",
+     "t": "r",
+     "name": "Dormitorio 2 (entrada)",
+     "x": 11.42,
+     "y": 5.93,
+     "w": 0.45,
+     "h": 1.21
+    },
+    {
+     "id": "d6",
+     "t": "r",
+     "name": "Dormitorio 2 (fondo)",
+     "x": 13.0,
+     "y": 7.14,
+     "w": 2.16,
+     "h": 1.4
+    },
+    {
+     "id": "d7",
+     "t": "f",
+     "k": "bed150",
+     "x": 12.6,
+     "y": 4.8,
+     "w": 1.5,
+     "h": 2.0,
+     "rot": 0
+    },
+    {
+     "id": "d8",
+     "t": "f",
+     "k": "ward",
+     "x": 13.05,
+     "y": 7.94,
+     "w": 2.05,
+     "h": 0.58,
+     "rot": 0,
+     "label": "Armario 2 m"
+    }
+   ],
+   "nota": "Izquierda: baño 2 de 2,9 m² arriba, pegado al recibidor y con puerta a él, sobre el agua de la cocina actual; sin ventana, con extractor. Dormitorio 1 con el resto de la cocina y su ventana: 10,3 m². Cocina en L contra las paredes de los dos baños y una isla con 1 m de paso. Dormitorio 3: se queda con toda la franja de abajo, los dos armarios del fondo del pasillo y 1,5 m del dormitorio 2, hasta 7,9 m² (antes 5,9), con armario de 60 cm y sitio para un escritorio; el radiador de esa franja pasa a ser suyo. Dormitorio 2: compensa subiendo al fondo del salón y se queda con su ventana: unos 11,8 m², con dos ventanas, la cama de 150 arriba y un armario de 2 m abajo, contra la fachada sin ventana. El tabique nuevo con el salón va a 4,70 m para no tocar el radiador (⊠) del salón. Contra: el salón-cocina se queda con una sola ventana de 1 m para unos 25 m²; será más oscuro y hay que comprobar con el técnico que cumple la luz mínima. Pendiente de técnico: tabiques de carga, bajantes, salida de humos de la campana."
   }
  ],
  "notas": [

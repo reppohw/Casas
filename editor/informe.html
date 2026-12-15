@@ -251,10 +251,13 @@ function drawPlan(svg,pl,prop,month,o){o=o||{};const hasSun=Object.keys(pl.sol||
    h+=`<g transform="translate(${i.x} ${i.y}) rotate(${i.rot||0} ${i.w/2} ${i.h/2})"><rect width="${i.w}" height="${i.h}" rx=".03" fill="var(--bg)" stroke="var(--mut)" stroke-width=".012"/>${T(i.w/2,i.h/2,lab,fs,'fill="var(--mut)" text-anchor="middle" dominant-baseline="middle"')}</g>`}});
  // cotas de cada estancia (ancho abajo, fondo a la derecha) y nombre + m² en el centro
  const tick=(x,y)=>`<line x1="${x-.04}" y1="${y+.04}" x2="${x+.04}" y2="${y-.04}" stroke="var(--slate)" stroke-width=".012"/>`;
+ const base=n=>String(n||'').replace(/\s*\(.*\)\s*$/,'');const G={};rooms.forEach(r=>{const k=base(r.name),g=G[k]=G[k]||{n:0,tot:0,big:null};g.n++;g.tot+=r.w*r.h;if(!g.big||r.w*r.h>g.big.w*g.big.h)g.big=r});
  rooms.forEach(r=>{const fs=Math.min(.2,Math.max(.13,Math.min(r.w,r.h)*.14)),cf=Math.min(.14,Math.max(.085,Math.min(r.w,r.h)*.06));
   if(r.w>=.6){const y=r.y+r.h-.13,a=r.x+.06,b=r.x+r.w-.06;h+=`<line x1="${a}" y1="${y}" x2="${b}" y2="${y}" stroke="var(--slate)" stroke-width=".008"/>`+tick(a,y)+tick(b,y)+T((a+b)/2,y-.035,num(r.w,2),cf,'fill="var(--slate)" text-anchor="middle"')}
   if(r.h>=.6){const x=r.x+r.w-.13,a=r.y+.06,b=r.y+r.h-.06;h+=`<line x1="${x}" y1="${a}" x2="${x}" y2="${b}" stroke="var(--slate)" stroke-width=".008"/>`+tick(x,a)+tick(x,b)+T(x-.035,(a+b)/2,num(r.h,2),cf,`fill="var(--slate)" text-anchor="middle" transform="rotate(-90 ${x-.035} ${(a+b)/2})"`)}
-  const cx=r.x+r.w/2-.06,cy=r.y+r.h/2-.06;h+=T(cx,cy,r.name,fs,'font-weight="700" text-anchor="middle"')+T(cx,cy+fs*1.15,num(r.w*r.h,2)+' m²',fs*.85,'fill="var(--mut)" text-anchor="middle"')});
+  const cx=r.x+r.w/2-.06,cy=r.y+r.h/2-.06,g=G[base(r.name)],main=g.n>1&&g.big===r,part=g.n>1&&!main,sub=part?r.name.slice(base(r.name).length).replace(/^\s*\(|\)$/g,''):'';
+  h+=T(cx,cy,part?(sub||r.name):r.name,part?Math.min(fs,.13):fs,`font-weight="${part?400:700}" text-anchor="middle"${part?' fill="var(--mut)"':''}`)+T(cx,cy+fs*1.15,num(r.w*r.h,2)+' m²',(part?Math.min(fs,.13):fs)*.85,'fill="var(--mut)" text-anchor="middle"');
+  if(main)h+=T(cx,cy+fs*2.25,num(g.tot,2)+' m² en total',fs*.85,'fill="var(--ink)" font-weight="700" text-anchor="middle"')});
  // largo de cada muro nuevo
  nuevos.forEach(({i})=>{const L=Math.hypot(i.x2-i.x1,i.y2-i.y1);if(L<.4)return;const mx=(i.x1+i.x2)/2,my=(i.y1+i.y2)/2,ang=Math.atan2(i.y2-i.y1,i.x2-i.x1)*180/Math.PI,a2=ang>90||ang<-90?ang+180:ang,off=(i.th||.1)/2+.06;
   const nx=-Math.sin(a2*Math.PI/180)*off,ny=Math.cos(a2*Math.PI/180)*off;h+=T(mx-nx,my-ny,num(L,2),.11,`fill="var(--red)" font-weight="700" text-anchor="middle" transform="rotate(${a2} ${mx-nx} ${my-ny})"`)});

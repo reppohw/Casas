@@ -69,7 +69,7 @@ td.pos{color:var(--slate)}
 .plan svg{display:block;width:100%;height:auto;max-height:560px}
 .plan svg text{font-family:Inter,sans-serif;paint-order:stroke;stroke:var(--bg);stroke-linejoin:round}
 .pc{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
-.op{gap:18px;font-size:14px;color:var(--mut)}.op label{display:flex;align-items:center;gap:6px;min-height:32px;cursor:pointer}.op input{width:18px;height:18px}
+.op{gap:18px;font-size:14px;color:var(--mut)}.op label{display:flex;align-items:center;gap:6px;min-height:32px;cursor:pointer}.op input{width:18px;height:18px}.dlb{display:flex;gap:6px;flex-wrap:wrap}.nodl .dlb{display:none}.dlm:empty{display:none}
 .pill{min-height:44px;padding:6px 14px;border:1px solid var(--line);background:var(--bg);border-radius:22px;cursor:pointer;font-size:15px}
 .pill[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .nota{background:var(--panel);padding:12px 14px;font-size:15px;margin:8px 0 0}
@@ -271,7 +271,7 @@ function ficha(p){const a=p.anuncio,c=p.catastro||{},inm=c.inmueble||{},m=p.manu
  let plan='';if(pl&&((pl.muros||[]).length||pl.fondo)){const props=pl.propuestas||[];const has=Object.keys(pl.sol||{}).length;
   plan=`<div class="pc" role="group" aria-label="Versión del plano"><button class="pill" data-pl="${esc(p.id)}" data-v="-1" aria-pressed="true">Como está hoy</button>${props.map((q,i)=>`<button class="pill" data-pl="${esc(p.id)}" data-v="${i}" aria-pressed="false">${esc(q.name)}</button>`).join('')}</div>
   ${has?`<div class="pc"><label for="m-${esc(p.id)}" class="muted" style="align-self:center">Sol el día 21 de</label><select id="m-${esc(p.id)}" data-mes="${esc(p.id)}">${MESES.map((n,i)=>`<option value="${i}">${n}</option>`).join('')}</select></div>`:''}
-  <div class="pc op"><label><input type="checkbox" data-op="${esc(p.id)}" data-k="bg"> Plano del anuncio de fondo</label><label><input type="checkbox" data-op="${esc(p.id)}" data-k="mue"> Muebles</label></div>
+  <div class="pc op"><label><input type="checkbox" data-op="${esc(p.id)}" data-k="bg"> Plano del anuncio de fondo</label><label><input type="checkbox" data-op="${esc(p.id)}" data-k="mue"> Muebles</label><span class="dlb"><button class="pill" data-dl="${esc(p.id)}" data-f="png">Descargar imagen (PNG)</button> <button class="pill" data-dl="${esc(p.id)}" data-f="svg">SVG</button></span></div><p class="muted dlm" id="dm-${esc(p.id)}" role="status"></p>
   <div class="plan"><svg id="s-${esc(p.id)}" role="img" aria-label="Plano de ${esc(p.nombre)}"></svg></div><p class="nota" id="n-${esc(p.id)}" hidden></p>
   <p class="muted" style="margin-top:6px">${esc(pl.origen||'Plano calcado a escala.')} Muros con relleno gris: fachada o estructura; blancos: tabiques. En las propuestas, lo discontinuo y clarito es lo que se quita y lo rojo lo nuevo, con su largo en metros. Las cotas azules son el ancho y el fondo de cada estancia${has?'; amarillo: sol directo':''}. Para editarlo: <code>./pisos plano ${esc(p.id.split('-')[0])}</code></p>`}
  else plan=`<div class="warn">Todavía no hay plano a escala. Cuando tengas la imagen del plano, abre <code>./pisos plano ${esc(p.id.split('-')[0])}</code>, arrástrala encima y calca muros y estancias.</div>`;
@@ -306,7 +306,29 @@ function upd(){head();numeros();fichas();scores()}
 $('#repo').href=D.repo;
 $('#pie').innerHTML=`Sistema de pisos ${esc(D.version)} · generado el ${esc(fecha)}. Los cuatro pisos de prueba salen del BRIEF; sus datos de sol, Catastro y planos vienen de análisis anteriores. Las cifras de reforma son estimaciones con los precios de la hoja Supuestos del Excel.`;
 head();numeros();comp();fichas();wpesos();scores();
+// ---------------- descargar el plano (PNG o SVG, siempre en colores claros)
+let DL=null;const inArt=!!(window.claude&&window.claude.use);
+if(inArt){document.body.classList.add('nodl');window.claude.use('downloads').then(d=>{DL=d;if(d)document.body.classList.remove('nodl')}).catch(()=>{})}
+const slug=t=>String(t).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,60).replace(/^-|-$/g,'');
+function svgExport(svg,titulo){const vb=svg.viewBox.baseVal,c=svg.cloneNode(true),W=2400,H=Math.round(W*vb.height/vb.width);
+ c.setAttribute('xmlns','http://www.w3.org/2000/svg');c.setAttribute('width',W);c.setAttribute('height',H);c.setAttribute('font-family','Inter, Arial, Helvetica, sans-serif');c.removeAttribute('id');
+ const r=document.createElementNS('http://www.w3.org/2000/svg','rect');['x','y','width','height'].forEach((k,i)=>r.setAttribute(k,[vb.x,vb.y,vb.width,vb.height][i]));r.setAttribute('fill','#ffffff');c.insertBefore(r,c.firstChild);
+ const t=document.createElementNS('http://www.w3.org/2000/svg','text');t.setAttribute('x',vb.x+.2);t.setAttribute('y',vb.y+.38);t.setAttribute('font-size','.26');t.setAttribute('font-weight','600');t.setAttribute('fill','#1b2430');t.textContent=titulo;c.appendChild(t);
+ const tmp=document.createElement('div');tmp.style.colorScheme='light';document.body.appendChild(tmp);const cache={};
+ const txt=new XMLSerializer().serializeToString(c).replace(/var\(--([a-z0-9-]+)\)/g,(m,n)=>{if(!(n in cache)){tmp.style.color=m;cache[n]=getComputedStyle(tmp).color}return cache[n]});
+ tmp.remove();return{txt,W,H}}
+function guardar(nombre,data,msg){if(inArt){if(!DL){msg('La descarga no está disponible en esta vista.');return}
+  DL.save({filename:nombre,data}).then(()=>msg('Descargado: '+nombre)).catch(e=>msg(e&&e.code==='declined'?'Descarga cancelada.':'No se pudo descargar ('+((e&&e.code)||'error')+').'))}
+ else{const u=URL.createObjectURL(data instanceof Blob?data:new Blob([data],{type:'image/svg+xml'})),a=document.createElement('a');a.href=u;a.download=nombre;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);msg('Descargado: '+nombre)}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-dl]');if(!b)return;const p=P.find(x=>x.id===b.dataset.dl),st2=pv[p.id];const prop=st2.v>=0?p.plano.propuestas[st2.v]:null;
+ const msgEl=document.getElementById('dm-'+p.id),msg=t=>{msgEl.textContent=t};const titulo=p.nombre+' · '+(prop?prop.name:'Como está hoy');
+ const base=slug(p.id)+'-'+(prop?slug(prop.id+'-'+prop.name):'actual');const{txt,W,H}=svgExport(document.getElementById('s-'+p.id),titulo);
+ if(b.dataset.f==='svg'){guardar(base+'.svg',txt,msg);return}
+ msg('Preparando la imagen…');const img=new Image(),u=URL.createObjectURL(new Blob([txt],{type:'image/svg+xml'}));
+ img.onload=()=>{const cv=document.createElement('canvas');cv.width=W;cv.height=H;const g=cv.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,W,H);g.drawImage(img,0,0,W,H);URL.revokeObjectURL(u);cv.toBlob(bl=>bl?guardar(base+'.png',bl,msg):msg('No se pudo crear la imagen.'),'image/png')};
+ img.onerror=()=>{URL.revokeObjectURL(u);msg('No se pudo crear la imagen; prueba con SVG.')};img.src=u});
 }
+
 </script>
 </body>
 </html>

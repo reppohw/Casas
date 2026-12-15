@@ -243,7 +243,6 @@ function drawPlan(svg,pl,prop,month,o){o=o||{};const hasSun=Object.keys(pl.sol||
  [...vivos,...nuevos].forEach(w=>{h+=`<polygon points="${pts(w.q)}" fill="${w.i?'var(--red)':'var(--ink)'}" stroke="${w.i?'var(--red)':'var(--ink)'}" stroke-width=".03" stroke-linejoin="miter"/>`});
  vivos.forEach(w=>{h+=`<polygon points="${pts(w.q)}" fill="${w.ext?'var(--wallf)':'var(--bg)'}"/>`});
  nuevos.forEach(w=>{h+=`<polygon points="${pts(w.q)}" fill="var(--newf)"/>`});
- (pl.huecos||[]).forEach(d=>{h+=`<path d="${esc(d)}" fill="none" stroke="var(--mut)" stroke-width=".012"/>`});
  (pl.ventanas||[]).forEach(v=>{const G=winG(v),k=.05;h+=`<line x1="${v.a[0]+G.nx*k}" y1="${v.a[1]+G.ny*k}" x2="${v.b[0]+G.nx*k}" y2="${v.b[1]+G.ny*k}" stroke="var(--slate)" stroke-width=".015"/><line x1="${v.a[0]-G.nx*k}" y1="${v.a[1]-G.ny*k}" x2="${v.b[0]-G.nx*k}" y2="${v.b[1]-G.ny*k}" stroke="var(--slate)" stroke-width=".015"/>`});
  if(prop)prop.items.forEach(i=>{
   if(i.t==='d'){const s=i.flip?-1:1;h+=`<g transform="translate(${i.x} ${i.y}) rotate(${i.rot||0})"><path d="M0 0L0 ${-s*i.w}A${i.w} ${i.w} 0 0 ${s>0?1:0} ${i.w} 0" fill="none" stroke="var(--red)" stroke-width=".012"/><line x1="0" y1="0" x2="0" y2="${-s*i.w}" stroke="var(--red)" stroke-width=".025"/></g>`}
@@ -261,6 +260,7 @@ function drawPlan(svg,pl,prop,month,o){o=o||{};const hasSun=Object.keys(pl.sol||
  // largo de cada muro nuevo
  nuevos.forEach(({i})=>{const L=Math.hypot(i.x2-i.x1,i.y2-i.y1);if(L<.4)return;const mx=(i.x1+i.x2)/2,my=(i.y1+i.y2)/2,ang=Math.atan2(i.y2-i.y1,i.x2-i.x1)*180/Math.PI,a2=ang>90||ang<-90?ang+180:ang,off=(i.th||.1)/2+.06;
   const nx=-Math.sin(a2*Math.PI/180)*off,ny=Math.cos(a2*Math.PI/180)*off;h+=T(mx-nx,my-ny,num(L,2),.11,`fill="var(--red)" font-weight="700" text-anchor="middle" transform="rotate(${a2} ${mx-nx} ${my-ny})"`)});
+ (pl.huecos||[]).forEach(d=>{h+=`<path d="${esc(d)}" fill="var(--bg)" stroke="var(--ink)" stroke-width=".015"/>`});
  if(pl.arriba_az!=null){const az=pl.arriba_az;h+=`<g transform="translate(${x1} ${y0-(hasSun?2:.1)})"><circle r=".45" fill="var(--bg)" stroke="var(--line)" stroke-width=".02"/><g transform="rotate(${-az})"><path d="M0 -.38L.12 .08L0 0L-.12 .08Z" fill="var(--red)"/>${T(0,-.56,'N',.2,`font-weight="700" text-anchor="middle" dominant-baseline="middle" transform="rotate(${az} 0 -.56)"`)}</g></g>`}
  svg.innerHTML=h}
 

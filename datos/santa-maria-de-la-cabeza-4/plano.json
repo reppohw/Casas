@@ -646,7 +646,12 @@
   "huecos": [
     "M2.73 0.216H3.135V0.414H2.73ZM2.73 0.216L3.135 0.414M3.135 0.216L2.73 0.414",
     "M7.351 0.216H7.757V0.378H7.351ZM7.351 0.216L7.757 0.378M7.757 0.216L7.351 0.378",
-    "M8.36 4.486H8.676V4.739H8.36ZM8.36 4.486L8.676 4.739M8.676 4.486L8.36 4.739"
+    "M8.36 4.486H8.676V4.739H8.36ZM8.36 4.486L8.676 4.739M8.676 4.486L8.36 4.739",
+    "M3.4 1.42H3.81V1.51H3.4ZM3.4 1.42L3.81 1.51M3.81 1.42L3.4 1.51",
+    "M7.61 1.42H8.0V1.51H7.61ZM7.61 1.42L8.0 1.51M8.0 1.42L7.61 1.51",
+    "M3.6 4.46H3.99V4.55H3.6ZM3.6 4.46L3.99 4.55M3.99 4.46L3.6 4.55",
+    "M11.41 8.34H11.73V8.53H11.41ZM11.41 8.34L11.73 8.53M11.73 8.34L11.41 8.53",
+    "M14.97 3.64H15.15V4.63H14.97ZM14.97 3.64L15.15 4.63M15.15 3.64L14.97 4.63"
   ],
   "ventanas": [],
   "estancias": [
@@ -1200,33 +1205,6 @@
         },
         {
           "t": "r",
-          "name": "Dormitorio 1",
-          "x": 3.604,
-          "y": 1.613,
-          "w": 3.591,
-          "h": 2.937,
-          "id": "s2"
-        },
-        {
-          "t": "r",
-          "name": "Dormitorio 1 (rincón ventana)",
-          "x": 7.295,
-          "y": 3.25,
-          "w": 0.975,
-          "h": 1.3,
-          "id": "s3"
-        },
-        {
-          "t": "r",
-          "name": "Aseo",
-          "x": 7.295,
-          "y": 1.613,
-          "w": 0.975,
-          "h": 1.537,
-          "id": "s4"
-        },
-        {
-          "t": "r",
           "name": "Cocina",
           "x": 8.38,
           "y": 0.81,
@@ -1308,108 +1286,12 @@
         },
         {
           "t": "w",
-          "x1": 7.245,
-          "y1": 1.613,
-          "x2": 7.245,
-          "y2": 3.25,
-          "th": 0.1,
-          "id": "s14"
-        },
-        {
-          "t": "w",
-          "x1": 7.195,
-          "y1": 3.2,
-          "x2": 8.27,
-          "y2": 3.2,
-          "th": 0.1,
-          "id": "s15"
-        },
-        {
-          "t": "w",
           "x1": 8.324,
           "y1": 3.6,
           "x2": 8.324,
           "y2": 4.55,
           "th": 0.108,
           "id": "s16"
-        },
-        {
-          "t": "w",
-          "x1": 6.0,
-          "y1": 1.559,
-          "x2": 7.4,
-          "y2": 1.559,
-          "th": 0.108,
-          "id": "s17"
-        },
-        {
-          "t": "w",
-          "x1": 8.1,
-          "y1": 1.559,
-          "x2": 8.378,
-          "y2": 1.559,
-          "th": 0.108,
-          "id": "s18"
-        },
-        {
-          "t": "d",
-          "x": 7.4,
-          "y": 1.559,
-          "w": 0.7,
-          "rot": 0,
-          "flip": false,
-          "id": "s19"
-        },
-        {
-          "t": "f",
-          "k": "wc",
-          "x": 7.42,
-          "y": 2.5,
-          "w": 0.4,
-          "h": 0.65,
-          "rot": 180,
-          "id": "s20"
-        },
-        {
-          "t": "f",
-          "k": "sink",
-          "x": 7.745,
-          "y": 1.9,
-          "w": 0.6,
-          "h": 0.45,
-          "rot": 270,
-          "id": "s21"
-        },
-        {
-          "t": "f",
-          "k": "bed150",
-          "x": 4.6,
-          "y": 2.45,
-          "w": 1.5,
-          "h": 2.0,
-          "rot": 0,
-          "id": "s22"
-        },
-        {
-          "t": "f",
-          "k": "ward",
-          "x": 3.0,
-          "y": 2.9,
-          "w": 1.8,
-          "h": 0.6,
-          "rot": 90,
-          "id": "s23"
-        },
-        {
-          "t": "f",
-          "k": "desk",
-          "x": 7.3,
-          "y": 3.85,
-          "w": 0.95,
-          "h": 0.6,
-          "rot": 0,
-          "label": "Mesa",
-          "id": "s24"
         },
         {
           "t": "f",
@@ -1533,7 +1415,7 @@
           "t": "f",
           "k": "wc",
           "x": 8.535,
-          "y": 4.075,
+          "y": 3.825,
           "w": 0.4,
           "h": 0.65,
           "rot": 270,
@@ -1542,7 +1424,7 @@
         {
           "t": "f",
           "k": "sink",
-          "x": 9.3,
+          "x": 9.6,
           "y": 4.53,
           "w": 0.6,
           "h": 0.45,
@@ -1606,9 +1488,138 @@
           "h": 2.0,
           "rot": 0,
           "id": "s44"
+        },
+        {
+          "id": "a1",
+          "t": "r",
+          "name": "Dormitorio 1",
+          "x": 3.604,
+          "y": 1.613,
+          "w": 2.396,
+          "h": 2.937
+        },
+        {
+          "id": "a2",
+          "t": "r",
+          "name": "Dormitorio 1 (ventana)",
+          "x": 6.0,
+          "y": 3.25,
+          "w": 2.27,
+          "h": 1.3
+        },
+        {
+          "id": "a3",
+          "t": "r",
+          "name": "Dormitorio 1 (vestidor)",
+          "x": 7.28,
+          "y": 1.613,
+          "w": 0.99,
+          "h": 1.637
+        },
+        {
+          "id": "a4",
+          "t": "r",
+          "name": "Aseo",
+          "x": 6.18,
+          "y": 1.613,
+          "w": 1.0,
+          "h": 1.537
+        },
+        {
+          "id": "a5",
+          "t": "w",
+          "x1": 6.09,
+          "y1": 1.613,
+          "x2": 6.09,
+          "y2": 3.25,
+          "th": 0.18
+        },
+        {
+          "id": "a6",
+          "t": "w",
+          "x1": 7.23,
+          "y1": 1.613,
+          "x2": 7.23,
+          "y2": 3.25,
+          "th": 0.1
+        },
+        {
+          "id": "a7",
+          "t": "w",
+          "x1": 6.0,
+          "y1": 3.2,
+          "x2": 7.28,
+          "y2": 3.2,
+          "th": 0.1
+        },
+        {
+          "id": "a8",
+          "t": "w",
+          "x1": 6.0,
+          "y1": 1.559,
+          "x2": 6.3,
+          "y2": 1.559,
+          "th": 0.108
+        },
+        {
+          "id": "a9",
+          "t": "w",
+          "x1": 7.0,
+          "y1": 1.559,
+          "x2": 8.378,
+          "y2": 1.559,
+          "th": 0.108
+        },
+        {
+          "id": "a10",
+          "t": "d",
+          "x": 6.3,
+          "y": 1.559,
+          "w": 0.7,
+          "rot": 0,
+          "flip": false
+        },
+        {
+          "id": "a11",
+          "t": "f",
+          "k": "wc",
+          "x": 6.3,
+          "y": 2.5,
+          "w": 0.4,
+          "h": 0.65,
+          "rot": 180
+        },
+        {
+          "id": "a12",
+          "t": "f",
+          "k": "sink",
+          "x": 6.625,
+          "y": 1.9,
+          "w": 0.6,
+          "h": 0.45,
+          "rot": 270
+        },
+        {
+          "id": "a13",
+          "t": "f",
+          "k": "bed150",
+          "x": 4.0,
+          "y": 2.45,
+          "w": 1.5,
+          "h": 2.0
+        },
+        {
+          "id": "a14",
+          "t": "f",
+          "k": "ward",
+          "x": 7.28,
+          "y": 1.75,
+          "w": 0.95,
+          "h": 1.4,
+          "label": "Vestidor"
         }
       ],
-      "nota": "Tu boceto con un baño completo y un aseo. Baño completo de 1,92 × 1,85 m (3,6 m²) con bañera de 170, inodoro y lavabo, donde está hoy el baño, ampliado 1,25 m hacia el salón; puerta al principio del pasillo (la puerta salón-pasillo sobra). Aseo de 0,98 × 1,54 m (1,5 m²) con inodoro y lavabo en la esquina de la cocina actual, con puerta hacia fuera al recibidor. El dormitorio 1 se queda con el resto de la cocina y su ventana: 11,8 m² con un rincón de escritorio junto a la ventana. El dormitorio 3 crece hasta el baño y se queda con el armario del dormitorio 2: 8,3 m² en total (2,07 × 3,44 m más el armario). La cocina va al salón encima del baño (2,05 × 2,24 m), compartiendo pared y tuberías con él; la lavadora va bajo la encimera. El dormitorio 2 gana un armario corrido de 3,1 m. Pendiente de técnico: tabiques de carga, dónde están las bajantes y la salida de humos."
+      "nota": "Tu boceto con un baño completo y un aseo. Baño completo de 1,92 × 1,85 m (3,6 m²) con bañera de 170, inodoro y lavabo, donde está hoy el baño, ampliado 1,25 m hacia el salón; puerta al principio del pasillo (la puerta salón-pasillo sobra). Aseo de 1,00 × 1,54 m (1,5 m²) con inodoro y lavabo en la esquina izquierda de la cocina actual, con puerta hacia fuera al recibidor; no va a la derecha porque ahí, en el recibidor, hay una caja con aspa (⊠) que no se toca. El dormitorio 1 se queda con el resto de la cocina y su ventana: unos 11,6 m² contando un vestidor de 1 × 1,6 m junto al aseo. El dormitorio 3 crece hasta el baño y se queda con el armario del dormitorio 2: 8,3 m² en total (2,07 × 3,44 m más el armario). La cocina va al salón encima del baño (2,05 × 2,24 m), compartiendo pared y tuberías con él; la lavadora va bajo la encimera. El dormitorio 2 gana un armario corrido de 3,1 m. Pendiente de técnico: tabiques de carga, dónde están las bajantes y la salida de humos. Ninguna caja con aspa (⊠) se toca: se quedan donde están."
     }
   ],
   "notas": [

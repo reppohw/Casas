@@ -69,7 +69,8 @@ td.pos{color:var(--slate)}
 .plan svg{display:block;width:100%;height:auto;max-height:560px}
 .plan svg text{font-family:Inter,sans-serif;paint-order:stroke;stroke:var(--bg);stroke-linejoin:round}
 .pc{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
-.op{gap:18px;font-size:14px;color:var(--mut)}.op label{display:flex;align-items:center;gap:6px;min-height:32px;cursor:pointer}.op input{width:18px;height:18px}.dlb{display:flex;gap:6px;flex-wrap:wrap}.nodl .dlb{display:none}.dlm:empty{display:none}
+.op{gap:18px;font-size:14px;color:var(--mut)}.op label{display:flex;align-items:center;gap:6px;min-height:32px;cursor:pointer}.op input[type=checkbox]{width:18px;height:18px}.op input[type=number]{height:30px;font:inherit}.dlb{display:flex;gap:6px;flex-wrap:wrap}.nodl .dlb{display:none}.dlm:empty{display:none}.mvb{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.mvb[hidden]{display:none}
+.plan svg .mf{cursor:grab;touch-action:none}.plan svg .mf.sel rect{stroke:var(--red);stroke-width:.03}.plan svg.drag .mf{cursor:grabbing}
 .pill{min-height:44px;padding:6px 14px;border:1px solid var(--line);background:var(--bg);border-radius:22px;cursor:pointer;font-size:15px}
 .pill[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .nota{background:var(--panel);padding:12px 14px;font-size:15px;margin:8px 0 0}
@@ -247,7 +248,7 @@ function drawPlan(svg,pl,prop,month,o){o=o||{};const hasSun=Object.keys(pl.sol||
  if(prop)prop.items.forEach(i=>{
   if(i.t==='d'){const s=i.flip?-1:1;h+=`<g transform="translate(${i.x} ${i.y}) rotate(${i.rot||0})"><path d="M0 0L0 ${-s*i.w}A${i.w} ${i.w} 0 0 ${s>0?1:0} ${i.w} 0" fill="none" stroke="var(--red)" stroke-width=".012"/><line x1="0" y1="0" x2="0" y2="${-s*i.w}" stroke="var(--red)" stroke-width=".025"/></g>`}
   else if(i.t==='f'&&o.mue){const lab=i.label||LAB[i.k]||'';const fs=Math.min(.18,Math.max(.09,Math.min(i.h*.3,i.w/Math.max(4,lab.length)*1.7)));
-   h+=`<g transform="translate(${i.x} ${i.y}) rotate(${i.rot||0} ${i.w/2} ${i.h/2})"><rect width="${i.w}" height="${i.h}" rx=".03" fill="var(--bg)" stroke="var(--mut)" stroke-width=".012"/>${T(i.w/2,i.h/2,lab,fs,'fill="var(--mut)" text-anchor="middle" dominant-baseline="middle"')}</g>`}});
+   h+=`<g class="mf${o.sel===i.id?' sel':''}" data-f="${esc(i.id)}" transform="translate(${i.x} ${i.y}) rotate(${i.rot||0} ${i.w/2} ${i.h/2})"><rect width="${i.w}" height="${i.h}" rx=".03" fill="var(--bg)" stroke="var(--mut)" stroke-width=".012"/>${T(i.w/2,i.h/2,lab,fs,'fill="var(--mut)" text-anchor="middle" dominant-baseline="middle"')}</g>`}});
  // cotas de cada estancia (ancho abajo, fondo a la derecha) y nombre + m² en el centro
  const tick=(x,y)=>`<line x1="${x-.04}" y1="${y+.04}" x2="${x+.04}" y2="${y-.04}" stroke="var(--slate)" stroke-width=".012"/>`;
  const base=n=>String(n||'').replace(/\s*\(.*\)\s*$/,'');const G={};rooms.forEach(r=>{const k=base(r.name),g=G[k]=G[k]||{n:0,tot:0,big:null};g.n++;g.tot+=r.w*r.h;if(!g.big||r.w*r.h>g.big.w*g.big.h)g.big=r});
@@ -271,7 +272,7 @@ function ficha(p){const a=p.anuncio,c=p.catastro||{},inm=c.inmueble||{},m=p.manu
  let plan='';if(pl&&((pl.muros||[]).length||pl.fondo)){const props=pl.propuestas||[];const has=Object.keys(pl.sol||{}).length;
   plan=`<div class="pc" role="group" aria-label="Versión del plano"><button class="pill" data-pl="${esc(p.id)}" data-v="-1" aria-pressed="true">Como está hoy</button>${props.map((q,i)=>`<button class="pill" data-pl="${esc(p.id)}" data-v="${i}" aria-pressed="false">${esc(q.name)}</button>`).join('')}</div>
   ${has?`<div class="pc"><label for="m-${esc(p.id)}" class="muted" style="align-self:center">Sol el día 21 de</label><select id="m-${esc(p.id)}" data-mes="${esc(p.id)}">${MESES.map((n,i)=>`<option value="${i}">${n}</option>`).join('')}</select></div>`:''}
-  <div class="pc op"><label><input type="checkbox" data-op="${esc(p.id)}" data-k="bg"> Plano del anuncio de fondo</label><label><input type="checkbox" data-op="${esc(p.id)}" data-k="mue"> Muebles</label><span class="dlb"><button class="pill" data-dl="${esc(p.id)}" data-f="png">Descargar imagen (PNG)</button> <button class="pill" data-dl="${esc(p.id)}" data-f="svg">SVG</button></span></div><p class="muted dlm" id="dm-${esc(p.id)}" role="status"></p>
+  <div class="pc op"><label><input type="checkbox" data-op="${esc(p.id)}" data-k="bg"> Plano del anuncio de fondo</label><label><input type="checkbox" data-op="${esc(p.id)}" data-k="mue"> Muebles</label><span class="mvb" id="mv-${esc(p.id)}" hidden><span>Arrastra un mueble para moverlo; tócalo para elegirlo y girarlo:</span><button class="pill" data-rot="90" data-mp="${esc(p.id)}">Girar 90°</button><button class="pill" data-rot="-15" data-mp="${esc(p.id)}">↺ 15°</button><button class="pill" data-rot="15" data-mp="${esc(p.id)}">↻ 15°</button><label>Ancho <input type="number" min="10" max="600" step="5" data-msz="w" data-mp="${esc(p.id)}" style="width:72px" disabled> cm</label><label>Fondo <input type="number" min="10" max="600" step="5" data-msz="h" data-mp="${esc(p.id)}" style="width:72px" disabled> cm</label><button class="pill" data-mres="${esc(p.id)}">Volver a como estaban</button><button class="pill" data-mcopy="${esc(p.id)}">Copiar posiciones</button></span><span class="dlb"><button class="pill" data-dl="${esc(p.id)}" data-f="png">Descargar imagen (PNG)</button> <button class="pill" data-dl="${esc(p.id)}" data-f="svg">SVG</button></span></div><p class="muted dlm" id="dm-${esc(p.id)}" role="status"></p><p class="muted dlm" id="mm-${esc(p.id)}" role="status"></p>
   <div class="plan"><svg id="s-${esc(p.id)}" role="img" aria-label="Plano de ${esc(p.nombre)}"></svg></div><p class="nota" id="n-${esc(p.id)}" hidden></p>
   <p class="muted" style="margin-top:6px">${esc(pl.origen||'Plano calcado a escala.')} Muros con relleno gris: fachada o estructura; blancos: tabiques. En las propuestas, lo discontinuo y clarito es lo que se quita y lo rojo lo nuevo, con su largo en metros. Las cotas azules son el ancho y el fondo de cada estancia${has?'; amarillo: sol directo':''}. Para editarlo: <code>./pisos plano ${esc(p.id.split('-')[0])}</code></p>`}
  else plan=`<div class="warn">Todavía no hay plano a escala. Cuando tengas la imagen del plano, abre <code>./pisos plano ${esc(p.id.split('-')[0])}</code>, arrástrala encima y calca muros y estancias.</div>`;
@@ -291,10 +292,40 @@ function ficha(p){const a=p.anuncio,c=p.catastro||{},inm=c.inmueble||{},m=p.manu
  </div></div></article>`}
 function fichas(){$('#fichas').innerHTML=`<h2>Cada piso, con su plano</h2>`+P.map(ficha).join('');
  P.forEach(p=>{pv[p.id]=pv[p.id]||{v:-1,mes:11,bg:!(p.plano?.muros||[]).length,mue:false};const s=$('#m-'+p.id);if(s){s.value=pv[p.id].mes;s.onchange=()=>{pv[p.id].mes=+s.value;plano(p)}}plano(p)})}
-function plano(p){const svg=document.getElementById('s-'+p.id);if(!svg)return;const st2=pv[p.id],pl=p.plano;const prop=st2.v>=0?pl.propuestas[st2.v]:null;drawPlan(svg,pl,prop,st2.mes,{bg:st2.bg,mue:st2.mue});document.querySelectorAll(`[data-op="${p.id}"]`).forEach(c=>{c.checked=!!st2[c.dataset.k]});
+// muebles movidos por el usuario: se guardan en este navegador, por piso y propuesta
+const movKey=(p,prop)=>p.id+'|'+prop.id,movs=(p,prop)=>(st.mov=st.mov||{})[movKey(p,prop)]=st.mov[movKey(p,prop)]||{};
+function propVista(p){const st2=pv[p.id],prop=st2.v>=0?p.plano.propuestas[st2.v]:null;if(!prop)return null;const ov=(st.mov||{})[movKey(p,prop)]||{};
+ return{...prop,items:prop.items.map(i=>ov[i.id]?{...i,...ov[i.id]}:i)}}
+function plano(p){const svg=document.getElementById('s-'+p.id);if(!svg)return;const st2=pv[p.id],pl=p.plano;const prop=propVista(p);drawPlan(svg,pl,prop,st2.mes,{bg:st2.bg,mue:st2.mue,sel:st2.sel});
+ const mv=document.getElementById('mv-'+p.id);if(mv)mv.hidden=!(prop&&st2.mue&&prop.items.some(i=>i.t==='f'));document.querySelectorAll(`[data-op="${p.id}"]`).forEach(c=>{c.checked=!!st2[c.dataset.k]});
  document.querySelectorAll(`[data-pl="${p.id}"]`).forEach(b=>b.setAttribute('aria-pressed',+b.dataset.v===st2.v));const n=document.getElementById('n-'+p.id);n.hidden=!prop?.nota;n.textContent=prop?.nota||''}
 document.addEventListener('change',e=>{const c=e.target.closest('[data-op]');if(!c)return;const p=P.find(x=>x.id===c.dataset.op);pv[p.id][c.dataset.k]=c.checked;plano(p)});
-document.addEventListener('click',e=>{const b=e.target.closest('[data-pl]');if(!b)return;const p=P.find(x=>x.id===b.dataset.pl);pv[p.id].v=+b.dataset.v;plano(p)});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-pl]');if(!b)return;const p=P.find(x=>x.id===b.dataset.pl);pv[p.id].v=+b.dataset.v;pv[p.id].sel=null;plano(p)});
+{const r2=v=>Math.round(v*100)/100,info=(p,i)=>{document.querySelectorAll(`[data-msz][data-mp="${p.id}"]`).forEach(n=>{n.disabled=!i;n.value=i?Math.round(i[n.dataset.msz]*100):''});const el=document.getElementById('mm-'+p.id);if(el)el.textContent=i?`${i.label||LAB[i.k]||'Mueble'}: ${num(i.w*100,0)}×${num(i.h*100,0)} cm · x ${num(i.x,2)} · y ${num(i.y,2)} m · ${((i.rot||0)%360+360)%360}°`:''};
+ const ctx=el=>{const svg=el.closest('svg[id^="s-"]');if(!svg)return null;const p=P.find(x=>'s-'+x.id===svg.id);return p?{svg,p}:null};
+ const pt=(svg,e)=>{const q=svg.createSVGPoint();q.x=e.clientX;q.y=e.clientY;return q.matrixTransform(svg.getScreenCTM().inverse())};
+ const cur=(p,id)=>propVista(p)?.items.find(i=>i.id===id);
+ let dr=null;
+ document.addEventListener('touchstart',e=>{if(e.target.closest?.('.mf'))e.preventDefault()},{passive:false});
+ document.addEventListener('pointerdown',e=>{const g=e.target.closest?.('.mf');const c=ctx(e.target);if(!c)return;const{svg,p}=c;
+  if(!g){if(pv[p.id].sel&&e.target.closest('svg')){pv[p.id].sel=null;info(p);plano(p)}return}
+  e.preventDefault();const id=g.dataset.f,i=cur(p,id);if(!i)return;const a=pt(svg,e);
+  dr={p,svg,g,id,prop:p.plano.propuestas[pv[p.id].v],x0:i.x,y0:i.y,ax:a.x,ay:a.y,i,moved:false};svg.classList.add('drag');try{svg.setPointerCapture(e.pointerId)}catch(_){}
+  if(pv[p.id].sel!==id){pv[p.id].sel=id;svg.querySelectorAll('.mf.sel').forEach(n=>n.classList.remove('sel'));g.classList.add('sel')}info(p,i)});
+ document.addEventListener('pointermove',e=>{if(!dr)return;const a=pt(dr.svg,e),dx=a.x-dr.ax,dy=a.y-dr.ay;if(!dr.moved&&Math.hypot(dx,dy)<.03)return;dr.moved=true;
+  const i=dr.i,x=r2(dr.x0+dx),y=r2(dr.y0+dy);const M=movs(dr.p,dr.prop);Object.assign(M[dr.id]=M[dr.id]||{},{x,y});
+  dr.g.setAttribute('transform',`translate(${x} ${y}) rotate(${i.rot||0} ${i.w/2} ${i.h/2})`);info(dr.p,{...i,x,y})});
+ const soltar=()=>{if(!dr)return;dr.svg.classList.remove('drag');const p=dr.p;if(dr.moved)save();dr=null;plano(p)};
+ document.addEventListener('change',e=>{const n=e.target.closest('[data-msz]');if(!n)return;const p=P.find(x=>x.id===n.dataset.mp),st2=pv[p.id],prop=st2.v>=0?p.plano.propuestas[st2.v]:null;if(!prop||!st2.sel)return;
+  const v=Math.min(6,Math.max(.1,(+n.value||0)/100));const M=movs(p,prop);(M[st2.sel]=M[st2.sel]||{})[n.dataset.msz]=Math.round(v*100)/100;save();plano(p);info(p,cur(p,st2.sel))});
+ document.addEventListener('pointerup',soltar);document.addEventListener('pointercancel',soltar);
+ document.addEventListener('click',e=>{const b=e.target.closest('[data-rot],[data-mres],[data-mcopy]');if(!b)return;const p=P.find(x=>x.id===(b.dataset.mp||b.dataset.mres||b.dataset.mcopy));const st2=pv[p.id],prop=st2.v>=0?p.plano.propuestas[st2.v]:null;if(!prop)return;
+  const el=document.getElementById('mm-'+p.id);
+  if(b.dataset.rot){if(!st2.sel){el.textContent='Primero toca el mueble que quieres girar.';return}const i=cur(p,st2.sel),o=movs(p,prop)[st2.sel]=movs(p,prop)[st2.sel]||{};o.rot=(((i.rot||0)+ +b.dataset.rot)%360+360)%360;save();plano(p);info(p,cur(p,st2.sel))}
+  else if(b.dataset.mres){delete (st.mov||{})[movKey(p,prop)];st2.sel=null;save();plano(p);el.textContent='Muebles devueltos a su sitio.'}
+  else{const ov=(st.mov||{})[movKey(p,prop)]||{},t=Object.keys(ov).length?`Muebles movidos en «${prop.name}» (${p.nombre}):\n`+Object.entries(ov).map(([id,o])=>{const i=cur(p,id);return`${id} ${i.label||LAB[i.k]||''}: x ${i.x}, y ${i.y}, ${Math.round(i.w*100)}×${Math.round(i.h*100)} cm, giro ${i.rot||0}°`}).join('\n'):'';
+   if(!t){el.textContent='No has movido ningún mueble en esta propuesta.';return}
+   navigator.clipboard?.writeText(t).then(()=>{el.textContent='Copiado. Pégamelo en el chat y lo guardo en el plano para siempre.'},()=>{el.textContent=t})}})}
 
 // ---------------- pesos
 function wpesos(){$('#wPesos').innerHTML=pesos().map(w=>`<div class="ctrl" style="margin:0"><div><label for="w-${w.clave}">${esc(w.nombre)} <span class="muted">(mejor ${w.mejor==='menor'?'menos':'más'})</span> <output>${w.peso}</output></label><input type="range" id="w-${w.clave}" data-w="${w.clave}" min="0" max="40" step="1" value="${w.peso}"></div></div>`).join('');

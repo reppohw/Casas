@@ -3944,7 +3944,7 @@
   },
   {
    "id": "p9",
-   "name": "Tu esbozo 5: dormitorio 3 desde el pasillo corto, fondo más amplio",
+   "name": "Tu esbozo 5: distribuidor con tres puertas, cocina en U con barra",
    "demo": [
     "m11",
     "m13",
@@ -3952,6 +3952,7 @@
     "m18",
     "m19",
     "m20",
+    "m21",
     "m24",
     "m25",
     "m26",
@@ -3975,15 +3976,6 @@
      "y": 1.613,
      "w": 2.396,
      "h": 2.937
-    },
-    {
-     "id": "r3",
-     "t": "r",
-     "name": "Dormitorio 1 (ventana)",
-     "x": 6.0,
-     "y": 3.25,
-     "w": 2.27,
-     "h": 1.3
     },
     {
      "id": "r4",
@@ -4040,15 +4032,6 @@
      "h": 0.9
     },
     {
-     "id": "r10",
-     "t": "r",
-     "name": "Dormitorio 3",
-     "x": 8.36,
-     "y": 5.35,
-     "w": 1.96,
-     "h": 3.19
-    },
-    {
      "id": "r11",
      "t": "r",
      "name": "Dormitorio 3 (antiguo pasillo)",
@@ -4065,15 +4048,6 @@
      "y": 5.93,
      "w": 3.74,
      "h": 2.61
-    },
-    {
-     "id": "r13",
-     "t": "r",
-     "name": "Dormitorio 2 (entrada)",
-     "x": 11.87,
-     "y": 3.74,
-     "w": 1.28,
-     "h": 2.19
     },
     {
      "id": "r14",
@@ -4256,100 +4230,6 @@
      "th": 0.135
     },
     {
-     "id": "w17",
-     "t": "w",
-     "x1": 11.37,
-     "y1": 3.64,
-     "x2": 11.37,
-     "y2": 4.4,
-     "th": 0.1
-    },
-    {
-     "id": "d4",
-     "t": "d",
-     "x": 11.47,
-     "y": 3.69,
-     "w": 0.7,
-     "rot": 0,
-     "flip": true
-    },
-    {
-     "id": "k1",
-     "t": "f",
-     "k": "counter",
-     "x": 8.105,
-     "y": 1.975,
-     "w": 1.2,
-     "h": 0.65,
-     "rot": 90,
-     "label": "Frigo + horno"
-    },
-    {
-     "id": "k2",
-     "t": "f",
-     "k": "counter",
-     "x": 8.38,
-     "y": 3.04,
-     "w": 1.94,
-     "h": 0.6,
-     "rot": 0,
-     "label": "Fregadero · lavavajillas · placa"
-    },
-    {
-     "id": "k3",
-     "t": "f",
-     "k": "island",
-     "x": 10.3,
-     "y": 1.7,
-     "w": 0.9,
-     "h": 1.0,
-     "rot": 0,
-     "label": "Isla-barra"
-    },
-    {
-     "id": "s1",
-     "t": "f",
-     "k": "sofa3",
-     "x": 11.9,
-     "y": 0.85,
-     "w": 2.2,
-     "h": 0.9,
-     "rot": 0
-    },
-    {
-     "id": "s2",
-     "t": "f",
-     "k": "table4",
-     "x": 12.45,
-     "y": 2.0,
-     "w": 1.1,
-     "h": 0.55,
-     "rot": 0,
-     "label": "Mesa baja"
-    },
-    {
-     "id": "s3",
-     "t": "f",
-     "k": "tv",
-     "x": 12.35,
-     "y": 3.2,
-     "w": 1.6,
-     "h": 0.4,
-     "rot": 0,
-     "label": "Mueble TV"
-    },
-    {
-     "id": "s4",
-     "t": "f",
-     "k": "table4",
-     "x": 13.75,
-     "y": 3.95,
-     "w": 0.9,
-     "h": 1.5,
-     "rot": 0,
-     "label": "Mesa 4-6"
-    },
-    {
      "id": "b1",
      "t": "f",
      "k": "bed150",
@@ -4370,17 +4250,6 @@
      "rot": 0
     },
     {
-     "id": "b3",
-     "t": "f",
-     "k": "ward",
-     "x": 7.37,
-     "y": 3.6,
-     "w": 1.2,
-     "h": 0.6,
-     "rot": 90,
-     "label": "Armario 1,2 m"
-    },
-    {
      "id": "b4",
      "t": "f",
      "k": "bed135",
@@ -4391,17 +4260,6 @@
      "rot": 0
     },
     {
-     "id": "b5",
-     "t": "f",
-     "k": "ward",
-     "x": 8.95,
-     "y": 5.35,
-     "w": 1.35,
-     "h": 0.6,
-     "rot": 0,
-     "label": "Armario 1,35 m"
-    },
-    {
      "id": "b6",
      "t": "f",
      "k": "desk",
@@ -4410,17 +4268,6 @@
      "w": 0.9,
      "h": 0.6,
      "rot": 0
-    },
-    {
-     "id": "b7",
-     "t": "f",
-     "k": "ward",
-     "x": 11.85,
-     "y": 4.5,
-     "w": 2.0,
-     "h": 0.6,
-     "rot": 90,
-     "label": "Armario 2 m"
     },
     {
      "id": "b8",
@@ -4493,9 +4340,272 @@
      "w": 0.6,
      "h": 0.45,
      "rot": 180
+    },
+    {
+     "id": "e1",
+     "t": "w",
+     "x1": 11.37,
+     "y1": 3.64,
+     "x2": 11.37,
+     "y2": 3.74,
+     "th": 0.1
+    },
+    {
+     "id": "e2",
+     "t": "w",
+     "x1": 11.365,
+     "y1": 4.44,
+     "x2": 11.365,
+     "y2": 6.11,
+     "th": 0.11
+    },
+    {
+     "id": "e3",
+     "t": "d",
+     "x": 11.37,
+     "y": 3.74,
+     "w": 0.7,
+     "rot": 90,
+     "flip": false
+    },
+    {
+     "id": "a1",
+     "t": "r",
+     "name": "Dormitorio 1 (ventana)",
+     "x": 6.0,
+     "y": 3.25,
+     "w": 1.65,
+     "h": 1.3
+    },
+    {
+     "id": "a2",
+     "t": "r",
+     "name": "Dormitorio 1 (armario)",
+     "x": 7.69,
+     "y": 3.25,
+     "w": 0.58,
+     "h": 1.3
+    },
+    {
+     "id": "a3",
+     "t": "w",
+     "x1": 7.67,
+     "y1": 3.25,
+     "x2": 7.67,
+     "y2": 4.55,
+     "th": 0.04
+    },
+    {
+     "id": "a4",
+     "t": "r",
+     "name": "Dormitorio 3",
+     "x": 8.36,
+     "y": 6.0,
+     "w": 1.96,
+     "h": 2.54
+    },
+    {
+     "id": "a5",
+     "t": "r",
+     "name": "Dormitorio 3 (junto a la ventana)",
+     "x": 8.36,
+     "y": 5.35,
+     "w": 0.56,
+     "h": 0.65
+    },
+    {
+     "id": "a6",
+     "t": "r",
+     "name": "Dormitorio 3 (armario)",
+     "x": 8.98,
+     "y": 5.35,
+     "w": 1.34,
+     "h": 0.6
+    },
+    {
+     "id": "a7",
+     "t": "w",
+     "x1": 8.95,
+     "y1": 5.35,
+     "x2": 8.95,
+     "y2": 5.99,
+     "th": 0.06
+    },
+    {
+     "id": "a8",
+     "t": "w",
+     "x1": 8.95,
+     "y1": 5.97,
+     "x2": 10.35,
+     "y2": 5.97,
+     "th": 0.04
+    },
+    {
+     "id": "a9",
+     "t": "w",
+     "x1": 10.35,
+     "y1": 5.35,
+     "x2": 10.35,
+     "y2": 5.99,
+     "th": 0.06
+    },
+    {
+     "id": "a10",
+     "t": "r",
+     "name": "Dormitorio 2 (entrada)",
+     "x": 11.87,
+     "y": 3.74,
+     "w": 0.66,
+     "h": 2.19
+    },
+    {
+     "id": "a11",
+     "t": "r",
+     "name": "Dormitorio 2 (armario)",
+     "x": 12.57,
+     "y": 3.74,
+     "w": 0.58,
+     "h": 2.12
+    },
+    {
+     "id": "a12",
+     "t": "w",
+     "x1": 12.55,
+     "y1": 3.74,
+     "x2": 12.55,
+     "y2": 5.88,
+     "th": 0.04
+    },
+    {
+     "id": "a13",
+     "t": "w",
+     "x1": 12.53,
+     "y1": 5.88,
+     "x2": 13.2,
+     "y2": 5.88,
+     "th": 0.06
+    },
+    {
+     "id": "k1",
+     "t": "f",
+     "k": "fridge",
+     "x": 8.38,
+     "y": 1.7,
+     "w": 0.65,
+     "h": 0.65,
+     "rot": 0,
+     "label": "Frigo"
+    },
+    {
+     "id": "k2",
+     "t": "f",
+     "k": "counter",
+     "x": 8.335,
+     "y": 2.395,
+     "w": 0.69,
+     "h": 0.6,
+     "rot": 90,
+     "label": "Horno"
+    },
+    {
+     "id": "k3",
+     "t": "f",
+     "k": "counter",
+     "x": 8.38,
+     "y": 3.04,
+     "w": 1.94,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Fregadero · lavavajillas · placa"
+    },
+    {
+     "id": "k4",
+     "t": "f",
+     "k": "island",
+     "x": 10.0,
+     "y": 1.9,
+     "w": 0.9,
+     "h": 1.14,
+     "rot": 0,
+     "label": "Barra-mesa"
+    },
+    {
+     "id": "k5",
+     "t": "f",
+     "k": "chair",
+     "x": 10.95,
+     "y": 2.0,
+     "w": 0.4,
+     "h": 0.4,
+     "rot": 0
+    },
+    {
+     "id": "k6",
+     "t": "f",
+     "k": "chair",
+     "x": 10.95,
+     "y": 2.55,
+     "w": 0.4,
+     "h": 0.4,
+     "rot": 0
+    },
+    {
+     "id": "s1",
+     "t": "f",
+     "k": "tv",
+     "x": 12.4,
+     "y": 0.83,
+     "w": 1.8,
+     "h": 0.4,
+     "rot": 0,
+     "label": "Mueble TV"
+    },
+    {
+     "id": "s2",
+     "t": "f",
+     "k": "table4",
+     "x": 12.8,
+     "y": 1.75,
+     "w": 1.0,
+     "h": 0.5,
+     "rot": 0,
+     "label": "Mesa baja"
+    },
+    {
+     "id": "s3",
+     "t": "f",
+     "k": "sofa3",
+     "x": 12.2,
+     "y": 2.6,
+     "w": 2.2,
+     "h": 0.9,
+     "rot": 0,
+     "label": "Sofá"
+    },
+    {
+     "id": "s4",
+     "t": "f",
+     "k": "arm",
+     "x": 14.15,
+     "y": 4.7,
+     "w": 0.8,
+     "h": 0.8,
+     "rot": 0,
+     "label": "Butaca"
+    },
+    {
+     "id": "s5",
+     "t": "f",
+     "k": "shelf",
+     "x": 13.3,
+     "y": 3.95,
+     "w": 0.35,
+     "h": 1.6,
+     "rot": 0,
+     "label": "Estantería"
     }
    ],
-   "nota": "Tu quinto esbozo. Dormitorio 3: la puerta va donde la pusiste, al final del pasillo corto, justo después de la del baño; el resto del pasillo y los armarios del fondo pasan al dormitorio, que llega a 9,4 m². Su armario de 1,35 m va arriba, contra el baño, pero empieza a 60 cm de la pared de fachada para no tapar la ventana que era del baño. Dormitorio 2: el tabique con el salón queda a la altura del radiador del salón y la entrada se estrecha a 1,8 m, así que el fondo del salón pasa de 1,6 a 1,9 m de ancho. En esa entrada va un armario empotrado de 2 m. Dormitorio 2: 13,2 m². Dormitorio 1: armario de 1,2 m en la zona de la ventana de la cocina, sin tapar la ventana, y escritorio bajo ella. Todos los armarios tienen 60 cm de fondo. Cocina: columna de frigo y horno contra el baño 2; encimera de 1,95 m contra el baño 1, con fregadero, lavavajillas y placa (agua y desagüe de los baños al lado; la campana sale por falso techo); isla-barra de 0,9 × 1 m con 1,25 m de paso hasta la columna. Quedan al menos 0,9 m de paso del recibidor al salón y de la isla hacia el pasillo. Salón: sofá contra la pared del fondo mirando a la tele, que va en la pared del dormitorio 2; comedor para 4-6 en el fondo, junto a su ventana. Pendiente de técnico: tabiques de carga, bajantes, salida de humos y extracción de los dos baños."
+   "nota": "Tu quinto esbozo, corregido. El pasillo se queda en un distribuidor de 0,9 m con tres puertas: baño 1 a la izquierda, dormitorio 2 a la derecha y dormitorio 3 al fondo. Dormitorio 3: el resto del pasillo y los dos armarios del fondo pasan a él: 9,3 m². Dormitorio 2: su entrada sube por la parte izquierda del fondo del salón; el tabique queda a la altura de la parte de arriba del radiador del salón, y el fondo del salón queda de 1,9 m de ancho. Dormitorio 2: 13,1 m². Armarios de obra de 60 cm de fondo, con tabique y frente de puertas: 1,3 m en el dormitorio 1 (sin tapar la ventana de la cocina), 1,35 m en el dormitorio 3 (empieza a 60 cm de la fachada para no tapar la ventana que era del baño) y 2,1 m en la entrada del dormitorio 2. Cocina en U: frigo y horno contra el baño 2; fregadero, lavavajillas y placa contra el baño 1; enfrente, una barra de 0,9 × 1,15 m que hace de mesa para 2-3 personas. Queda 1 m de paso dentro de la U, unos 0,9 m del recibidor al salón y 1 m para entrar al distribuidor. Salón + cocina: 23,9 m² en total, de los que 19,2 son la zona principal con la cocina, 4,1 el fondo y 0,6 el paso al distribuidor. Salón: tele contra la pared de arriba, sofá de espaldas al fondo y, en el fondo, un rincón de lectura junto a la ventana. Pendiente de técnico: tabiques de carga, bajantes, salida de humos y extracción de los dos baños."
   }
  ],
  "notas": [

@@ -4663,6 +4663,728 @@
     }
    ],
    "nota": "Tu esbozo con medidas reales. Cocina en U: frigo 60, encimera 30 y placa+horno 60 contra la pared del baño 2; fregadero 80 contra la pared del baño; barra de 134×90 (60 de muebles con el lavavajillas hacia la cocina + 30 de vuelo para las rodillas) que cierra la U. Pasillo interior de la U: 1,00 m (mínimo cómodo; lo ideal serían 1,20, pero más ancho taparía la entrada al distribuidor). Barra: 3 taburetes de 40 (45 cm por persona, justo; 2 muy holgados; 4 no caben sin invadir el paso del recibidor, que queda en 0,89 m). Paso entre taburetes y sofá: 0,91 m. Sofá Söderhamn de IKEA 3 plazas + chaise: 291×99, chaise 151 de fondo; de su borde al mueble de TV hay 1,44 m. Camas de 90×190 en los dormitorios 1 y 3, armarios de obra de 60."
+  },
+  {
+   "id": "p10",
+   "name": "Tu esbozo 6: oficina acristalada en el fondo, dormitorio 2 con puerta directa",
+   "demo": [
+    "m11",
+    "m13",
+    "m14",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m24",
+    "m25",
+    "m26",
+    "m28"
+   ],
+   "items": [
+    {
+     "id": "r1",
+     "t": "r",
+     "name": "Recibidor",
+     "x": 0.2,
+     "y": 0.2,
+     "w": 8.58,
+     "h": 1.31
+    },
+    {
+     "id": "r2",
+     "t": "r",
+     "name": "Dormitorio 1",
+     "x": 3.604,
+     "y": 1.613,
+     "w": 2.396,
+     "h": 2.937
+    },
+    {
+     "id": "r4",
+     "t": "r",
+     "name": "Baño 2",
+     "x": 6.18,
+     "y": 1.613,
+     "w": 2.09,
+     "h": 1.537
+    },
+    {
+     "id": "r5",
+     "t": "r",
+     "name": "Salón + cocina",
+     "x": 8.38,
+     "y": 0.81,
+     "w": 6.78,
+     "h": 2.83
+    },
+    {
+     "id": "r7",
+     "t": "r",
+     "name": "Salón + cocina (paso)",
+     "x": 10.43,
+     "y": 3.64,
+     "w": 0.89,
+     "h": 0.71
+    },
+    {
+     "id": "r8",
+     "t": "r",
+     "name": "Baño",
+     "x": 8.36,
+     "y": 3.72,
+     "w": 1.96,
+     "h": 1.53
+    },
+    {
+     "id": "r9",
+     "t": "r",
+     "name": "Pasillo",
+     "x": 10.43,
+     "y": 4.35,
+     "w": 0.88,
+     "h": 0.9
+    },
+    {
+     "id": "r12",
+     "t": "r",
+     "name": "Dormitorio 2",
+     "x": 12.06,
+     "y": 5.93,
+     "w": 3.1,
+     "h": 2.61
+    },
+    {
+     "id": "w1",
+     "t": "w",
+     "x1": 6.09,
+     "y1": 1.613,
+     "x2": 6.09,
+     "y2": 3.2,
+     "th": 0.18
+    },
+    {
+     "id": "w2",
+     "t": "w",
+     "x1": 6.0,
+     "y1": 3.2,
+     "x2": 8.27,
+     "y2": 3.2,
+     "th": 0.1
+    },
+    {
+     "id": "w3",
+     "t": "w",
+     "x1": 6.0,
+     "y1": 1.559,
+     "x2": 6.35,
+     "y2": 1.559,
+     "th": 0.108
+    },
+    {
+     "id": "w4",
+     "t": "w",
+     "x1": 7.05,
+     "y1": 1.559,
+     "x2": 8.378,
+     "y2": 1.559,
+     "th": 0.108
+    },
+    {
+     "id": "d1",
+     "t": "d",
+     "x": 6.35,
+     "y": 1.559,
+     "w": 0.7,
+     "rot": 0,
+     "flip": true
+    },
+    {
+     "id": "w5",
+     "t": "w",
+     "x1": 8.325,
+     "y1": 3.63,
+     "x2": 8.325,
+     "y2": 4.55,
+     "th": 0.11
+    },
+    {
+     "id": "w6",
+     "t": "w",
+     "x1": 8.36,
+     "y1": 3.69,
+     "x2": 10.43,
+     "y2": 3.69,
+     "th": 0.1
+    },
+    {
+     "id": "w7",
+     "t": "w",
+     "x1": 10.375,
+     "y1": 3.64,
+     "x2": 10.375,
+     "y2": 4.5,
+     "th": 0.11
+    },
+    {
+     "id": "d2",
+     "t": "d",
+     "x": 10.375,
+     "y": 4.5,
+     "w": 0.7,
+     "rot": 90,
+     "flip": true
+    },
+    {
+     "id": "w8",
+     "t": "w",
+     "x1": 10.375,
+     "y1": 5.2,
+     "x2": 10.375,
+     "y2": 5.35,
+     "th": 0.11
+    },
+    {
+     "id": "w9",
+     "t": "w",
+     "x1": 8.36,
+     "y1": 5.3,
+     "x2": 10.32,
+     "y2": 5.3,
+     "th": 0.1
+    },
+    {
+     "id": "w10",
+     "t": "w",
+     "x1": 10.32,
+     "y1": 5.3,
+     "x2": 10.52,
+     "y2": 5.3,
+     "th": 0.1
+    },
+    {
+     "id": "w11",
+     "t": "w",
+     "x1": 11.22,
+     "y1": 5.3,
+     "x2": 11.42,
+     "y2": 5.3,
+     "th": 0.1
+    },
+    {
+     "id": "d3",
+     "t": "d",
+     "x": 10.52,
+     "y": 5.3,
+     "w": 0.7,
+     "rot": 0,
+     "flip": true
+    },
+    {
+     "id": "w12",
+     "t": "w",
+     "x1": 11.37,
+     "y1": 6.11,
+     "x2": 11.37,
+     "y2": 8.541,
+     "th": 0.1
+    },
+    {
+     "id": "b2",
+     "t": "f",
+     "k": "desk",
+     "x": 6.05,
+     "y": 3.95,
+     "w": 1.0,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Escritorio 100×60"
+    },
+    {
+     "id": "b8",
+     "t": "f",
+     "k": "bed150",
+     "x": 13.2,
+     "y": 6.45,
+     "w": 1.5,
+     "h": 2.0,
+     "rot": 0,
+     "label": "Cama 150×200"
+    },
+    {
+     "id": "c1",
+     "t": "f",
+     "k": "shower",
+     "x": 7.42,
+     "y": 1.66,
+     "w": 0.8,
+     "h": 1.2,
+     "rot": 0,
+     "label": "Ducha 80×120"
+    },
+    {
+     "id": "c2",
+     "t": "f",
+     "k": "wc",
+     "x": 6.3,
+     "y": 2.4,
+     "w": 0.4,
+     "h": 0.65,
+     "rot": 180,
+     "label": "WC"
+    },
+    {
+     "id": "c3",
+     "t": "f",
+     "k": "sink",
+     "x": 6.8,
+     "y": 2.62,
+     "w": 0.6,
+     "h": 0.45,
+     "rot": 180,
+     "label": "Lavabo 60"
+    },
+    {
+     "id": "c4",
+     "t": "f",
+     "k": "shower",
+     "x": 9.1,
+     "y": 3.77,
+     "w": 1.2,
+     "h": 0.8,
+     "rot": 0,
+     "label": "Ducha 120×80"
+    },
+    {
+     "id": "c5",
+     "t": "f",
+     "k": "wc",
+     "x": 8.75,
+     "y": 4.5,
+     "w": 0.4,
+     "h": 0.65,
+     "rot": 180,
+     "label": "WC"
+    },
+    {
+     "id": "c6",
+     "t": "f",
+     "k": "sink",
+     "x": 9.55,
+     "y": 4.75,
+     "w": 0.6,
+     "h": 0.45,
+     "rot": 180,
+     "label": "Lavabo 60"
+    },
+    {
+     "id": "e2",
+     "t": "w",
+     "x1": 11.365,
+     "y1": 4.44,
+     "x2": 11.365,
+     "y2": 6.11,
+     "th": 0.11
+    },
+    {
+     "id": "a1",
+     "t": "r",
+     "name": "Dormitorio 1 (ventana)",
+     "x": 6.0,
+     "y": 3.25,
+     "w": 1.65,
+     "h": 1.3
+    },
+    {
+     "id": "a2",
+     "t": "r",
+     "name": "Dormitorio 1 (armario)",
+     "x": 7.69,
+     "y": 3.25,
+     "w": 0.58,
+     "h": 1.3
+    },
+    {
+     "id": "a3",
+     "t": "w",
+     "x1": 7.67,
+     "y1": 3.25,
+     "x2": 7.67,
+     "y2": 4.55,
+     "th": 0.04
+    },
+    {
+     "id": "g1",
+     "t": "r",
+     "name": "Dormitorio 3",
+     "x": 8.36,
+     "y": 5.35,
+     "w": 1.96,
+     "h": 2.59
+    },
+    {
+     "id": "g2",
+     "t": "r",
+     "name": "Dormitorio 3 (antiguo pasillo)",
+     "x": 10.32,
+     "y": 5.35,
+     "w": 1.0,
+     "h": 2.59
+    },
+    {
+     "id": "g3",
+     "t": "r",
+     "name": "Dormitorio 3 (junto al armario)",
+     "x": 8.36,
+     "y": 7.94,
+     "w": 1.32,
+     "h": 0.6
+    },
+    {
+     "id": "g4",
+     "t": "r",
+     "name": "Dormitorio 3 (armario)",
+     "x": 9.74,
+     "y": 7.96,
+     "w": 1.58,
+     "h": 0.58
+    },
+    {
+     "id": "g5",
+     "t": "w",
+     "x1": 9.71,
+     "y1": 7.92,
+     "x2": 9.71,
+     "y2": 8.541,
+     "th": 0.06
+    },
+    {
+     "id": "g6",
+     "t": "w",
+     "x1": 9.71,
+     "y1": 7.94,
+     "x2": 11.37,
+     "y2": 7.94,
+     "th": 0.04
+    },
+    {
+     "id": "b1",
+     "t": "f",
+     "k": "bed90",
+     "x": 3.65,
+     "y": 1.66,
+     "w": 1.9,
+     "h": 0.9,
+     "rot": 0,
+     "label": "Cama 90×190"
+    },
+    {
+     "id": "b4",
+     "t": "f",
+     "k": "bed90",
+     "x": 8.4,
+     "y": 7.0,
+     "w": 1.9,
+     "h": 0.9,
+     "rot": 0,
+     "label": "Cama 90×190"
+    },
+    {
+     "id": "b6",
+     "t": "f",
+     "k": "desk",
+     "x": 8.42,
+     "y": 5.4,
+     "w": 1.2,
+     "h": 0.55,
+     "rot": 0,
+     "label": "Escritorio 120×55"
+    },
+    {
+     "id": "k1",
+     "t": "f",
+     "k": "fridge",
+     "x": 8.38,
+     "y": 1.7,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Frigo 60×60"
+    },
+    {
+     "id": "k2",
+     "t": "f",
+     "k": "counter",
+     "x": 8.38,
+     "y": 2.3,
+     "w": 0.6,
+     "h": 0.3,
+     "rot": 0,
+     "label": "Encimera 30"
+    },
+    {
+     "id": "k3",
+     "t": "f",
+     "k": "counter",
+     "x": 8.38,
+     "y": 2.6,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Placa+horno 60"
+    },
+    {
+     "id": "k4",
+     "t": "f",
+     "k": "counter",
+     "x": 8.38,
+     "y": 3.2,
+     "w": 0.6,
+     "h": 0.44,
+     "rot": 0,
+     "label": "Rincón"
+    },
+    {
+     "id": "k5",
+     "t": "f",
+     "k": "counter",
+     "x": 8.98,
+     "y": 3.04,
+     "w": 0.8,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Fregadero 80"
+    },
+    {
+     "id": "k6",
+     "t": "f",
+     "k": "counter",
+     "x": 9.78,
+     "y": 3.04,
+     "w": 0.54,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Rincón"
+    },
+    {
+     "id": "k7",
+     "t": "f",
+     "k": "island",
+     "x": 9.98,
+     "y": 1.7,
+     "w": 0.9,
+     "h": 1.34,
+     "rot": 0,
+     "label": "Barra 134×90"
+    },
+    {
+     "id": "k8",
+     "t": "f",
+     "k": "counter",
+     "x": 9.98,
+     "y": 2.44,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Lavavaj. 60"
+    },
+    {
+     "id": "k9",
+     "t": "f",
+     "k": "chair",
+     "x": 10.93,
+     "y": 1.72,
+     "w": 0.4,
+     "h": 0.4,
+     "rot": 0,
+     "label": ""
+    },
+    {
+     "id": "k10",
+     "t": "f",
+     "k": "chair",
+     "x": 10.93,
+     "y": 2.17,
+     "w": 0.4,
+     "h": 0.4,
+     "rot": 0,
+     "label": ""
+    },
+    {
+     "id": "k11",
+     "t": "f",
+     "k": "chair",
+     "x": 10.93,
+     "y": 2.62,
+     "w": 0.4,
+     "h": 0.4,
+     "rot": 0,
+     "label": ""
+    },
+    {
+     "id": "s1",
+     "t": "f",
+     "k": "sofa3",
+     "x": 12.24,
+     "y": 0.81,
+     "w": 1.98,
+     "h": 0.99,
+     "rot": 0,
+     "label": "Söderhamn 3 plazas 198×99"
+    },
+    {
+     "id": "s2",
+     "t": "f",
+     "k": "sofaL",
+     "x": 14.22,
+     "y": 0.81,
+     "w": 0.93,
+     "h": 1.51,
+     "rot": 0,
+     "label": "Chaise 93×151"
+    },
+    {
+     "id": "s3",
+     "t": "f",
+     "k": "table4",
+     "x": 12.75,
+     "y": 2.15,
+     "w": 1.0,
+     "h": 0.5,
+     "rot": 0,
+     "label": "Mesa baja 100×50"
+    },
+    {
+     "id": "s4",
+     "t": "f",
+     "k": "tv",
+     "x": 12.75,
+     "y": 3.24,
+     "w": 1.6,
+     "h": 0.4,
+     "rot": 0,
+     "label": "Mueble TV 160×40"
+    },
+    {
+     "id": "s5",
+     "t": "f",
+     "k": "desk",
+     "x": 13.32,
+     "y": 5.14,
+     "w": 1.78,
+     "h": 0.65,
+     "rot": 0,
+     "label": "Sintetizadores 178×65"
+    },
+    {
+     "id": "n1",
+     "t": "w",
+     "x1": 11.37,
+     "y1": 5.86,
+     "x2": 12.05,
+     "y2": 5.86,
+     "th": 0.135
+    },
+    {
+     "id": "n2",
+     "t": "d",
+     "x": 12.05,
+     "y": 5.86,
+     "w": 0.7,
+     "rot": 0,
+     "flip": true
+    },
+    {
+     "id": "n3",
+     "t": "w",
+     "x1": 12.75,
+     "y1": 5.86,
+     "x2": 15.162,
+     "y2": 5.86,
+     "th": 0.135
+    },
+    {
+     "id": "n4",
+     "t": "r",
+     "name": "Dormitorio 2 (armario)",
+     "x": 11.42,
+     "y": 5.93,
+     "w": 0.6,
+     "h": 2.4
+    },
+    {
+     "id": "n5",
+     "t": "w",
+     "x1": 12.04,
+     "y1": 5.93,
+     "x2": 12.04,
+     "y2": 8.33,
+     "th": 0.04
+    },
+    {
+     "id": "n6",
+     "t": "w",
+     "x1": 11.42,
+     "y1": 8.33,
+     "x2": 12.04,
+     "y2": 8.33,
+     "th": 0.04
+    },
+    {
+     "id": "o1",
+     "t": "w",
+     "x1": 12.83,
+     "y1": 3.67,
+     "x2": 15.162,
+     "y2": 3.67,
+     "th": 0.06
+    },
+    {
+     "id": "o2",
+     "t": "w",
+     "x1": 12.83,
+     "y1": 3.64,
+     "x2": 12.83,
+     "y2": 4.2,
+     "th": 0.06
+    },
+    {
+     "id": "o3",
+     "t": "d",
+     "x": 12.83,
+     "y": 4.2,
+     "w": 0.8,
+     "rot": 90,
+     "flip": false
+    },
+    {
+     "id": "o4",
+     "t": "w",
+     "x1": 12.83,
+     "y1": 5.0,
+     "x2": 12.83,
+     "y2": 5.86,
+     "th": 0.06
+    },
+    {
+     "id": "o5",
+     "t": "r",
+     "name": "Oficina acristalada",
+     "x": 12.86,
+     "y": 3.7,
+     "w": 2.3,
+     "h": 2.09
+    },
+    {
+     "id": "o6",
+     "t": "r",
+     "name": "Salón + cocina (paso al dormitorio 2)",
+     "x": 11.42,
+     "y": 3.64,
+     "w": 1.38,
+     "h": 2.15
+    }
+   ],
+   "nota": "Variante de la 9: desaparece la entrada-vestidor del dormitorio 2. Se entra directo por una puerta de 70 en su pared de arriba, desde un paso de 1,38 m que queda abierto al salón. El armario del dormitorio 2 pasa a la pared del pasillo: de obra, 240×60, parando antes del pilar de la esquina. El dormitorio 2 se queda en 8,09 m² más los 1,44 m² del armario. El fondo del salón y el armario viejo se convierten en una oficina acristalada de 2,30×2,09 (4,8 m²): mamparas de vidrio fijas, una puerta de vidrio de 80, la ventana de la fachada para la luz y el radiador dentro. Los sintetizadores van contra la pared del dormitorio 2. El mueble de TV se apoya en la mampara: conviene que ese tramo tenga un murete de 1 m con el vidrio encima, para colgar o apoyar la tele y que no se vean los cables. La cocina, la barra y los baños quedan como en la 9."
   }
  ],
  "notas": [

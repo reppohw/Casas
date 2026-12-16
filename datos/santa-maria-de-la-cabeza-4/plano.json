@@ -4980,7 +4980,7 @@
      "id": "e2",
      "t": "w",
      "x1": 11.365,
-     "y1": 4.44,
+     "y1": 5.13,
      "x2": 11.365,
      "y2": 6.11,
      "th": 0.11
@@ -5276,27 +5276,9 @@
      "label": "Sintetizadores 178×65"
     },
     {
-     "id": "n1",
-     "t": "w",
-     "x1": 11.37,
-     "y1": 5.86,
-     "x2": 12.05,
-     "y2": 5.86,
-     "th": 0.135
-    },
-    {
-     "id": "n2",
-     "t": "d",
-     "x": 12.05,
-     "y": 5.86,
-     "w": 0.7,
-     "rot": 0,
-     "flip": true
-    },
-    {
      "id": "n3",
      "t": "w",
-     "x1": 12.75,
+     "x1": 12.8,
      "y1": 5.86,
      "x2": 15.162,
      "y2": 5.86,
@@ -5381,10 +5363,46 @@
      "x": 11.42,
      "y": 3.64,
      "w": 1.38,
-     "h": 2.15
+     "h": 1.54
+    },
+    {
+     "id": "q1",
+     "t": "w",
+     "x1": 11.37,
+     "y1": 5.18,
+     "x2": 12.0,
+     "y2": 5.18,
+     "th": 0.1
+    },
+    {
+     "id": "q2",
+     "t": "d",
+     "x": 12.0,
+     "y": 5.18,
+     "w": 0.7,
+     "rot": 0,
+     "flip": true
+    },
+    {
+     "id": "q3",
+     "t": "w",
+     "x1": 12.7,
+     "y1": 5.18,
+     "x2": 12.83,
+     "y2": 5.18,
+     "th": 0.1
+    },
+    {
+     "id": "q4",
+     "t": "r",
+     "name": "Dormitorio 2 (entrada)",
+     "x": 11.42,
+     "y": 5.23,
+     "w": 1.38,
+     "h": 0.7
     }
    ],
-   "nota": "Variante de la 9: desaparece la entrada-vestidor del dormitorio 2. Se entra directo por una puerta de 70 en su pared de arriba, desde un paso de 1,38 m que queda abierto al salón. El armario del dormitorio 2 pasa a la pared del pasillo: de obra, 240×60, parando antes del pilar de la esquina. El dormitorio 2 se queda en 8,09 m² más los 1,44 m² del armario. El fondo del salón y el armario viejo se convierten en una oficina acristalada de 2,30×2,09 (4,8 m²): mamparas de vidrio fijas, una puerta de vidrio de 80, la ventana de la fachada para la luz y el radiador dentro. Los sintetizadores van contra la pared del dormitorio 2. El mueble de TV se apoya en la mampara: conviene que ese tramo tenga un murete de 1 m con el vidrio encima, para colgar o apoyar la tele y que no se vean los cables. La cocina, la barra y los baños quedan como en la 9."
+   "nota": "Variante de la 9: desaparece la entrada-vestidor del dormitorio 2. Se quita el tabique entre el distribuidor y el paso, así que baño, dormitorio 3 y dormitorio 2 salen de un mismo recibidor abierto al salón. La puerta del dormitorio 2 (70) sube a la altura del final del distribuidor, y lo que queda detrás es una pequeña entrada al dormitorio (1,38×0,70) junto al armario. El armario del dormitorio 2 pasa a la pared del pasillo: de obra, 240×60, parando antes del pilar de la esquina. El dormitorio 2 se queda en 8,09 m², más 0,97 de la entrada y 1,44 del armario. El fondo del salón y el armario viejo se convierten en una oficina acristalada de 2,30×2,09 (4,8 m²): mamparas de vidrio fijas, una puerta de vidrio de 80, la ventana de la fachada para la luz y el radiador dentro. Los sintetizadores van contra la pared del dormitorio 2. El mueble de TV se apoya en la mampara: conviene que ese tramo tenga un murete de 1 m con el vidrio encima, para colgar o apoyar la tele y que no se vean los cables. La cocina, la barra y los baños quedan como en la 9."
   }
  ],
  "notas": [

@@ -1,6 +1,6 @@
 {
   "id": "santa-maria-de-la-cabeza-4",
-  "nombre": "Paseo Sta. Mª de la Cabeza, 4º (Acacias)",
+  "nombre": "Paseo Sta. Mª de la Cabeza 72, 4ºC (Acacias)",
   "url": "https://www.idealista.com/inmueble/113293728/",
   "creado": "2026-12-14T12:18:35",
   "anuncio": {
@@ -8,7 +8,7 @@
     "tipo": "piso",
     "direccion": "Paseo de Santa María de la Cabeza",
     "calle": "SANTA MARIA DE LA CABEZA",
-    "numero": null,
+    "numero": "72",
     "barrio": "Acacias",
     "distrito": "Arganzuela",
     "precio": 549000,
@@ -53,21 +53,60 @@
     "comunidad_mes": 120,
     "comunidad_incluye_calefaccion": true,
     "ibi_anual": null,
-    "portal": null,
+    "portal": "72",
     "ruido": null,
     "derramas": null,
     "ite_iee": null,
     "sol_dic": null,
     "sol_mar": null,
     "sol_jun": null,
-    "notas": "Calefacción central sin repartidores de consumo. Recogida de basura en la puerta. Falta el número del portal para el Catastro."
+    "notas": "Calefacción central sin repartidores de consumo. Recogida de basura en la puerta. Plano del técnico (plano/plano_tecnico_SMC_72_4C.pdf): altura 2,79 m; 74,7 m² útiles (salón 29,32 · dormitorios 10,52 / 7,43 / 5,47 · cocina 5,28 · baño 3,05 · pasillo 2,67 · hall 10,94). Catastro: 99 m² de vivienda + 15 de comunes = 114."
   },
-  "catastro": {},
+  "catastro": {
+    "consultado": "2026-12-16",
+    "calle": "SANTA MARIA DE LA CABEZA",
+    "sigla": "PS",
+    "inmueble": {
+      "rc": "0625304VK4702F0021KY",
+      "direccion_catastro": "PS SANTA MARIA DE LA CABEZA 72 Es:1 Pl:04 Pt:C 28045 MADRID (MADRID)",
+      "uso": "Residencial",
+      "superficie": 114,
+      "cuota": 2.641,
+      "anio": 1957,
+      "escalera": "1",
+      "planta": "04",
+      "puerta": "C",
+      "tipo_via": "PS",
+      "via": "SANTA MARIA DE LA CABEZA",
+      "numero": "72",
+      "cp": "28045",
+      "construcciones": [
+        {
+          "uso": "VIVIENDA",
+          "superficie": 99,
+          "escalera": "1",
+          "planta": "04",
+          "puerta": "C"
+        },
+        {
+          "uso": "ELEMENTOS COMUNES",
+          "superficie": 15,
+          "escalera": null,
+          "planta": null,
+          "puerta": null
+        }
+      ],
+      "superficie_vivienda": 99,
+      "superficie_comunes": 15
+    },
+    "candidatos": [],
+    "seguro": true
+  },
   "reforma": null,
   "fotos": [],
   "plano_original": "plano/plano.jpg",
   "fuentes": {
     "anuncio": "BRIEF.md (piso de prueba)"
   },
-  "actualizado": "2026-12-15T19:19:06"
+  "actualizado": "2026-12-16T18:20:25"
 }

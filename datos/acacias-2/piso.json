@@ -1,0 +1,73 @@
+{
+  "id": "acacias-2",
+  "nombre": "Idealista 113036296, 2º exterior con terraza (Acacias)",
+  "url": "https://www.idealista.com/inmueble/113036296/",
+  "creado": "2026-12-18T15:22:10",
+  "anuncio": {
+    "titulo": "Piso en venta en Acacias",
+    "tipo": "piso",
+    "direccion": "Barrio de Acacias (calle sin confirmar)",
+    "calle": null,
+    "numero": null,
+    "barrio": "Acacias",
+    "distrito": "Arganzuela",
+    "precio": 598000,
+    "m2_construidos": 96,
+    "m2_utiles": null,
+    "habitaciones": 3,
+    "banos": 2,
+    "planta": 2,
+    "planta_texto": "Planta 2ª exterior",
+    "exterior": true,
+    "ascensor": true,
+    "anio": null,
+    "estado": null,
+    "calefaccion": null,
+    "aire": null,
+    "trastero": null,
+    "garaje": null,
+    "orientacion": null,
+    "terraza": true,
+    "conserje": null,
+    "cert_consumo_letra": null,
+    "cert_consumo": null,
+    "cert_emisiones_letra": null,
+    "cert_emisiones": null,
+    "descripcion": null,
+    "anunciante": "Engel & Völkers",
+    "tipo_anunciante": null,
+    "referencia": null,
+    "fecha": null,
+    "fecha_texto": null,
+    "precio_anterior": null,
+    "bajada_texto": null,
+    "sigla": null
+  },
+  "historial_precio": [
+    {
+      "fecha": "2026-12-18",
+      "precio": 598000
+    }
+  ],
+  "manual": {
+    "comunidad_mes": null,
+    "comunidad_incluye_calefaccion": null,
+    "ibi_anual": null,
+    "portal": null,
+    "ruido": null,
+    "derramas": null,
+    "ite_iee": null,
+    "sol_dic": null,
+    "sol_mar": null,
+    "sol_jun": null,
+    "notas": "Medidas estimadas del plano del anuncio (escala gráfica 0-5 m): salón-comedor ≈17,7 m²; terraza ≈7 m² (estrecha, 1-1,3 m de fondo); dormitorio grande con salida a terraza ≈12,5; dormitorio junto al baño ≈8,4; dormitorio junto a la cocina ≈7,9; cocina independiente ≈7,1; baño central ≈3,0; baño junto a la entrada ≈1,9; recibidor ≈2,8; pasillo largo ≈7,2 (≈1 m de ancho, unos 7 m); distribuidor ≈3,3. Total útil ≈72 m² más terraza. La cocina y dos dormitorios parecen dar al patio (el hueco con aspa del plano)."
+  },
+  "catastro": {},
+  "reforma": null,
+  "fotos": [],
+  "plano_original": "plano/plano.png",
+  "fuentes": {
+    "anuncio": "texto"
+  },
+  "actualizado": "2026-12-18T15:22:33"
+}

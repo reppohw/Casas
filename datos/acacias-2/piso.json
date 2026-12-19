@@ -36,7 +36,7 @@
     "descripcion": null,
     "anunciante": "Engel & Völkers",
     "tipo_anunciante": null,
-    "referencia": null,
+    "referencia": "W-04BLZY (Engel & Völkers)",
     "fecha": null,
     "fecha_texto": null,
     "precio_anterior": null,
@@ -69,5 +69,5 @@
   "fuentes": {
     "anuncio": "texto"
   },
-  "actualizado": "2026-12-18T15:22:33"
+  "actualizado": "2026-12-19T23:22:35"
 }

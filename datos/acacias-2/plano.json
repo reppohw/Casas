@@ -1207,7 +1207,568 @@
    }
   ]
  },
- "propuestas": [],
+ "propuestas": [
+  {
+   "id": "p1",
+   "name": "Tu idea: salón con cocina, baño en la cocina vieja y despensa",
+   "demo": [
+    "m24"
+   ],
+   "items": [
+    {
+     "id": "re3",
+     "name": "Pasillo",
+     "x": 8.408,
+     "y": 0.158,
+     "w": 5.816,
+     "h": 0.947,
+     "t": "r"
+    },
+    {
+     "id": "re4",
+     "name": "Pasillo (junto al baño)",
+     "x": 13.316,
+     "y": 1.105,
+     "w": 0.908,
+     "h": 0.882,
+     "t": "r"
+    },
+    {
+     "id": "re5",
+     "name": "Recibidor",
+     "x": 13.316,
+     "y": 1.987,
+     "w": 1.382,
+     "h": 1.697,
+     "t": "r"
+    },
+    {
+     "id": "re10",
+     "name": "Distribuidor",
+     "x": 4.553,
+     "y": 3.421,
+     "w": 1.513,
+     "h": 1.803,
+     "t": "r"
+    },
+    {
+     "id": "re11",
+     "name": "Baño",
+     "x": 6.566,
+     "y": 3.421,
+     "w": 1.711,
+     "h": 1.803,
+     "t": "r"
+    },
+    {
+     "id": "re12",
+     "name": "Baño (lavabo)",
+     "x": 6.145,
+     "y": 3.421,
+     "w": 0.421,
+     "h": 0.75,
+     "t": "r"
+    },
+    {
+     "id": "re13",
+     "name": "Dormitorio 1",
+     "x": 1.329,
+     "y": 3.684,
+     "w": 3.105,
+     "h": 3.421,
+     "t": "r"
+    },
+    {
+     "id": "re14",
+     "name": "Dormitorio 1 (armario)",
+     "x": 2.895,
+     "y": 7.105,
+     "w": 1.539,
+     "h": 0.684,
+     "t": "r"
+    },
+    {
+     "id": "re15",
+     "name": "Dormitorio 3",
+     "x": 4.553,
+     "y": 5.329,
+     "w": 3.461,
+     "h": 2.461,
+     "t": "r"
+    },
+    {
+     "id": "n1",
+     "t": "r",
+     "name": "Salón + cocina",
+     "x": 2.921,
+     "y": 0.158,
+     "w": 5.355,
+     "h": 3.145
+    },
+    {
+     "id": "n2",
+     "t": "r",
+     "name": "Salón + cocina (junto a la terraza)",
+     "x": 2.645,
+     "y": 0.947,
+     "w": 0.276,
+     "h": 2.237
+    },
+    {
+     "id": "n3",
+     "t": "r",
+     "name": "Salón + cocina (cocina)",
+     "x": 8.276,
+     "y": 1.211,
+     "w": 0.618,
+     "h": 2.092
+    },
+    {
+     "id": "n4",
+     "t": "r",
+     "name": "Dormitorio 2",
+     "x": 9.026,
+     "y": 1.211,
+     "w": 1.882,
+     "h": 3.263
+    },
+    {
+     "id": "n5",
+     "t": "r",
+     "name": "Dormitorio 2 (rincón)",
+     "x": 8.408,
+     "y": 3.434,
+     "w": 0.618,
+     "h": 1.039
+    },
+    {
+     "id": "n6",
+     "t": "r",
+     "name": "Baño grande",
+     "x": 11.013,
+     "y": 1.211,
+     "w": 2.171,
+     "h": 2.368
+    },
+    {
+     "id": "n7",
+     "t": "r",
+     "name": "Baño grande (lavadero)",
+     "x": 11.408,
+     "y": 3.579,
+     "w": 0.947,
+     "h": 0.921
+    },
+    {
+     "id": "n8",
+     "t": "r",
+     "name": "Despensa",
+     "x": 14.329,
+     "y": 0.158,
+     "w": 1.184,
+     "h": 1.684
+    },
+    {
+     "id": "w1",
+     "t": "w",
+     "x1": 8.961,
+     "y1": 1.158,
+     "x2": 8.961,
+     "y2": 3.368,
+     "th": 0.1
+    },
+    {
+     "id": "w2",
+     "t": "w",
+     "x1": 8.276,
+     "y1": 3.368,
+     "x2": 9.026,
+     "y2": 3.368,
+     "th": 0.1
+    },
+    {
+     "id": "w3",
+     "t": "w",
+     "x1": 8.342,
+     "y1": 3.303,
+     "x2": 8.342,
+     "y2": 4.763,
+     "th": 0.13
+    },
+    {
+     "id": "d1",
+     "t": "d",
+     "x": 13.579,
+     "y": 3.684,
+     "w": 0.86,
+     "rot": 0,
+     "flip": false
+    },
+    {
+     "id": "d2",
+     "t": "d",
+     "x": 14.329,
+     "y": 0.25,
+     "w": 0.65,
+     "rot": 90,
+     "flip": false
+    },
+    {
+     "id": "d3",
+     "t": "d",
+     "x": 8.289,
+     "y": 0.276,
+     "w": 0.77,
+     "rot": 90,
+     "flip": true
+    },
+    {
+     "id": "d4",
+     "t": "d",
+     "x": 10.789,
+     "y": 1.211,
+     "w": 0.79,
+     "rot": 180,
+     "flip": false
+    },
+    {
+     "id": "d5",
+     "t": "d",
+     "x": 11.053,
+     "y": 1.211,
+     "w": 0.85,
+     "rot": 0,
+     "flip": true
+    },
+    {
+     "id": "d6",
+     "t": "d",
+     "x": 5.197,
+     "y": 3.421,
+     "w": 0.76,
+     "rot": 0,
+     "flip": true
+    },
+    {
+     "id": "d7",
+     "t": "d",
+     "x": 4.434,
+     "y": 3.803,
+     "w": 0.72,
+     "rot": 90,
+     "flip": true
+    },
+    {
+     "id": "d8",
+     "t": "d",
+     "x": 6.145,
+     "y": 3.487,
+     "w": 0.64,
+     "rot": 90,
+     "flip": false
+    },
+    {
+     "id": "d9",
+     "t": "d",
+     "x": 4.697,
+     "y": 5.329,
+     "w": 0.72,
+     "rot": 0,
+     "flip": true
+    },
+    {
+     "id": "d10",
+     "t": "d",
+     "x": 2.645,
+     "y": 1.961,
+     "w": 0.58,
+     "rot": 90,
+     "flip": false
+    },
+    {
+     "id": "d11",
+     "t": "d",
+     "x": 2.645,
+     "y": 3.145,
+     "w": 0.58,
+     "rot": 270,
+     "flip": true
+    },
+    {
+     "id": "d12",
+     "t": "d",
+     "x": 1.329,
+     "y": 4.263,
+     "w": 0.6,
+     "rot": 90,
+     "flip": false
+    },
+    {
+     "id": "d13",
+     "t": "d",
+     "x": 1.329,
+     "y": 5.461,
+     "w": 0.6,
+     "rot": 270,
+     "flip": true
+    },
+    {
+     "id": "k1",
+     "t": "f",
+     "k": "fridge",
+     "x": 8.303,
+     "y": 1.231,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Frigo 60"
+    },
+    {
+     "id": "k2",
+     "t": "f",
+     "k": "counter",
+     "x": 8.303,
+     "y": 1.831,
+     "w": 0.6,
+     "h": 0.3,
+     "rot": 0,
+     "label": "Encimera 30"
+    },
+    {
+     "id": "k3",
+     "t": "f",
+     "k": "counter",
+     "x": 8.303,
+     "y": 2.131,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Placa+horno 60"
+    },
+    {
+     "id": "k4",
+     "t": "f",
+     "k": "counter",
+     "x": 8.303,
+     "y": 2.731,
+     "w": 0.6,
+     "h": 0.55,
+     "rot": 0,
+     "label": "Fregadero 55"
+    },
+    {
+     "id": "k5",
+     "t": "f",
+     "k": "island",
+     "x": 6.303,
+     "y": 1.38,
+     "w": 0.9,
+     "h": 1.8,
+     "rot": 0,
+     "label": "Isla 180×90"
+    },
+    {
+     "id": "k6",
+     "t": "f",
+     "k": "counter",
+     "x": 6.603,
+     "y": 2.3,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Lavavaj. 60"
+    },
+    {
+     "id": "k7",
+     "t": "f",
+     "k": "chair",
+     "x": 5.853,
+     "y": 1.5,
+     "w": 0.4,
+     "h": 0.4,
+     "rot": 0,
+     "label": ""
+    },
+    {
+     "id": "k8",
+     "t": "f",
+     "k": "chair",
+     "x": 5.853,
+     "y": 2.05,
+     "w": 0.4,
+     "h": 0.4,
+     "rot": 0,
+     "label": ""
+    },
+    {
+     "id": "k9",
+     "t": "f",
+     "k": "chair",
+     "x": 5.853,
+     "y": 2.6,
+     "w": 0.4,
+     "h": 0.4,
+     "rot": 0,
+     "label": ""
+    },
+    {
+     "id": "s1",
+     "t": "f",
+     "k": "sofaL",
+     "x": 2.951,
+     "y": 0.17,
+     "w": 0.93,
+     "h": 1.51,
+     "rot": 0,
+     "label": "Chaise 93×151"
+    },
+    {
+     "id": "s2",
+     "t": "f",
+     "k": "sofa3",
+     "x": 3.881,
+     "y": 0.17,
+     "w": 1.98,
+     "h": 0.99,
+     "rot": 0,
+     "label": "Söderhamn 3 plazas 198×99"
+    },
+    {
+     "id": "s3",
+     "t": "f",
+     "k": "table4",
+     "x": 4.351,
+     "y": 1.5,
+     "w": 1.0,
+     "h": 0.5,
+     "rot": 0,
+     "label": "Mesa baja 100×50"
+    },
+    {
+     "id": "s4",
+     "t": "f",
+     "k": "tv",
+     "x": 3.851,
+     "y": 2.883,
+     "w": 1.6,
+     "h": 0.4,
+     "rot": 0,
+     "label": "Mueble TV 160×40"
+    },
+    {
+     "id": "b1",
+     "t": "f",
+     "k": "shower",
+     "x": 12.364,
+     "y": 1.261,
+     "w": 0.8,
+     "h": 1.2,
+     "rot": 0,
+     "label": "Ducha 80×120"
+    },
+    {
+     "id": "b2",
+     "t": "f",
+     "k": "wc",
+     "x": 12.514,
+     "y": 3.129,
+     "w": 0.4,
+     "h": 0.65,
+     "rot": 90,
+     "label": "WC"
+    },
+    {
+     "id": "b3",
+     "t": "f",
+     "k": "sink",
+     "x": 11.033,
+     "y": 2.329,
+     "w": 0.5,
+     "h": 1.2,
+     "rot": 0,
+     "label": "Lavabo doble 120"
+    },
+    {
+     "id": "b4",
+     "t": "f",
+     "k": "wash",
+     "x": 11.458,
+     "y": 3.88,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Lavadora 60"
+    },
+    {
+     "id": "p1",
+     "t": "f",
+     "k": "shelf",
+     "x": 15.193,
+     "y": 0.178,
+     "w": 0.3,
+     "h": 1.6,
+     "rot": 0,
+     "label": "Baldas 30"
+    },
+    {
+     "id": "p2",
+     "t": "f",
+     "k": "shelf",
+     "x": 14.349,
+     "y": 1.522,
+     "w": 0.8,
+     "h": 0.3,
+     "rot": 0,
+     "label": "Baldas 30"
+    },
+    {
+     "id": "c1",
+     "t": "f",
+     "k": "bed90",
+     "x": 9.988,
+     "y": 2.15,
+     "w": 0.9,
+     "h": 1.9,
+     "rot": 0,
+     "label": "Cama 90×190"
+    },
+    {
+     "id": "c2",
+     "t": "f",
+     "k": "ward",
+     "x": 9.046,
+     "y": 2.3,
+     "w": 0.6,
+     "h": 1.0,
+     "rot": 0,
+     "label": "Armario 100×60"
+    },
+    {
+     "id": "c3",
+     "t": "f",
+     "k": "bed135",
+     "x": 3.034,
+     "y": 4.234,
+     "w": 1.35,
+     "h": 1.9,
+     "rot": 0,
+     "label": "Cama 135×190"
+    },
+    {
+     "id": "c4",
+     "t": "f",
+     "k": "bed90",
+     "x": 5.182,
+     "y": 5.839,
+     "w": 0.9,
+     "h": 1.9,
+     "rot": 0,
+     "label": "Cama 90×190"
+    }
+   ],
+   "nota": "Se tira el tabique entre el salón y el dormitorio 2, y el dormitorio cede una franja de 60 cm: ahí va la cocina, un frente de 2,1 m (frigo 60, encimera 30, placa y horno 60, fregadero 55) metido en el hueco, de modo que el salón no pierde fondo. Delante, a 1,10 m, una isla de 180×90 con el lavavajillas hacia la cocina y 3 taburetes hacia el salón para comer. Salón + cocina: unos 18,8 m². El dormitorio 2 se queda en 6,2 m² más un rincón junto a la ventana (cama de 90 y armario de 100): es el mínimo para un dormitorio sencillo. La cocina vieja pasa a baño grande de unos 6 m², con ventana al patio, ducha de 120, lavabo doble y la lavadora en el fondo; ya tiene agua y desagüe. El baño pequeño de la entrada pasa a despensa con baldas. Hay que confirmar en la visita que el tabique del salón no es de carga y dónde va la bajante de la cocina nueva (la más cercana parece la del baño central)."
+  }
+ ],
  "notas": [
   {
    "titulo": "Un pasillo largo y la cocina lejos del salón",

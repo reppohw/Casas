@@ -60,7 +60,7 @@
     "sol_dic": null,
     "sol_mar": null,
     "sol_jun": null,
-    "notas": "Medidas estimadas del plano del anuncio (escala gráfica 0-5 m): salón-comedor ≈17,7 m²; terraza ≈7 m² (estrecha, 1-1,3 m de fondo); dormitorio grande con salida a terraza ≈12,5; dormitorio junto al baño ≈8,4; dormitorio junto a la cocina ≈7,9; cocina independiente ≈7,1; baño central ≈3,0; baño junto a la entrada ≈1,9; recibidor ≈2,8; pasillo largo ≈7,2 (≈1 m de ancho, unos 7 m); distribuidor ≈3,3. Total útil ≈72 m² más terraza. La cocina y dos dormitorios parecen dar al patio (el hueco con aspa del plano)."
+    "notas": "Medidas del plano calcado (plano.json): salón-comedor 17,5 m²; dormitorio 1 11,7 (con armario, sale a la terraza); dormitorio 3 8,5; dormitorio 2 8,2; cocina 6,0; baño 3,4; baño 2 2,0; recibidor 2,4; pasillo 6,3; distribuidor 2,7. Total útil ≈68,6 m² más terraza ≈6,9 m². Referencia de la agencia W-04BLZY; dirección pendiente de la visita."
   },
   "catastro": {},
   "reforma": null,
@@ -69,5 +69,5 @@
   "fuentes": {
     "anuncio": "texto"
   },
-  "actualizado": "2026-12-19T23:22:35"
+  "actualizado": "2026-12-19T23:28:29"
 }

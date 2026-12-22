@@ -11,7 +11,7 @@
     "numero": null,
     "barrio": "Chopera",
     "distrito": "Arganzuela",
-    "precio": 545000,
+    "precio": 520000,
     "m2_construidos": 86,
     "m2_utiles": null,
     "habitaciones": 3,
@@ -39,14 +39,18 @@
     "referencia": null,
     "fecha": null,
     "fecha_texto": null,
-    "precio_anterior": null,
-    "bajada_texto": null,
+    "precio_anterior": 545000,
+    "bajada_texto": "Bajada de 545.000 a 520.000 € (diciembre 2026)",
     "sigla": "CL"
   },
   "historial_precio": [
     {
       "fecha": "2026-11-01",
       "precio": 545000
+    },
+    {
+      "fecha": "2026-12-22",
+      "precio": 520000
     }
   ],
   "manual": {
@@ -60,14 +64,14 @@
     "sol_dic": null,
     "sol_mar": null,
     "sol_jun": null,
-    "notas": "Reformado. Aire por conductos. Falta el número del portal para el Catastro."
+    "notas": "Reformado. Aire por conductos. Falta el número del portal para el Catastro. Plano nuevo del anuncio calcado (diciembre 2026): ≈64 m² útiles + terraza 2,2 m²; dormitorio 3 con vestidor y baño en suite."
   },
   "catastro": {},
   "reforma": null,
   "fotos": [],
-  "plano_original": null,
+  "plano_original": "plano/plano.png",
   "fuentes": {
     "anuncio": "BRIEF.md (piso de prueba)"
   },
-  "actualizado": "2026-12-14T12:18:35"
+  "actualizado": "2026-12-22T18:06:15"
 }

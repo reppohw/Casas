@@ -1,0 +1,1311 @@
+{
+ "version": 1,
+ "titulo": "Jaime el Conquistador, 6º",
+ "subtitulo": "≈64 m² útiles + terraza de 2,2 m²",
+ "arriba_az": null,
+ "muros": [
+  {
+   "id": "m0",
+   "p": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     10.254,
+     0.0
+    ],
+    [
+     10.254,
+     0.131
+    ],
+    [
+     0.0,
+     0.131
+    ]
+   ],
+   "ext": true
+  },
+  {
+   "id": "m1",
+   "p": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.251,
+     0.0
+    ],
+    [
+     0.251,
+     0.295
+    ],
+    [
+     0.0,
+     0.295
+    ]
+   ],
+   "ext": true
+  },
+  {
+   "id": "m2",
+   "p": [
+    [
+     0.0,
+     1.385
+    ],
+    [
+     0.251,
+     1.385
+    ],
+    [
+     0.251,
+     2.858
+    ],
+    [
+     0.0,
+     2.858
+    ]
+   ],
+   "ext": true
+  },
+  {
+   "id": "m3",
+   "p": [
+    [
+     0.0,
+     3.982
+    ],
+    [
+     0.251,
+     3.982
+    ],
+    [
+     0.251,
+     5.749
+    ],
+    [
+     0.0,
+     5.749
+    ]
+   ],
+   "ext": true
+  },
+  {
+   "id": "m4",
+   "p": [
+    [
+     0.0,
+     6.872
+    ],
+    [
+     0.251,
+     6.872
+    ],
+    [
+     0.251,
+     8.531
+    ],
+    [
+     0.0,
+     8.531
+    ]
+   ],
+   "ext": true
+  },
+  {
+   "id": "m5",
+   "p": [
+    [
+     0.0,
+     8.367
+    ],
+    [
+     7.887,
+     8.367
+    ],
+    [
+     7.887,
+     8.531
+    ],
+    [
+     0.0,
+     8.531
+    ]
+   ],
+   "ext": true
+  },
+  {
+   "id": "m6",
+   "p": [
+    [
+     7.636,
+     3.567
+    ],
+    [
+     7.887,
+     3.567
+    ],
+    [
+     7.887,
+     3.676
+    ],
+    [
+     7.636,
+     3.676
+    ]
+   ],
+   "ext": true
+  },
+  {
+   "id": "m7",
+   "p": [
+    [
+     7.636,
+     4.691
+    ],
+    [
+     7.887,
+     4.691
+    ],
+    [
+     7.887,
+     5.094
+    ],
+    [
+     7.636,
+     5.094
+    ]
+   ],
+   "ext": true
+  },
+  {
+   "id": "m8",
+   "p": [
+    [
+     7.636,
+     5.618
+    ],
+    [
+     7.887,
+     5.618
+    ],
+    [
+     7.887,
+     6.622
+    ],
+    [
+     7.636,
+     6.622
+    ]
+   ],
+   "ext": true
+  },
+  {
+   "id": "m9",
+   "p": [
+    [
+     7.636,
+     7.418
+    ],
+    [
+     7.887,
+     7.418
+    ],
+    [
+     7.887,
+     8.531
+    ],
+    [
+     7.636,
+     8.531
+    ]
+   ],
+   "ext": true
+  },
+  {
+   "id": "m10",
+   "p": [
+    [
+     7.636,
+     3.054
+    ],
+    [
+     8.378,
+     3.054
+    ],
+    [
+     8.378,
+     3.676
+    ],
+    [
+     7.636,
+     3.676
+    ]
+   ],
+   "ext": true
+  },
+  {
+   "id": "m11",
+   "p": [
+    [
+     9.381,
+     3.327
+    ],
+    [
+     10.254,
+     3.327
+    ],
+    [
+     10.254,
+     3.567
+    ],
+    [
+     9.381,
+     3.567
+    ]
+   ],
+   "ext": true
+  },
+  {
+   "id": "m12",
+   "p": [
+    [
+     10.123,
+     1.036
+    ],
+    [
+     10.254,
+     1.036
+    ],
+    [
+     10.254,
+     3.567
+    ],
+    [
+     10.123,
+     3.567
+    ]
+   ],
+   "ext": true
+  },
+  {
+   "id": "m13",
+   "p": [
+    [
+     10.123,
+     0.0
+    ],
+    [
+     10.254,
+     0.0
+    ],
+    [
+     10.254,
+     0.164
+    ],
+    [
+     10.123,
+     0.164
+    ]
+   ],
+   "ext": true
+  },
+  {
+   "id": "m14",
+   "p": [
+    [
+     -1.004,
+     0.164
+    ],
+    [
+     -0.949,
+     0.164
+    ],
+    [
+     -0.949,
+     2.596
+    ],
+    [
+     -1.004,
+     2.596
+    ]
+   ],
+   "ext": true
+  },
+  {
+   "id": "m15",
+   "p": [
+    [
+     -1.004,
+     0.164
+    ],
+    [
+     0.0,
+     0.164
+    ],
+    [
+     0.0,
+     0.218
+    ],
+    [
+     -1.004,
+     0.218
+    ]
+   ],
+   "ext": true
+  },
+  {
+   "id": "m16",
+   "p": [
+    [
+     -1.004,
+     2.542
+    ],
+    [
+     0.0,
+     2.542
+    ],
+    [
+     0.0,
+     2.596
+    ],
+    [
+     -1.004,
+     2.596
+    ]
+   ],
+   "ext": true
+  },
+  {
+   "id": "m17",
+   "p": [
+    [
+     0.251,
+     2.618
+    ],
+    [
+     3.96,
+     2.618
+    ],
+    [
+     3.96,
+     2.727
+    ],
+    [
+     0.251,
+     2.727
+    ]
+   ],
+   "ext": false
+  },
+  {
+   "id": "m18",
+   "p": [
+    [
+     0.251,
+     5.509
+    ],
+    [
+     4.222,
+     5.509
+    ],
+    [
+     4.222,
+     5.618
+    ],
+    [
+     0.251,
+     5.618
+    ]
+   ],
+   "ext": false
+  },
+  {
+   "id": "m19",
+   "p": [
+    [
+     3.96,
+     0.949
+    ],
+    [
+     4.222,
+     0.949
+    ],
+    [
+     4.222,
+     3.142
+    ],
+    [
+     3.96,
+     3.142
+    ]
+   ],
+   "ext": false
+  },
+  {
+   "id": "m20",
+   "p": [
+    [
+     3.96,
+     3.982
+    ],
+    [
+     4.222,
+     3.982
+    ],
+    [
+     4.222,
+     5.618
+    ],
+    [
+     3.96,
+     5.618
+    ]
+   ],
+   "ext": false
+  },
+  {
+   "id": "m21",
+   "p": [
+    [
+     3.949,
+     6.458
+    ],
+    [
+     4.222,
+     6.458
+    ],
+    [
+     4.222,
+     8.4
+    ],
+    [
+     3.949,
+     8.4
+    ]
+   ],
+   "ext": false
+  },
+  {
+   "id": "m22",
+   "p": [
+    [
+     5.127,
+     5.531
+    ],
+    [
+     5.236,
+     5.531
+    ],
+    [
+     5.236,
+     6.872
+    ],
+    [
+     5.127,
+     6.872
+    ]
+   ],
+   "ext": false
+  },
+  {
+   "id": "m23",
+   "p": [
+    [
+     5.127,
+     4.713
+    ],
+    [
+     5.236,
+     4.713
+    ],
+    [
+     5.236,
+     4.887
+    ],
+    [
+     5.127,
+     4.887
+    ]
+   ],
+   "ext": false
+  },
+  {
+   "id": "m24",
+   "p": [
+    [
+     5.127,
+     4.713
+    ],
+    [
+     7.636,
+     4.713
+    ],
+    [
+     7.636,
+     4.822
+    ],
+    [
+     5.127,
+     4.822
+    ]
+   ],
+   "ext": false
+  },
+  {
+   "id": "m25",
+   "p": [
+    [
+     5.236,
+     6.163
+    ],
+    [
+     7.636,
+     6.163
+    ],
+    [
+     7.636,
+     6.272
+    ],
+    [
+     5.236,
+     6.272
+    ]
+   ],
+   "ext": false
+  },
+  {
+   "id": "m26",
+   "p": [
+    [
+     6.163,
+     6.272
+    ],
+    [
+     6.262,
+     6.272
+    ],
+    [
+     6.262,
+     6.872
+    ],
+    [
+     6.163,
+     6.872
+    ]
+   ],
+   "ext": false
+  },
+  {
+   "id": "m27",
+   "p": [
+    [
+     6.163,
+     7.582
+    ],
+    [
+     6.262,
+     7.582
+    ],
+    [
+     6.262,
+     8.4
+    ],
+    [
+     6.163,
+     8.4
+    ]
+   ],
+   "ext": false
+  },
+  {
+   "id": "m28",
+   "p": [
+    [
+     7.451,
+     6.272
+    ],
+    [
+     7.636,
+     6.272
+    ],
+    [
+     7.636,
+     6.567
+    ],
+    [
+     7.451,
+     6.567
+    ]
+   ],
+   "ext": false
+  },
+  {
+   "id": "m29",
+   "p": [
+    [
+     7.145,
+     8.04
+    ],
+    [
+     7.636,
+     8.04
+    ],
+    [
+     7.636,
+     8.4
+    ],
+    [
+     7.145,
+     8.4
+    ]
+   ],
+   "ext": false
+  },
+  {
+   "id": "m30",
+   "p": [
+    [
+     7.636,
+     1.036
+    ],
+    [
+     7.865,
+     1.036
+    ],
+    [
+     7.865,
+     1.385
+    ],
+    [
+     7.636,
+     1.385
+    ]
+   ],
+   "ext": false
+  },
+  {
+   "id": "m31",
+   "p": [
+    [
+     4.222,
+     7.767
+    ],
+    [
+     6.163,
+     7.767
+    ],
+    [
+     6.163,
+     7.811
+    ],
+    [
+     4.222,
+     7.811
+    ]
+   ],
+   "ext": false
+  }
+ ],
+ "huecos": [],
+ "ventanas": [
+  {
+   "id": "V1",
+   "a": [
+    0.12,
+    0.295
+   ],
+   "b": [
+    0.12,
+    1.385
+   ],
+   "lado": -1,
+   "estancia": "Dormitorio 1 (puerta a la terraza)"
+  },
+  {
+   "id": "V2",
+   "a": [
+    0.12,
+    2.858
+   ],
+   "b": [
+    0.12,
+    3.982
+   ],
+   "lado": -1,
+   "estancia": "Dormitorio 2"
+  },
+  {
+   "id": "V3",
+   "a": [
+    0.12,
+    5.749
+   ],
+   "b": [
+    0.12,
+    6.872
+   ],
+   "lado": -1,
+   "estancia": "Dormitorio 3"
+  },
+  {
+   "id": "V4",
+   "a": [
+    7.756,
+    3.676
+   ],
+   "b": [
+    7.756,
+    4.691
+   ],
+   "lado": 1,
+   "estancia": "Salón"
+  },
+  {
+   "id": "V5",
+   "a": [
+    7.756,
+    5.094
+   ],
+   "b": [
+    7.756,
+    5.618
+   ],
+   "lado": 1,
+   "estancia": "Baño 2"
+  },
+  {
+   "id": "V6",
+   "a": [
+    7.756,
+    6.622
+   ],
+   "b": [
+    7.756,
+    7.418
+   ],
+   "lado": 1,
+   "estancia": "Baño 1"
+  },
+  {
+   "id": "V7",
+   "a": [
+    8.378,
+    3.447
+   ],
+   "b": [
+    9.381,
+    3.447
+   ],
+   "lado": 1,
+   "estancia": "Cocina"
+  }
+ ],
+ "estancias": [
+  {
+   "id": "e1",
+   "name": "Dormitorio 1",
+   "x": 0.251,
+   "y": 0.131,
+   "w": 3.709,
+   "h": 2.487
+  },
+  {
+   "id": "e2",
+   "name": "Dormitorio 2",
+   "x": 0.251,
+   "y": 2.727,
+   "w": 3.709,
+   "h": 2.782
+  },
+  {
+   "id": "e3",
+   "name": "Dormitorio 3",
+   "x": 0.251,
+   "y": 5.618,
+   "w": 3.698,
+   "h": 2.749
+  },
+  {
+   "id": "e4",
+   "name": "Dormitorio 3 (entrada)",
+   "x": 3.949,
+   "y": 5.727,
+   "w": 1.178,
+   "h": 0.731
+  },
+  {
+   "id": "e5",
+   "name": "Dormitorio 3 (paso)",
+   "x": 4.222,
+   "y": 6.458,
+   "w": 1.015,
+   "h": 0.415
+  },
+  {
+   "id": "e6",
+   "name": "Dormitorio 3 (vestidor)",
+   "x": 4.222,
+   "y": 6.872,
+   "w": 1.942,
+   "h": 0.895
+  },
+  {
+   "id": "e7",
+   "name": "Dormitorio 3 (armario)",
+   "x": 4.222,
+   "y": 7.811,
+   "w": 1.942,
+   "h": 0.556
+  },
+  {
+   "id": "e8",
+   "name": "Dormitorio 3 (armario 2)",
+   "x": 5.236,
+   "y": 6.272,
+   "w": 0.927,
+   "h": 0.6
+  },
+  {
+   "id": "e9",
+   "name": "Baño 2",
+   "x": 5.236,
+   "y": 4.822,
+   "w": 2.4,
+   "h": 1.342
+  },
+  {
+   "id": "e10",
+   "name": "Baño 1",
+   "x": 6.262,
+   "y": 6.272,
+   "w": 1.374,
+   "h": 2.094
+  },
+  {
+   "id": "e11",
+   "name": "Salón + cocina",
+   "x": 4.222,
+   "y": 1.036,
+   "w": 3.414,
+   "h": 3.676
+  },
+  {
+   "id": "e12",
+   "name": "Salón + cocina (entrada)",
+   "x": 4.222,
+   "y": 0.131,
+   "w": 5.902,
+   "h": 0.905
+  },
+  {
+   "id": "e13",
+   "name": "Salón + cocina (cocina)",
+   "x": 7.865,
+   "y": 1.036,
+   "w": 2.258,
+   "h": 2.291
+  },
+  {
+   "id": "e14",
+   "name": "Salón + cocina (paso)",
+   "x": 4.222,
+   "y": 4.713,
+   "w": 0.905,
+   "h": 0.905
+  }
+ ],
+ "sol": {},
+ "fondo": {
+  "src": "plano/plano.png",
+  "x": -1.276,
+  "y": -0.327,
+  "w": 11.672,
+  "h": 9.054,
+  "opacidad": 0.4,
+  "escala_ok": true,
+  "calibraciones": [
+   {
+    "real": 3.0,
+    "err": null
+   }
+  ]
+ },
+ "propuestas": [
+  {
+   "id": "p1",
+   "name": "Cocina lineal en la pared de la entrada, comedor en la cocina vieja",
+   "demo": [],
+   "items": [
+    {
+     "id": "re1",
+     "name": "Dormitorio 1",
+     "x": 0.251,
+     "y": 0.131,
+     "w": 3.709,
+     "h": 2.487,
+     "t": "r"
+    },
+    {
+     "id": "re2",
+     "name": "Dormitorio 2",
+     "x": 0.251,
+     "y": 2.727,
+     "w": 3.709,
+     "h": 2.782,
+     "t": "r"
+    },
+    {
+     "id": "re3",
+     "name": "Dormitorio 3",
+     "x": 0.251,
+     "y": 5.618,
+     "w": 3.698,
+     "h": 2.749,
+     "t": "r"
+    },
+    {
+     "id": "re4",
+     "name": "Dormitorio 3 (entrada)",
+     "x": 3.949,
+     "y": 5.727,
+     "w": 1.178,
+     "h": 0.731,
+     "t": "r"
+    },
+    {
+     "id": "re5",
+     "name": "Dormitorio 3 (paso)",
+     "x": 4.222,
+     "y": 6.458,
+     "w": 1.015,
+     "h": 0.415,
+     "t": "r"
+    },
+    {
+     "id": "re6",
+     "name": "Dormitorio 3 (vestidor)",
+     "x": 4.222,
+     "y": 6.872,
+     "w": 1.942,
+     "h": 0.895,
+     "t": "r"
+    },
+    {
+     "id": "re7",
+     "name": "Dormitorio 3 (armario)",
+     "x": 4.222,
+     "y": 7.811,
+     "w": 1.942,
+     "h": 0.556,
+     "t": "r"
+    },
+    {
+     "id": "re8",
+     "name": "Dormitorio 3 (armario 2)",
+     "x": 5.236,
+     "y": 6.272,
+     "w": 0.927,
+     "h": 0.6,
+     "t": "r"
+    },
+    {
+     "id": "re9",
+     "name": "Baño 2",
+     "x": 5.236,
+     "y": 4.822,
+     "w": 2.4,
+     "h": 1.342,
+     "t": "r"
+    },
+    {
+     "id": "re10",
+     "name": "Baño 1",
+     "x": 6.262,
+     "y": 6.272,
+     "w": 1.374,
+     "h": 2.094,
+     "t": "r"
+    },
+    {
+     "id": "re11",
+     "name": "Salón + cocina",
+     "x": 4.222,
+     "y": 1.036,
+     "w": 3.414,
+     "h": 3.676,
+     "t": "r"
+    },
+    {
+     "id": "re12",
+     "name": "Salón + cocina (entrada)",
+     "x": 4.222,
+     "y": 0.131,
+     "w": 5.902,
+     "h": 0.905,
+     "t": "r"
+    },
+    {
+     "id": "re13",
+     "name": "Salón + cocina (comedor)",
+     "x": 7.865,
+     "y": 1.036,
+     "w": 2.258,
+     "h": 2.291,
+     "t": "r"
+    },
+    {
+     "id": "re14",
+     "name": "Salón + cocina (paso)",
+     "x": 4.222,
+     "y": 4.713,
+     "w": 0.905,
+     "h": 0.905,
+     "t": "r"
+    },
+    {
+     "id": "d1",
+     "t": "d",
+     "x": 10.123,
+     "y": 0.164,
+     "w": 0.84,
+     "rot": 90,
+     "flip": true
+    },
+    {
+     "id": "d2",
+     "t": "d",
+     "x": 3.96,
+     "y": 0.164,
+     "w": 0.78,
+     "rot": 90,
+     "flip": true
+    },
+    {
+     "id": "d3",
+     "t": "d",
+     "x": 3.96,
+     "y": 3.185,
+     "w": 0.8,
+     "rot": 90,
+     "flip": true
+    },
+    {
+     "id": "d4",
+     "t": "d",
+     "x": 5.051,
+     "y": 5.727,
+     "w": 0.73,
+     "rot": 180,
+     "flip": false
+    },
+    {
+     "id": "d5",
+     "t": "d",
+     "x": 5.236,
+     "y": 4.887,
+     "w": 0.6,
+     "rot": 90,
+     "flip": false
+    },
+    {
+     "id": "k1",
+     "t": "f",
+     "k": "fridge",
+     "x": 5.3,
+     "y": 0.141,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Frigo 60"
+    },
+    {
+     "id": "k2",
+     "t": "f",
+     "k": "counter",
+     "x": 5.9,
+     "y": 0.141,
+     "w": 0.45,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Encimera 45"
+    },
+    {
+     "id": "k3",
+     "t": "f",
+     "k": "counter",
+     "x": 6.35,
+     "y": 0.141,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Placa 60"
+    },
+    {
+     "id": "k4",
+     "t": "f",
+     "k": "counter",
+     "x": 6.95,
+     "y": 0.141,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Fregadero 60"
+    },
+    {
+     "id": "k5",
+     "t": "f",
+     "k": "ward",
+     "x": 9.478,
+     "y": 1.066,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Horno + despensa 60"
+    },
+    {
+     "id": "s1",
+     "t": "f",
+     "k": "sofaL",
+     "x": 5.15,
+     "y": 1.9,
+     "w": 0.93,
+     "h": 1.51,
+     "rot": 0,
+     "label": "Chaise 93×151"
+    },
+    {
+     "id": "s2",
+     "t": "f",
+     "k": "sofa3",
+     "x": 6.08,
+     "y": 1.9,
+     "w": 1.98,
+     "h": 0.99,
+     "rot": 0,
+     "label": "Söderhamn 3 plazas 198×99"
+    },
+    {
+     "id": "s3",
+     "t": "f",
+     "k": "table4",
+     "x": 6.6,
+     "y": 3.15,
+     "w": 1.0,
+     "h": 0.5,
+     "rot": 0,
+     "label": "Mesa baja 100×50"
+    },
+    {
+     "id": "s4",
+     "t": "f",
+     "k": "tv",
+     "x": 6.0,
+     "y": 4.293,
+     "w": 1.6,
+     "h": 0.4,
+     "rot": 0,
+     "label": "Mueble TV 160×40"
+    },
+    {
+     "id": "t1",
+     "t": "f",
+     "k": "table4",
+     "x": 8.4,
+     "y": 1.85,
+     "w": 1.2,
+     "h": 0.8,
+     "rot": 0,
+     "label": "Mesa 120×80"
+    },
+    {
+     "id": "t2",
+     "t": "f",
+     "k": "chair",
+     "x": 8.55,
+     "y": 1.42,
+     "w": 0.4,
+     "h": 0.4,
+     "rot": 0,
+     "label": ""
+    },
+    {
+     "id": "t3",
+     "t": "f",
+     "k": "chair",
+     "x": 9.15,
+     "y": 1.42,
+     "w": 0.4,
+     "h": 0.4,
+     "rot": 0,
+     "label": ""
+    },
+    {
+     "id": "t4",
+     "t": "f",
+     "k": "chair",
+     "x": 8.55,
+     "y": 2.68,
+     "w": 0.4,
+     "h": 0.4,
+     "rot": 0,
+     "label": ""
+    },
+    {
+     "id": "t5",
+     "t": "f",
+     "k": "chair",
+     "x": 9.15,
+     "y": 2.68,
+     "w": 0.4,
+     "h": 0.4,
+     "rot": 0,
+     "label": ""
+    },
+    {
+     "id": "b1",
+     "t": "f",
+     "k": "bed90",
+     "x": 0.271,
+     "y": 1.418,
+     "w": 1.9,
+     "h": 0.9,
+     "rot": 0,
+     "label": "Cama 90×190"
+    },
+    {
+     "id": "b2",
+     "t": "f",
+     "k": "bed90",
+     "x": 0.271,
+     "y": 4.582,
+     "w": 1.9,
+     "h": 0.9,
+     "rot": 0,
+     "label": "Cama 90×190"
+    },
+    {
+     "id": "b3",
+     "t": "f",
+     "k": "bed150",
+     "x": 1.342,
+     "y": 6.349,
+     "w": 1.5,
+     "h": 2.0,
+     "rot": 0,
+     "label": "Cama 150×200"
+    }
+   ],
+   "nota": "Se quita la cocina en pasillo, que hoy obliga a entrar en casa por la cocina. La cocina nueva va contra la pared de la entrada: un frente de 2,25 m (frigo 60, encimera 45, placa 60, fregadero 60) que acaba junto a la bajante que ya hay, así que el desagüe queda a mano. Delante queda un pasillo de 1,17 m hasta el respaldo del sofá, que sirve a la vez de zona de trabajo y de paso desde la puerta. En la cocina vieja, que conserva su ventana, va el comedor: mesa de 120×80 para 4, y junto a la puerta una columna de 60 con el horno y despensa. El Söderhamn completo (291×99, chaise de 151) cabe de cara a la tele, que va en la pared del baño 2, a 1,42 m del sofá; a su izquierda quedan 0,93 m de paso a los dormitorios 2 y 3 y al baño 2. Ojo: la cocina nueva no tiene ventana propia (esa pared no tiene huecos), así que la campana tiene que sacar humos al exterior o por la bajante de ventilación; hay que comprobarlo en la visita, igual que si el cuadrado oscuro junto a la cocina es una bajante o un pilar."
+  }
+ ],
+ "notas": [
+  {
+   "titulo": "Se entra por la cocina",
+   "texto": "Calcado del plano nuevo del anuncio, que ya está reformado: unos 64 m² útiles más una terraza de 2,2 m² que sale del dormitorio 1. Las medidas cuadran con las del plano: salón-cocina 23,9 (24,44 en el plano), dormitorio 3 14,8, dormitorio 2 10,3, dormitorio 1 9,2 y baños de 3,2 y 2,9.\n\nLa cocina es un pasillo de 2,3 m entre la puerta de casa y el salón: se entra a la vivienda por ella, y la franja de 0,9 m por la que se llega al salón ocupa 5,3 m². El dormitorio 3 tiene un vestidor y el baño 1 dentro (en suite). No hay pasillo: a los dormitorios 1 y 2 y al baño 2 se entra desde el salón, así que el lado de los dormitorios del salón tiene que quedar libre para pasar."
+  }
+ ],
+ "origen": "Plano del anuncio (Re Design / La Casa Agency, escala gráfica de 3 m) girado y calcado a escala; medidas aproximadas, ±5 cm."
+}

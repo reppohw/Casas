@@ -936,7 +936,7 @@
  "propuestas": [
   {
    "id": "p2",
-   "name": "Tu esbozo: salón en el dormitorio 1, comedor junto a la cocina, dormitorio 1 en los baños",
+   "name": "Tu esbozo: salón en el dormitorio 1, cocina en U junto al comedor, dormitorio 1 en los baños",
    "demo": [
     "m19",
     "m25",
@@ -1028,7 +1028,7 @@
     {
      "id": "n5",
      "t": "r",
-     "name": "Salón + cocina (despensa)",
+     "name": "Salón + cocina (cocina, bajo el aseo)",
      "x": 9.3,
      "y": 2.09,
      "w": 0.823,
@@ -1219,7 +1219,7 @@
      "t": "f",
      "k": "fridge",
      "x": 7.03,
-     "y": 2.45,
+     "y": 1.04,
      "w": 0.6,
      "h": 0.6,
      "rot": 0,
@@ -1229,15 +1229,26 @@
      "id": "k2",
      "t": "f",
      "k": "counter",
+     "x": 7.03,
+     "y": 1.64,
+     "w": 0.6,
+     "h": 1.42,
+     "rot": 0,
+     "label": "Encimera 142"
+    },
+    {
+     "id": "k3",
+     "t": "f",
+     "k": "counter",
      "x": 7.64,
      "y": 2.45,
      "w": 0.74,
      "h": 0.6,
      "rot": 0,
-     "label": "Placa 60 + encimera"
+     "label": "Placa 60"
     },
     {
-     "id": "k3",
+     "id": "k4",
      "t": "f",
      "k": "counter",
      "x": 8.38,
@@ -1248,7 +1259,7 @@
      "label": ""
     },
     {
-     "id": "k4",
+     "id": "k5",
      "t": "f",
      "k": "counter",
      "x": 8.56,
@@ -1259,15 +1270,37 @@
      "label": "Fregadero 80"
     },
     {
-     "id": "k5",
+     "id": "k6",
      "t": "f",
-     "k": "ward",
-     "x": 9.42,
-     "y": 2.88,
-     "w": 0.66,
-     "h": 0.45,
+     "k": "counter",
+     "x": 9.36,
+     "y": 2.73,
+     "w": 0.76,
+     "h": 0.6,
      "rot": 0,
-     "label": "Despensa 66×45"
+     "label": "Encimera 76"
+    },
+    {
+     "id": "k7",
+     "t": "f",
+     "k": "counter",
+     "x": 9.52,
+     "y": 2.09,
+     "w": 0.6,
+     "h": 0.64,
+     "rot": 0,
+     "label": "Encimera"
+    },
+    {
+     "id": "k8",
+     "t": "f",
+     "k": "counter",
+     "x": 8.65,
+     "y": 1.04,
+     "w": 0.65,
+     "h": 1.01,
+     "rot": 0,
+     "label": "Encimera 100"
     },
     {
      "id": "a5",
@@ -1295,8 +1328,8 @@
      "id": "s1",
      "t": "f",
      "k": "sofaL",
-     "x": 2.48,
-     "y": 1.11,
+     "x": 0.55,
+     "y": 0.131,
      "w": 0.93,
      "h": 1.51,
      "rot": 0,
@@ -1306,52 +1339,41 @@
      "id": "s2",
      "t": "f",
      "k": "sofa3",
-     "x": 0.5,
-     "y": 1.63,
+     "x": 1.48,
+     "y": 0.131,
      "w": 1.98,
      "h": 0.99,
      "rot": 0,
      "label": "Söderhamn 3 plazas 198×99"
     },
     {
-     "id": "s3",
-     "t": "f",
-     "k": "table4",
-     "x": 1.1,
-     "y": 0.95,
-     "w": 0.8,
-     "h": 0.4,
-     "rot": 0,
-     "label": "Mesa baja 80×40"
-    },
-    {
      "id": "s4",
      "t": "f",
      "k": "tv",
-     "x": 0.7,
-     "y": 0.14,
+     "x": 1.65,
+     "y": 2.22,
      "w": 1.6,
-     "h": 0.2,
+     "h": 0.4,
      "rot": 0,
-     "label": "TV colgada + balda 160×20"
+     "label": "Mueble TV 160×40"
     },
     {
      "id": "t1",
      "t": "f",
-     "k": "table6",
-     "x": 5.3,
-     "y": 1.5,
-     "w": 1.6,
-     "h": 0.9,
+     "k": "table4",
+     "x": 5.24,
+     "y": 1.3,
+     "w": 1.2,
+     "h": 1.2,
      "rot": 0,
-     "label": "Mesa 160×90"
+     "label": "Mesa 120×120"
     },
     {
      "id": "t2",
      "t": "f",
      "k": "chair",
-     "x": 5.45,
-     "y": 1.07,
+     "x": 5.35,
+     "y": 0.9,
      "w": 0.4,
      "h": 0.4,
      "rot": 0,
@@ -1361,8 +1383,8 @@
      "id": "t3",
      "t": "f",
      "k": "chair",
-     "x": 5.9,
-     "y": 1.07,
+     "x": 5.95,
+     "y": 0.9,
      "w": 0.4,
      "h": 0.4,
      "rot": 0,
@@ -1372,8 +1394,8 @@
      "id": "t4",
      "t": "f",
      "k": "chair",
-     "x": 6.45,
-     "y": 1.07,
+     "x": 5.35,
+     "y": 2.5,
      "w": 0.4,
      "h": 0.4,
      "rot": 0,
@@ -1383,30 +1405,8 @@
      "id": "t5",
      "t": "f",
      "k": "chair",
-     "x": 5.45,
-     "y": 2.45,
-     "w": 0.4,
-     "h": 0.4,
-     "rot": 0,
-     "label": ""
-    },
-    {
-     "id": "t6",
-     "t": "f",
-     "k": "chair",
-     "x": 5.9,
-     "y": 2.45,
-     "w": 0.4,
-     "h": 0.4,
-     "rot": 0,
-     "label": ""
-    },
-    {
-     "id": "t7",
-     "t": "f",
-     "k": "chair",
-     "x": 6.45,
-     "y": 2.45,
+     "x": 5.95,
+     "y": 2.5,
      "w": 0.4,
      "h": 0.4,
      "rot": 0,
@@ -1479,7 +1479,7 @@
      "label": "Cama 150×200"
     }
    ],
-   "nota": "Se quita el tabique del dormitorio 1 y pasa a ser el salón, con salida a la terraza: el Söderhamn completo contra la pared del dormitorio 2 y la tele colgada en la pared de enfrente, con una balda de 20 cm. Del borde del sofá a la pantalla hay 1,4 m: con la tele colgada, sin mueble, es suficiente para una de 50-55 pulgadas. El comedor va junto a la cocina, en el centro: mesa de 160×90 para 6, con la cocina a un paso. La cocina va seguida a lo largo de la fachada: columna de frigo y horno junto al baño, placa de 60 delante del pilar y fregadero de 80 bajo la ventana; detrás del aseo, sin tapar la ventana, una despensa de 66×45 de puerta a techo. La mesa hace de encimera extra. Por la izquierda del comedor quedan 0,93 m de paso al baño nuevo, a los dormitorios 2 y 3 y al dormitorio 1. El baño nuevo (3,7 m², con ventana) ocupa el fondo del antiguo salón. El dormitorio 1 nuevo junta los dos baños, el armario 2, el vestidor y el armario de 2 m: unos 9,6 m² con dos ventanas y cama de 135; el dormitorio 3 solo pierde su baño y el vestidor (11,5 m²). El aseo, de 0,8×0,95 m con puerta corredera, va junto a la entrada. Hay que llevar los desagües de los baños nuevos a la bajante (la columna oscura de la cocina, si lo es)."
+   "nota": "Se quita el tabique del dormitorio 1 y pasa a ser el salón: el Söderhamn de espaldas a la fachada de la entrada, con la chaise hacia la terraza, y la tele en la pared del dormitorio 2. Del frente del sofá al mueble de la tele quedan 1,1 m, y desde la punta de la chaise 0,58 m. Ojo: la chaise queda a 30 cm de la puerta de la terraza; para salir cómodo habría que ponerla en el otro extremo. Comedor en el centro con mesa cuadrada de 120 para 4 (6 abriendo una extensible), pegado a la cocina. Cocina en U con 1 m de paso: a la izquierda la columna de frigo y horno y 1,4 m de encimera (de espaldas al comedor), al fondo la placa y el fregadero bajo la ventana, y a la derecha encimera contra el aseo y en todo el hueco que queda debajo de él. Unos 5,5 m de encimera en total. Por la izquierda del comedor queda el paso al baño nuevo y a los dormitorios. El baño nuevo (3,7 m², con ventana) ocupa el fondo del antiguo salón. El dormitorio 1 nuevo junta los dos baños, el armario 2, el vestidor y el armario de 2 m: unos 9,6 m² con dos ventanas y cama de 135; el dormitorio 3 se queda en 11,5 m². Aseo de 0,8×0,95 m con puerta corredera junto a la entrada. Hay que llevar los desagües de los baños nuevos a la bajante (la columna oscura de la cocina, si lo es)."
   }
  ],
  "notas": [

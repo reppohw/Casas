@@ -1223,7 +1223,7 @@
      "w": 0.6,
      "h": 0.6,
      "rot": 0,
-     "label": "Frigo + horno 60"
+     "label": "Frigo 60"
     },
     {
      "id": "k2",
@@ -1232,75 +1232,75 @@
      "x": 7.03,
      "y": 1.64,
      "w": 0.6,
-     "h": 1.42,
+     "h": 0.81,
      "rot": 0,
-     "label": "Encimera 142"
+     "label": "Encimera 81"
     },
     {
      "id": "k3",
      "t": "f",
      "k": "counter",
-     "x": 7.64,
+     "x": 7.03,
      "y": 2.45,
-     "w": 0.74,
+     "w": 1.45,
      "h": 0.6,
      "rot": 0,
-     "label": "Placa 60"
+     "label": "Encimera en L"
     },
     {
      "id": "k4",
      "t": "f",
      "k": "counter",
-     "x": 8.38,
-     "y": 2.73,
-     "w": 0.18,
-     "h": 0.6,
-     "rot": 0,
-     "label": ""
-    },
-    {
-     "id": "k5",
-     "t": "f",
-     "k": "counter",
-     "x": 8.56,
-     "y": 2.73,
+     "x": 8.48,
+     "y": 2.45,
      "w": 0.8,
      "h": 0.6,
      "rot": 0,
      "label": "Fregadero 80"
     },
     {
+     "id": "k5",
+     "t": "f",
+     "k": "counter",
+     "x": 9.28,
+     "y": 2.45,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Lavavajillas 60"
+    },
+    {
      "id": "k6",
      "t": "f",
      "k": "counter",
-     "x": 9.36,
-     "y": 2.73,
-     "w": 0.76,
+     "x": 9.88,
+     "y": 2.45,
+     "w": 0.24,
      "h": 0.6,
      "rot": 0,
-     "label": "Encimera 76"
+     "label": ""
     },
     {
      "id": "k7",
      "t": "f",
      "k": "counter",
-     "x": 9.52,
-     "y": 2.09,
+     "x": 8.7,
+     "y": 1.04,
      "w": 0.6,
-     "h": 0.64,
+     "h": 0.4,
      "rot": 0,
-     "label": "Encimera"
+     "label": "Encimera 40"
     },
     {
      "id": "k8",
      "t": "f",
      "k": "counter",
-     "x": 8.65,
-     "y": 1.04,
-     "w": 0.65,
-     "h": 1.01,
+     "x": 8.7,
+     "y": 1.44,
+     "w": 0.6,
+     "h": 0.6,
      "rot": 0,
-     "label": "Encimera 100"
+     "label": "Placa + horno debajo"
     },
     {
      "id": "a5",
@@ -1479,7 +1479,7 @@
      "label": "Cama 150×200"
     }
    ],
-   "nota": "Se quita el tabique del dormitorio 1 y pasa a ser el salón: el Söderhamn de espaldas a la fachada de la entrada, con la chaise hacia la terraza, y la tele en la pared del dormitorio 2. Del frente del sofá al mueble de la tele quedan 1,1 m, y desde la punta de la chaise 0,58 m. Ojo: la chaise queda a 30 cm de la puerta de la terraza; para salir cómodo habría que ponerla en el otro extremo. Comedor en el centro con mesa cuadrada de 120 para 4 (6 abriendo una extensible), pegado a la cocina. Cocina en U con 1 m de paso: a la izquierda la columna de frigo y horno y 1,4 m de encimera (de espaldas al comedor), al fondo la placa y el fregadero bajo la ventana, y a la derecha encimera contra el aseo y en todo el hueco que queda debajo de él. Unos 5,5 m de encimera en total. Por la izquierda del comedor queda el paso al baño nuevo y a los dormitorios. El baño nuevo (3,7 m², con ventana) ocupa el fondo del antiguo salón. El dormitorio 1 nuevo junta los dos baños, el armario 2, el vestidor y el armario de 2 m: unos 9,6 m² con dos ventanas y cama de 135; el dormitorio 3 se queda en 11,5 m². Aseo de 0,8×0,95 m con puerta corredera junto a la entrada. Hay que llevar los desagües de los baños nuevos a la bajante (la columna oscura de la cocina, si lo es)."
+   "nota": "Se quita el tabique del dormitorio 1 y pasa a ser el salón: el Söderhamn de espaldas a la fachada de la entrada, con la chaise hacia la terraza, y la tele en la pared del dormitorio 2. Del frente del sofá al mueble de la tele quedan 1,1 m, y desde la punta de la chaise 0,58 m. Ojo: la chaise queda a 30 cm de la puerta de la terraza; para salir cómodo habría que ponerla en el otro extremo. Comedor en el centro con mesa cuadrada de 120 para 4 (6 abriendo una extensible), pegado a la cocina. Cocina en U con 1 m de paso: a la izquierda el frigo junto a la entrada y la encimera de espaldas al comedor; al fondo, con el frente recto, el fregadero bajo la ventana y el lavavajillas en el hueco de debajo del aseo; a la derecha, contra el aseo, la placa con el horno debajo, enfrente del frigo. Unos 4,5 m de encimera en total. Por la izquierda del comedor queda el paso al baño nuevo y a los dormitorios. El baño nuevo (3,7 m², con ventana) ocupa el fondo del antiguo salón. El dormitorio 1 nuevo junta los dos baños, el armario 2, el vestidor y el armario de 2 m: unos 9,6 m² con dos ventanas y cama de 135; el dormitorio 3 se queda en 11,5 m². Aseo de 0,8×0,95 m con puerta corredera junto a la entrada. Hay que llevar los desagües de los baños nuevos a la bajante (la columna oscura de la cocina, si lo es)."
   }
  ],
  "notas": [

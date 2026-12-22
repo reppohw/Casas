@@ -936,13 +936,12 @@
  "propuestas": [
   {
    "id": "p2",
-   "name": "Tu esbozo: comedor en el dormitorio 1, baño en el salón, dormitorio 1 en los baños",
+   "name": "Tu esbozo: salón en el dormitorio 1, comedor junto a la cocina, dormitorio 1 en los baños",
    "demo": [
     "m19",
     "m25",
     "m26",
-    "m27",
-    "m31"
+    "m27"
    ],
    "items": [
     {
@@ -993,7 +992,7 @@
     {
      "id": "n1",
      "t": "r",
-     "name": "Salón + cocina",
+     "name": "Salón + cocina (comedor)",
      "x": 4.222,
      "y": 1.036,
      "w": 3.414,
@@ -1002,7 +1001,7 @@
     {
      "id": "n2",
      "t": "r",
-     "name": "Salón + cocina (comedor)",
+     "name": "Salón + cocina",
      "x": 0.251,
      "y": 0.131,
      "w": 3.971,
@@ -1101,10 +1100,10 @@
     {
      "id": "n13",
      "t": "r",
-     "name": "Dormitorio 3 (vestidor)",
+     "name": "Dormitorio 1 (vestidor)",
      "x": 4.222,
      "y": 6.923,
-     "w": 1.938,
+     "w": 2.04,
      "h": 0.847
     },
     {
@@ -1128,29 +1127,11 @@
     {
      "id": "w4",
      "t": "w",
-     "x1": 5.13,
+     "x1": 4.222,
      "y1": 6.873,
-     "x2": 6.262,
+     "x2": 5.18,
      "y2": 6.873,
      "th": 0.1
-    },
-    {
-     "id": "w5",
-     "t": "w",
-     "x1": 6.21,
-     "y1": 6.873,
-     "x2": 6.21,
-     "y2": 7.83,
-     "th": 0.1
-    },
-    {
-     "id": "w6",
-     "t": "w",
-     "x1": 4.222,
-     "y1": 7.81,
-     "x2": 6.262,
-     "y2": 7.81,
-     "th": 0.08
     },
     {
      "id": "a1",
@@ -1314,8 +1295,8 @@
      "id": "s1",
      "t": "f",
      "k": "sofaL",
-     "x": 5.15,
-     "y": 1.49,
+     "x": 2.48,
+     "y": 1.11,
      "w": 0.93,
      "h": 1.51,
      "rot": 0,
@@ -1325,8 +1306,8 @@
      "id": "s2",
      "t": "f",
      "k": "sofa3",
-     "x": 6.08,
-     "y": 2.01,
+     "x": 0.5,
+     "y": 1.63,
      "w": 1.98,
      "h": 0.99,
      "rot": 0,
@@ -1336,8 +1317,8 @@
      "id": "s3",
      "t": "f",
      "k": "table4",
-     "x": 6.6,
-     "y": 1.55,
+     "x": 1.1,
+     "y": 0.95,
      "w": 0.8,
      "h": 0.4,
      "rot": 0,
@@ -1347,30 +1328,30 @@
      "id": "s4",
      "t": "f",
      "k": "tv",
-     "x": 6.2,
-     "y": 0.15,
+     "x": 0.7,
+     "y": 0.14,
      "w": 1.6,
-     "h": 0.4,
+     "h": 0.2,
      "rot": 0,
-     "label": "Mueble TV 160×40"
+     "label": "TV colgada + balda 160×20"
     },
     {
      "id": "t1",
      "t": "f",
      "k": "table6",
-     "x": 1.1,
-     "y": 0.95,
-     "w": 1.8,
+     "x": 5.75,
+     "y": 1.5,
+     "w": 1.6,
      "h": 0.9,
      "rot": 0,
-     "label": "Mesa 180×90"
+     "label": "Mesa 160×90"
     },
     {
      "id": "t2",
      "t": "f",
      "k": "chair",
-     "x": 1.25,
-     "y": 0.5,
+     "x": 5.9,
+     "y": 1.07,
      "w": 0.4,
      "h": 0.4,
      "rot": 0,
@@ -1380,8 +1361,8 @@
      "id": "t3",
      "t": "f",
      "k": "chair",
-     "x": 1.8,
-     "y": 0.5,
+     "x": 6.35,
+     "y": 1.07,
      "w": 0.4,
      "h": 0.4,
      "rot": 0,
@@ -1391,8 +1372,8 @@
      "id": "t4",
      "t": "f",
      "k": "chair",
-     "x": 2.35,
-     "y": 0.5,
+     "x": 6.9,
+     "y": 1.07,
      "w": 0.4,
      "h": 0.4,
      "rot": 0,
@@ -1402,8 +1383,8 @@
      "id": "t5",
      "t": "f",
      "k": "chair",
-     "x": 1.25,
-     "y": 1.9,
+     "x": 5.9,
+     "y": 2.45,
      "w": 0.4,
      "h": 0.4,
      "rot": 0,
@@ -1413,8 +1394,8 @@
      "id": "t6",
      "t": "f",
      "k": "chair",
-     "x": 1.8,
-     "y": 1.9,
+     "x": 6.35,
+     "y": 2.45,
      "w": 0.4,
      "h": 0.4,
      "rot": 0,
@@ -1424,8 +1405,8 @@
      "id": "t7",
      "t": "f",
      "k": "chair",
-     "x": 2.35,
-     "y": 1.9,
+     "x": 6.9,
+     "y": 2.45,
      "w": 0.4,
      "h": 0.4,
      "rot": 0,
@@ -1467,13 +1448,13 @@
     {
      "id": "c1",
      "t": "f",
-     "k": "bed90",
-     "x": 5.4,
-     "y": 5.85,
+     "k": "bed135",
+     "x": 5.45,
+     "y": 5.48,
      "w": 1.9,
-     "h": 0.9,
+     "h": 1.35,
      "rot": 0,
-     "label": "Cama 90×190"
+     "label": "Cama 135×190"
     },
     {
      "id": "c2",
@@ -1498,7 +1479,7 @@
      "label": "Cama 150×200"
     }
    ],
-   "nota": "Se quita el tabique del dormitorio 1: pasa a comedor de 6 (mesa de 180×90) con salida a la terraza. El salón queda en el centro, con el Söderhamn completo de espaldas al baño nuevo y la tele en la pared de la entrada, a 1,47 m; entre los dos pasa el camino desde la puerta (0,95 m). A la izquierda del sofá queda un paso de 0,93 m a los dormitorios 2 y 3, al baño y al dormitorio 1. El baño nuevo ocupa el fondo del salón (2,44×1,50 = 3,7 m²), con la ventana de esa fachada: ducha de 120×80, inodoro y lavabo de 60. El dormitorio 1 nuevo junta los dos baños y el armario del dormitorio 3: unos 7,6 m² con dos ventanas, cama de 90 y el armario de 2 m ya hecho. El dormitorio 3 se queda sin baño propio pero conserva el vestidor. La cocina se queda donde está, abierta: columna de frigo y horno junto al aseo, y bajo la ventana fregadero de 60, encimera de 48 y placa de 60, con 1 m de paso delante; es pequeña (1,7 m de encimera). El aseo, de 0,8×1,1 m con puerta corredera, va pegado a la pared de la entrada y no llega a la ventana. Ojo: el comedor queda en la otra punta de la cocina (unos 5 m). Hay que mover los desagües de los dos baños: el baño nuevo puede ir a la bajante de la columna oscura de la cocina."
+   "nota": "Se quita el tabique del dormitorio 1 y pasa a ser el salón, con salida a la terraza: el Söderhamn completo contra la pared del dormitorio 2 y la tele colgada en la pared de enfrente, con una balda de 20 cm. Del borde del sofá a la pantalla hay 1,4 m: con la tele colgada, sin mueble, es suficiente para una de 50-55 pulgadas. El comedor va junto a la cocina, en el centro: mesa de 160×90 para 6, con la cocina a un paso. La cocina sigue pequeña (columna de frigo y horno, fregadero 60, encimera 48 y placa 60) y la mesa hace de encimera extra. Por la izquierda del comedor quedan 0,93 m de paso al baño nuevo, a los dormitorios 2 y 3 y al dormitorio 1. El baño nuevo (3,7 m², con ventana) ocupa el fondo del antiguo salón. El dormitorio 1 nuevo junta los dos baños, el armario 2, el vestidor y el armario de 2 m: unos 9,6 m² con dos ventanas y cama de 135; el dormitorio 3 solo pierde su baño y el vestidor (11,5 m²). El aseo, de 0,8×1,1 m con puerta corredera, va junto a la entrada. Hay que llevar los desagües de los baños nuevos a la bajante (la columna oscura de la cocina, si lo es)."
   }
  ],
  "notas": [

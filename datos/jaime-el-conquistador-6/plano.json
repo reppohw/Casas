@@ -1022,26 +1022,26 @@
      "name": "Salón + cocina (cocina)",
      "x": 7.636,
      "y": 1.036,
-     "w": 1.624,
-     "h": 1.254
+     "w": 1.664,
+     "h": 2.018
     },
     {
      "id": "n5",
      "t": "r",
-     "name": "Salón + cocina (fregadero)",
-     "x": 7.636,
-     "y": 2.29,
-     "w": 2.487,
-     "h": 0.76
+     "name": "Salón + cocina (despensa)",
+     "x": 9.3,
+     "y": 2.09,
+     "w": 0.823,
+     "h": 1.237
     },
     {
      "id": "n6",
      "t": "r",
      "name": "Salón + cocina (bajo la ventana)",
      "x": 8.378,
-     "y": 3.05,
-     "w": 1.745,
-     "h": 0.277
+     "y": 3.054,
+     "w": 0.922,
+     "h": 0.273
     },
     {
      "id": "n7",
@@ -1059,7 +1059,7 @@
      "x": 9.34,
      "y": 1.076,
      "w": 0.783,
-     "h": 1.134
+     "h": 0.934
     },
     {
      "id": "n9",
@@ -1139,16 +1139,16 @@
      "x1": 9.3,
      "y1": 1.036,
      "x2": 9.3,
-     "y2": 2.25,
+     "y2": 2.05,
      "th": 0.08
     },
     {
      "id": "a2",
      "t": "w",
      "x1": 9.3,
-     "y1": 2.25,
+     "y1": 2.05,
      "x2": 10.123,
-     "y2": 2.25,
+     "y2": 2.05,
      "th": 0.08
     },
     {
@@ -1218,8 +1218,8 @@
      "id": "k1",
      "t": "f",
      "k": "fridge",
-     "x": 8.66,
-     "y": 1.1,
+     "x": 7.03,
+     "y": 2.45,
      "w": 0.6,
      "h": 0.6,
      "rot": 0,
@@ -1229,52 +1229,52 @@
      "id": "k2",
      "t": "f",
      "k": "counter",
-     "x": 8.42,
-     "y": 2.69,
-     "w": 0.6,
+     "x": 7.64,
+     "y": 2.45,
+     "w": 0.74,
      "h": 0.6,
      "rot": 0,
-     "label": "Fregadero 60"
+     "label": "Placa 60 + encimera"
     },
     {
      "id": "k3",
      "t": "f",
      "k": "counter",
-     "x": 9.02,
-     "y": 2.69,
-     "w": 0.48,
+     "x": 8.38,
+     "y": 2.73,
+     "w": 0.18,
      "h": 0.6,
      "rot": 0,
-     "label": "Encimera 48"
+     "label": ""
     },
     {
      "id": "k4",
      "t": "f",
      "k": "counter",
-     "x": 9.5,
-     "y": 2.69,
-     "w": 0.6,
+     "x": 8.56,
+     "y": 2.73,
+     "w": 0.8,
      "h": 0.6,
      "rot": 0,
-     "label": "Placa 60"
+     "label": "Fregadero 80"
     },
     {
      "id": "k5",
      "t": "f",
-     "k": "counter",
-     "x": 9.5,
-     "y": 2.3,
-     "w": 0.6,
-     "h": 0.39,
+     "k": "ward",
+     "x": 9.42,
+     "y": 2.88,
+     "w": 0.66,
+     "h": 0.45,
      "rot": 0,
-     "label": "Encimera"
+     "label": "Despensa 66×45"
     },
     {
      "id": "a5",
      "t": "f",
      "k": "wc",
      "x": 9.55,
-     "y": 1.5,
+     "y": 1.33,
      "w": 0.4,
      "h": 0.65,
      "rot": 0,
@@ -1339,7 +1339,7 @@
      "id": "t1",
      "t": "f",
      "k": "table6",
-     "x": 5.75,
+     "x": 5.3,
      "y": 1.5,
      "w": 1.6,
      "h": 0.9,
@@ -1350,7 +1350,7 @@
      "id": "t2",
      "t": "f",
      "k": "chair",
-     "x": 5.9,
+     "x": 5.45,
      "y": 1.07,
      "w": 0.4,
      "h": 0.4,
@@ -1361,7 +1361,7 @@
      "id": "t3",
      "t": "f",
      "k": "chair",
-     "x": 6.35,
+     "x": 5.9,
      "y": 1.07,
      "w": 0.4,
      "h": 0.4,
@@ -1372,7 +1372,7 @@
      "id": "t4",
      "t": "f",
      "k": "chair",
-     "x": 6.9,
+     "x": 6.45,
      "y": 1.07,
      "w": 0.4,
      "h": 0.4,
@@ -1383,7 +1383,7 @@
      "id": "t5",
      "t": "f",
      "k": "chair",
-     "x": 5.9,
+     "x": 5.45,
      "y": 2.45,
      "w": 0.4,
      "h": 0.4,
@@ -1394,7 +1394,7 @@
      "id": "t6",
      "t": "f",
      "k": "chair",
-     "x": 6.35,
+     "x": 5.9,
      "y": 2.45,
      "w": 0.4,
      "h": 0.4,
@@ -1405,7 +1405,7 @@
      "id": "t7",
      "t": "f",
      "k": "chair",
-     "x": 6.9,
+     "x": 6.45,
      "y": 2.45,
      "w": 0.4,
      "h": 0.4,
@@ -1479,7 +1479,7 @@
      "label": "Cama 150×200"
     }
    ],
-   "nota": "Se quita el tabique del dormitorio 1 y pasa a ser el salón, con salida a la terraza: el Söderhamn completo contra la pared del dormitorio 2 y la tele colgada en la pared de enfrente, con una balda de 20 cm. Del borde del sofá a la pantalla hay 1,4 m: con la tele colgada, sin mueble, es suficiente para una de 50-55 pulgadas. El comedor va junto a la cocina, en el centro: mesa de 160×90 para 6, con la cocina a un paso. La cocina sigue pequeña (columna de frigo y horno, fregadero 60, encimera 48 y placa 60) y la mesa hace de encimera extra. Por la izquierda del comedor quedan 0,93 m de paso al baño nuevo, a los dormitorios 2 y 3 y al dormitorio 1. El baño nuevo (3,7 m², con ventana) ocupa el fondo del antiguo salón. El dormitorio 1 nuevo junta los dos baños, el armario 2, el vestidor y el armario de 2 m: unos 9,6 m² con dos ventanas y cama de 135; el dormitorio 3 solo pierde su baño y el vestidor (11,5 m²). El aseo, de 0,8×1,1 m con puerta corredera, va junto a la entrada. Hay que llevar los desagües de los baños nuevos a la bajante (la columna oscura de la cocina, si lo es)."
+   "nota": "Se quita el tabique del dormitorio 1 y pasa a ser el salón, con salida a la terraza: el Söderhamn completo contra la pared del dormitorio 2 y la tele colgada en la pared de enfrente, con una balda de 20 cm. Del borde del sofá a la pantalla hay 1,4 m: con la tele colgada, sin mueble, es suficiente para una de 50-55 pulgadas. El comedor va junto a la cocina, en el centro: mesa de 160×90 para 6, con la cocina a un paso. La cocina va seguida a lo largo de la fachada: columna de frigo y horno junto al baño, placa de 60 delante del pilar y fregadero de 80 bajo la ventana; detrás del aseo, sin tapar la ventana, una despensa de 66×45 de puerta a techo. La mesa hace de encimera extra. Por la izquierda del comedor quedan 0,93 m de paso al baño nuevo, a los dormitorios 2 y 3 y al dormitorio 1. El baño nuevo (3,7 m², con ventana) ocupa el fondo del antiguo salón. El dormitorio 1 nuevo junta los dos baños, el armario 2, el vestidor y el armario de 2 m: unos 9,6 m² con dos ventanas y cama de 135; el dormitorio 3 solo pierde su baño y el vestidor (11,5 m²). El aseo, de 0,8×0,95 m con puerta corredera, va junto a la entrada. Hay que llevar los desagües de los baños nuevos a la bajante (la columna oscura de la cocina, si lo es)."
   }
  ],
  "notas": [

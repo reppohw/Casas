@@ -1,0 +1,155 @@
+{
+  "id": "batalla-del-salado-16-2",
+  "nombre": "Batalla del Salado 16, 2º exterior (Palos de Moguer)",
+  "url": "https://www.idealista.com/inmueble/113375451/",
+  "creado": "2026-12-25T10:43:31",
+  "anuncio": {
+    "titulo": "Piso en venta en Calle de la Batalla del Salado, 16",
+    "tipo": "piso",
+    "direccion": "Calle de la Batalla del Salado, 16",
+    "calle": "BATALLA DEL SALADO",
+    "numero": "16",
+    "barrio": "Palos de Moguer (Arganzuela)",
+    "distrito": null,
+    "precio": 525000,
+    "m2_construidos": 97,
+    "m2_utiles": null,
+    "habitaciones": 3,
+    "banos": 2,
+    "planta": 2,
+    "planta_texto": "Planta 2ª exterior",
+    "exterior": true,
+    "ascensor": true,
+    "anio": 1975,
+    "estado": "reformado (2020)",
+    "calefaccion": "central",
+    "aire": null,
+    "trastero": null,
+    "garaje": null,
+    "orientacion": null,
+    "terraza": null,
+    "conserje": null,
+    "cert_consumo_letra": null,
+    "cert_consumo": null,
+    "cert_emisiones_letra": null,
+    "cert_emisiones": null,
+    "descripcion": null,
+    "anunciante": null,
+    "tipo_anunciante": null,
+    "referencia": null,
+    "fecha": null,
+    "fecha_texto": null,
+    "precio_anterior": null,
+    "bajada_texto": null,
+    "sigla": "CL",
+    "tipo_via": "calle"
+  },
+  "historial_precio": [
+    {
+      "fecha": "2026-12-25",
+      "precio": 525000
+    }
+  ],
+  "manual": {
+    "comunidad_mes": null,
+    "comunidad_incluye_calefaccion": null,
+    "ibi_anual": null,
+    "portal": null,
+    "ruido": null,
+    "derramas": null,
+    "ite_iee": null,
+    "sol_dic": null,
+    "sol_mar": null,
+    "sol_jun": null,
+    "notas": "Reformado íntegramente en 2020, parqué AC5, tendedero. 97 m² construidos = 85 de vivienda + 12 de comunes. Vistas a la plaza Jardín de Palestina. Visitas desde el 11/01/26. Plano calcado de la captura: ≈76 m² útiles."
+  },
+  "catastro": {
+    "consultado": "2026-12-25",
+    "calle": "BATALLA DEL SALADO",
+    "sigla": "CL",
+    "candidatos": [
+      {
+        "rc": "0928606VK4702H0022JW",
+        "numero_portal": "16",
+        "planta": "02",
+        "puerta": "B",
+        "escalera": "I",
+        "superficie": 97,
+        "superficie_vivienda": 85,
+        "superficie_comunes": 12,
+        "anio": 1975,
+        "cuota": 2.9,
+        "diferencia_m2": 0
+      },
+      {
+        "rc": "0928606VK4702H0009PK",
+        "numero_portal": "16",
+        "planta": "02",
+        "puerta": "B",
+        "escalera": "D",
+        "superficie": 92,
+        "superficie_vivienda": 79,
+        "superficie_comunes": 13,
+        "anio": 1975,
+        "cuota": 3.1,
+        "diferencia_m2": 5
+      },
+      {
+        "rc": "0928606VK4702H0008OJ",
+        "numero_portal": "16",
+        "planta": "02",
+        "puerta": "A",
+        "escalera": "D",
+        "superficie": 83,
+        "superficie_vivienda": 72,
+        "superficie_comunes": 11,
+        "anio": 1975,
+        "cuota": 2.5,
+        "diferencia_m2": 14
+      }
+    ],
+    "inmueble": {
+      "rc": "0928606VK4702H0022JW",
+      "escalera": "I",
+      "planta": "02",
+      "puerta": "B",
+      "tipo_via": "CL",
+      "via": "BATALLA DEL SALADO",
+      "numero": "16",
+      "cp": "28045",
+      "direccion_catastro": "CL BATALLA DEL SALADO 16 Es:I Pl:02 Pt:B 28045 MADRID (MADRID)",
+      "uso": "Residencial",
+      "superficie": 97,
+      "cuota": 2.9,
+      "anio": 1975,
+      "construcciones": [
+        {
+          "uso": "VIVIENDA",
+          "superficie": 85,
+          "escalera": "I",
+          "planta": "02",
+          "puerta": "B"
+        },
+        {
+          "uso": "ELEMENTOS COMUNES",
+          "superficie": 12,
+          "escalera": null,
+          "planta": null,
+          "puerta": null
+        }
+      ],
+      "superficie_vivienda": 85,
+      "superficie_comunes": 12,
+      "numero_portal": "16",
+      "diferencia_m2": 0
+    },
+    "seguro": true
+  },
+  "reforma": null,
+  "fotos": [],
+  "plano_original": "plano/plano.png",
+  "fuentes": {
+    "anuncio": "texto"
+  },
+  "actualizado": "2026-12-25T10:50:50"
+}

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<consulta_callejero xmlns="http://www.catastro.meh.es/">
+  <control>
+    <cuca>9</cuca>
+  </control>
+  <callejero>
+    <calle>
+      <loine>
+        <cp>28</cp>
+        <cm>79</cm>
+      </loine>
+      <dir>
+        <cv>46617</cv>
+        <tv>CL</tv>
+        <nv>BATALLA DE FARSALIA</nv>
+      </dir>
+    </calle>
+    <calle>
+      <loine>
+        <cp>28</cp>
+        <cm>79</cm>
+      </loine>
+      <dir>
+        <cv>10160</cv>
+        <tv>CL</tv>
+        <nv>BATALLA DE GARELLANO</nv>
+      </dir>
+    </calle>
+    <calle>
+      <loine>
+        <cp>28</cp>
+        <cm>79</cm>
+      </loine>
+      <dir>
+        <cv>46613</cv>
+        <tv>CL</tv>
+        <nv>BATALLA DE LAS TERMOPILAS</nv>
+      </dir>
+    </calle>
+    <calle>
+      <loine>
+        <cp>28</cp>
+        <cm>79</cm>
+      </loine>
+      <dir>
+        <cv>757</cv>
+        <tv>CL</tv>
+        <nv>BATALLA DE MULGBERG</nv>
+      </dir>
+    </calle>
+    <calle>
+      <loine>
+        <cp>28</cp>
+        <cm>79</cm>
+      </loine>
+      <dir>
+        <cv>758</cv>
+        <tv>CL</tv>
+        <nv>BATALLA DE OTUMBA</nv>
+      </dir>
+    </calle>
+    <calle>
+      <loine>
+        <cp>28</cp>
+        <cm>79</cm>
+      </loine>
+      <dir>
+        <cv>46612</cv>
+        <tv>CL</tv>
+        <nv>BATALLA DE SALAMINA</nv>
+      </dir>
+    </calle>
+    <calle>
+      <loine>
+        <cp>28</cp>
+        <cm>79</cm>
+      </loine>
+      <dir>
+        <cv>46615</cv>
+        <tv>CL</tv>
+        <nv>BATALLA DE TESALIA</nv>
+      </dir>
+    </calle>
+    <calle>
+      <loine>
+        <cp>28</cp>
+        <cm>79</cm>
+      </loine>
+      <dir>
+        <cv>760</cv>
+        <tv>CL</tv>
+        <nv>BATALLA DE TORRIJOS</nv>
+      </dir>
+    </calle>
+    <calle>
+      <loine>
+        <cp>28</cp>
+        <cm>79</cm>
+      </loine>
+      <dir>
+        <cv>759</cv>
+        <tv>CL</tv>
+        <nv>BATALLA DEL SALADO</nv>
+      </dir>
+    </calle>
+  </callejero>
+</consulta_callejero>

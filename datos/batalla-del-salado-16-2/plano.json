@@ -1159,7 +1159,475 @@
    }
   ]
  },
- "propuestas": [],
+ "propuestas": [
+  {
+   "id": "p1",
+   "name": "Cocina abierta al salón por el recibidor",
+   "demo": [
+    "m35",
+    "m37"
+   ],
+   "items": [
+    {
+     "id": "re1",
+     "name": "Dormitorio 1",
+     "x": 0.348,
+     "y": 1.326,
+     "w": 2.88,
+     "h": 3.533,
+     "t": "r"
+    },
+    {
+     "id": "re2",
+     "name": "Dormitorio 1 (junto a la ventana)",
+     "x": 0.576,
+     "y": 0.272,
+     "w": 2.435,
+     "h": 1.054,
+     "t": "r"
+    },
+    {
+     "id": "re3",
+     "name": "Dormitorio 1 (armario)",
+     "x": 0.348,
+     "y": 4.859,
+     "w": 2.88,
+     "h": 0.62,
+     "t": "r"
+    },
+    {
+     "id": "re4",
+     "name": "Dormitorio 2",
+     "x": 3.315,
+     "y": 0.272,
+     "w": 2.163,
+     "h": 3.446,
+     "t": "r"
+    },
+    {
+     "id": "re5",
+     "name": "Dormitorio 2 (armario)",
+     "x": 4.663,
+     "y": 3.804,
+     "w": 0.815,
+     "h": 1.283,
+     "t": "r"
+    },
+    {
+     "id": "re6",
+     "name": "Salón + cocina",
+     "x": 5.707,
+     "y": 0.022,
+     "w": 3.12,
+     "h": 5.902,
+     "t": "r"
+    },
+    {
+     "id": "re7",
+     "name": "Salón + cocina (recibidor)",
+     "x": 7.207,
+     "y": 5.924,
+     "w": 1.315,
+     "h": 4.098,
+     "t": "r"
+    },
+    {
+     "id": "re8",
+     "name": "Distribuidor",
+     "x": 3.315,
+     "y": 5.109,
+     "w": 2.391,
+     "h": 0.815,
+     "t": "r"
+    },
+    {
+     "id": "re9",
+     "name": "Distribuidor (junto a los armarios)",
+     "x": 3.315,
+     "y": 3.804,
+     "w": 1.25,
+     "h": 1.304,
+     "t": "r"
+    },
+    {
+     "id": "re10",
+     "name": "Distribuidor (junto al baño 2)",
+     "x": 3.315,
+     "y": 5.924,
+     "w": 1.522,
+     "h": 1.141,
+     "t": "r"
+    },
+    {
+     "id": "re11",
+     "name": "Baño 1",
+     "x": 0.87,
+     "y": 5.533,
+     "w": 2.304,
+     "h": 1.533,
+     "t": "r"
+    },
+    {
+     "id": "re12",
+     "name": "Dormitorio 3",
+     "x": 0.913,
+     "y": 7.152,
+     "w": 2.826,
+     "h": 2.87,
+     "t": "r"
+    },
+    {
+     "id": "re13",
+     "name": "Dormitorio 3 (junto a la puerta)",
+     "x": 3.739,
+     "y": 7.152,
+     "w": 0.587,
+     "h": 0.826,
+     "t": "r"
+    },
+    {
+     "id": "re14",
+     "name": "Dormitorio 3 (armario)",
+     "x": 3.739,
+     "y": 7.978,
+     "w": 0.587,
+     "h": 2.043,
+     "t": "r"
+    },
+    {
+     "id": "re15",
+     "name": "Baño 2",
+     "x": 4.935,
+     "y": 6.022,
+     "w": 2.174,
+     "h": 1.043,
+     "t": "r"
+    },
+    {
+     "id": "re16",
+     "name": "Salón + cocina (cocina)",
+     "x": 4.424,
+     "y": 7.598,
+     "w": 2.685,
+     "h": 2.261,
+     "t": "r"
+    },
+    {
+     "id": "re17",
+     "name": "Salón + cocina (junto a la puerta)",
+     "x": 4.663,
+     "y": 7.239,
+     "w": 2.446,
+     "h": 0.359,
+     "t": "r"
+    },
+    {
+     "id": "re18",
+     "name": "Salón + cocina (tendedero)",
+     "x": 5.913,
+     "y": 9.859,
+     "w": 0.87,
+     "h": 1.109,
+     "t": "r"
+    },
+    {
+     "id": "w1",
+     "t": "w",
+     "x1": 7.158,
+     "y1": 6.022,
+     "x2": 7.158,
+     "y2": 7.239,
+     "th": 0.1
+    },
+    {
+     "id": "d1",
+     "t": "d",
+     "x": 8.37,
+     "y": 10.022,
+     "w": 0.84,
+     "rot": 180,
+     "flip": true
+    },
+    {
+     "id": "d2",
+     "t": "d",
+     "x": 3.272,
+     "y": 4.696,
+     "w": 0.73,
+     "rot": 270,
+     "flip": false
+    },
+    {
+     "id": "d3",
+     "t": "d",
+     "x": 3.457,
+     "y": 3.717,
+     "w": 0.73,
+     "rot": 0,
+     "flip": false
+    },
+    {
+     "id": "d4",
+     "t": "d",
+     "x": 3.239,
+     "y": 5.859,
+     "w": 0.68,
+     "rot": 90,
+     "flip": true
+    },
+    {
+     "id": "d5",
+     "t": "d",
+     "x": 4.12,
+     "y": 7.109,
+     "w": 0.73,
+     "rot": 180,
+     "flip": false
+    },
+    {
+     "id": "d6",
+     "t": "d",
+     "x": 4.935,
+     "y": 7.0,
+     "w": 0.73,
+     "rot": 270,
+     "flip": true
+    },
+    {
+     "id": "k1",
+     "t": "f",
+     "k": "counter",
+     "x": 4.663,
+     "y": 7.24,
+     "w": 0.84,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Encimera"
+    },
+    {
+     "id": "k2",
+     "t": "f",
+     "k": "counter",
+     "x": 5.5,
+     "y": 7.24,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Placa + horno debajo"
+    },
+    {
+     "id": "k3",
+     "t": "f",
+     "k": "counter",
+     "x": 6.1,
+     "y": 7.24,
+     "w": 0.4,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Encimera 40"
+    },
+    {
+     "id": "k4",
+     "t": "f",
+     "k": "fridge",
+     "x": 6.5,
+     "y": 7.24,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Frigo 60"
+    },
+    {
+     "id": "k5",
+     "t": "f",
+     "k": "counter",
+     "x": 4.424,
+     "y": 7.84,
+     "w": 0.6,
+     "h": 0.46,
+     "rot": 0,
+     "label": "Encimera"
+    },
+    {
+     "id": "k6",
+     "t": "f",
+     "k": "counter",
+     "x": 4.424,
+     "y": 8.3,
+     "w": 0.6,
+     "h": 0.8,
+     "rot": 0,
+     "label": "Fregadero 80"
+    },
+    {
+     "id": "k7",
+     "t": "f",
+     "k": "counter",
+     "x": 4.424,
+     "y": 9.1,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Lavavajillas 60"
+    },
+    {
+     "id": "k8",
+     "t": "f",
+     "k": "wash",
+     "x": 5.99,
+     "y": 10.3,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Lavadora"
+    },
+    {
+     "id": "s1",
+     "t": "f",
+     "k": "sofaL",
+     "x": 5.71,
+     "y": 1.05,
+     "w": 1.51,
+     "h": 0.93,
+     "rot": 0,
+     "label": "Chaise 93×151"
+    },
+    {
+     "id": "s2",
+     "t": "f",
+     "k": "sofa3",
+     "x": 5.71,
+     "y": 1.98,
+     "w": 0.99,
+     "h": 1.98,
+     "rot": 0,
+     "label": "Söderhamn 3 plazas 198×99"
+    },
+    {
+     "id": "s3",
+     "t": "f",
+     "k": "table4",
+     "x": 6.95,
+     "y": 2.4,
+     "w": 0.5,
+     "h": 0.9,
+     "rot": 0,
+     "label": "Mesa baja"
+    },
+    {
+     "id": "s4",
+     "t": "f",
+     "k": "tv",
+     "x": 8.43,
+     "y": 1.8,
+     "w": 0.4,
+     "h": 1.6,
+     "rot": 0,
+     "label": "Mueble TV 160×40"
+    },
+    {
+     "id": "s5",
+     "t": "f",
+     "k": "arm",
+     "x": 7.6,
+     "y": 0.15,
+     "w": 0.8,
+     "h": 0.8,
+     "rot": 0,
+     "label": "Butaca junto a la ventana"
+    },
+    {
+     "id": "t1",
+     "t": "f",
+     "k": "table6",
+     "x": 7.55,
+     "y": 3.55,
+     "w": 0.8,
+     "h": 1.4,
+     "rot": 0,
+     "label": "Mesa 140×80"
+    },
+    {
+     "id": "t2",
+     "t": "f",
+     "k": "chair",
+     "x": 7.12,
+     "y": 3.8,
+     "w": 0.4,
+     "h": 0.4,
+     "rot": 0,
+     "label": ""
+    },
+    {
+     "id": "t3",
+     "t": "f",
+     "k": "chair",
+     "x": 7.12,
+     "y": 4.4,
+     "w": 0.4,
+     "h": 0.4,
+     "rot": 0,
+     "label": ""
+    },
+    {
+     "id": "t4",
+     "t": "f",
+     "k": "chair",
+     "x": 8.38,
+     "y": 3.8,
+     "w": 0.4,
+     "h": 0.4,
+     "rot": 0,
+     "label": ""
+    },
+    {
+     "id": "t5",
+     "t": "f",
+     "k": "chair",
+     "x": 8.38,
+     "y": 4.4,
+     "w": 0.4,
+     "h": 0.4,
+     "rot": 0,
+     "label": ""
+    },
+    {
+     "id": "c1",
+     "t": "f",
+     "k": "bed150",
+     "x": 0.38,
+     "y": 2.12,
+     "w": 1.9,
+     "h": 1.5,
+     "rot": 0,
+     "label": "Cama 150"
+    },
+    {
+     "id": "c2",
+     "t": "f",
+     "k": "bed90",
+     "x": 3.337,
+     "y": 0.728,
+     "w": 0.9,
+     "h": 1.9,
+     "rot": 0,
+     "label": "Cama 90"
+    },
+    {
+     "id": "c3",
+     "t": "f",
+     "k": "bed150",
+     "x": 0.924,
+     "y": 7.717,
+     "w": 1.9,
+     "h": 1.5,
+     "rot": 0,
+     "label": "Cama 150"
+    }
+   ],
+   "nota": "Se quita el tabique entre la cocina y el recibidor: la cocina, el recibidor y el salón quedan en un solo espacio de unos 31,7 m², y desde la cocina se ve el salón a 1,3 m. La cocina se queda donde está (sin tocar desagües): en L contra la pared del baño 2 (placa con horno debajo y frigo junto al recibidor) y contra la pared del dormitorio 3 (fregadero de 80 y lavavajillas); la lavadora va en el tendedero. Quedan 2 m libres en el centro. El comedor baja a la parte del salón junto al recibidor, a unos 2,5 m de la encimera: mesa de 140×80 para 4-6 contra la pared de la derecha, sin cortar el paso de la entrada al pasillo de los dormitorios (0,9 m). El Söderhamn va contra la pared del dormitorio 2, con la chaise hacia la ventana, y la tele enfrente a 1,7 m; junto al ventanal, una butaca. Al entrar a casa se ve la cocina: conviene tenerla recogida, o poner una celosía o un mueble alto junto a la puerta. El tabique que se quita es fino (no es de carga), pero hay que confirmarlo en la visita."
+  }
+ ],
  "notas": [
   {
    "titulo": "Cocina cerrada y lejos del salón",

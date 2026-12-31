@@ -456,19 +456,6 @@
    "estancia": "Salón"
   },
   {
-   "id": "V5",
-   "a": [
-    11.134,
-    3.02
-   ],
-   "b": [
-    12.024,
-    3.02
-   ],
-   "lado": -1,
-   "estancia": "Salón (fondo)"
-  },
-  {
    "id": "V6",
    "a": [
     3.668,
@@ -530,7 +517,7 @@
   },
   {
    "id": "e5",
-   "name": "Salón (fondo)",
+   "name": "Recibidor",
    "x": 8.356,
    "y": 3.093,
    "w": 3.992,
@@ -618,7 +605,7 @@
     },
     {
      "id": "re5",
-     "name": "Salón + cocina (fondo, comedor)",
+     "name": "Recibidor",
      "x": 8.356,
      "y": 3.093,
      "w": 3.992,
@@ -945,10 +932,10 @@
      "id": "s1",
      "t": "f",
      "k": "sofa3",
-     "x": 5.8,
-     "y": 0.6,
-     "w": 0.99,
-     "h": 1.98,
+     "x": 5.0,
+     "y": 2.7,
+     "w": 1.98,
+     "h": 0.99,
      "rot": 0,
      "label": "Söderhamn 198×99"
     },
@@ -956,10 +943,10 @@
      "id": "s2",
      "t": "f",
      "k": "table",
-     "x": 7.0,
-     "y": 1.25,
-     "w": 0.5,
-     "h": 0.7,
+     "x": 5.65,
+     "y": 1.85,
+     "w": 0.7,
+     "h": 0.5,
      "rot": 0,
      "label": "Mesa baja"
     },
@@ -967,30 +954,30 @@
      "id": "s3",
      "t": "f",
      "k": "tv",
-     "x": 8.16,
-     "y": 0.9,
-     "w": 0.2,
-     "h": 1.4,
+     "x": 5.3,
+     "y": 0.18,
+     "w": 1.4,
+     "h": 0.2,
      "rot": 0,
-     "label": "Tele 140"
+     "label": "Tele 140 entre ventanas"
     },
     {
      "id": "t1",
      "t": "f",
      "k": "table6",
-     "x": 9.3,
-     "y": 3.48,
-     "w": 1.6,
-     "h": 0.8,
+     "x": 7.45,
+     "y": 0.35,
+     "w": 0.8,
+     "h": 1.4,
      "rot": 0,
-     "label": "Mesa 160×80"
+     "label": "Mesa 140×80"
     },
     {
      "id": "t2",
      "t": "f",
      "k": "chair",
-     "x": 9.5,
-     "y": 3.09,
+     "x": 6.98,
+     "y": 0.55,
      "w": 0.4,
      "h": 0.4,
      "rot": 0,
@@ -1000,8 +987,8 @@
      "id": "t3",
      "t": "f",
      "k": "chair",
-     "x": 10.3,
-     "y": 3.09,
+     "x": 6.98,
+     "y": 1.2,
      "w": 0.4,
      "h": 0.4,
      "rot": 0,
@@ -1011,44 +998,22 @@
      "id": "t4",
      "t": "f",
      "k": "chair",
-     "x": 9.5,
-     "y": 4.28,
-     "w": 0.4,
-     "h": 0.4,
-     "rot": 0,
-     "label": ""
-    },
-    {
-     "id": "t5",
-     "t": "f",
-     "k": "chair",
-     "x": 10.3,
-     "y": 4.28,
-     "w": 0.4,
-     "h": 0.4,
-     "rot": 0,
-     "label": ""
-    },
-    {
-     "id": "t6",
-     "t": "f",
-     "k": "chair",
-     "x": 10.9,
-     "y": 3.68,
+     "x": 7.65,
+     "y": 1.83,
      "w": 0.4,
      "h": 0.4,
      "rot": 0,
      "label": ""
     }
    ],
-   "nota": "Se cambian de sitio cocina y baño, y cada uno queda sobre los desagües del otro, así que el agua es viable. Cocina en L donde estaba el baño, abierta al salón y al pasillo: fregadero y lavavajillas bajo la ventana, placa con horno y frigo en la pared del baño nuevo, e isla de 160×90 con 0,9-1 m de paso alrededor. Baño en la cocina vieja (9 m²), con entrada por la antigua puerta de la cocina: dos inodoros independientes de 1,0×1,0 m bajo la ventana, cada uno con su puerta (mejor correderas o abriendo hacia fuera); plato de ducha de 160×80 y mueble con dos lavabos; y al fondo el lavadero con lavadora y secadora en columna y tendedero plegable. El lavadero no tiene ventana: necesita extractor, o secadora de bomba de calor. Salón: el Söderhamn de espaldas a la isla (queda 0,9 m de paso entre los dos), mirando a la tele en la pared de la derecha. El comedor va en el brazo del fondo, con mesa de 160×80 para 5, y queda libre la franja de paso a los dormitorios. Ojo, el edificio es de 1940: es probable que algún muro interior sea de carga. El tabique entre el baño y el salón hay que confirmarlo con un arquitecto antes de contar con tirarlo."
+   "nota": "Se cambian de sitio cocina y baño, y cada uno queda sobre los desagües del otro, así que el agua es viable. Cocina en L donde estaba el baño, abierta al salón y al pasillo: fregadero y lavavajillas bajo la ventana, placa con horno y frigo en la pared del baño nuevo, e isla de 160×90 con 0,9-1 m de paso alrededor. Baño en la cocina vieja (9 m²), con entrada por la antigua puerta de la cocina: dos inodoros independientes de 1,0×1,0 m bajo la ventana, cada uno con su puerta (mejor correderas o abriendo hacia fuera); plato de ducha de 160×80 y mueble con dos lavabos; y al fondo el lavadero con lavadora y secadora en columna y tendedero plegable. El lavadero no tiene ventana: necesita extractor, o secadora de bomba de calor. Salón: el Söderhamn mirando a la tele, colgada entre las dos ventanas, y de espaldas al paso, con 0,98 m libres para ir de la entrada a los dormitorios. La mesa de 140×80 va contra la pared derecha, para 4 (5 apretados). La isla sirve también para desayunar. El brazo del fondo se queda como recibidor, con la puerta de la casa al final. Ojo, el edificio es de 1940: es probable que algún muro interior sea de carga. El tabique entre el baño y el salón hay que confirmarlo con un arquitecto antes de contar con tirarlo."
   }
  ],
  "notas": [
   {
-   "titulo": "Salón en L y baño grande",
-   "texto": "El salón y el pasillo forman una L de unos 26,6 m² con cuatro ventanas. El baño es grande (6,2 m²) y tiene ventana. La cocina es larga y estrecha (2 m), con ventana y sin abrir al salón."
+   "titulo": "Entrada por el brazo del fondo",
+   "texto": "Se entra a la casa por el fondo del brazo derecho (lo que el plano parece ventana es la puerta). Ese brazo es recibidor y pasillo; el salón son unos 18,5 m² con dos ventanas. El baño es grande (6,2 m²) y tiene ventana. La cocina es larga y estrecha (2 m), con ventana y sin abrir al salón."
   }
  ],
- "origen": "Plano esquemático de la agencia (Kason), escalado con sus propias cotas (cocina 2,06 m, dormitorio 3,27 m); medidas aproximadas, ±10 cm. Las ventanas son las que dibuja el plano."
+ "origen": "Plano esquemático de la agencia (Kason), escalado con sus propias cotas (cocina 2,06 m, dormitorio 3,27 m); medidas aproximadas, ±10 cm. La puerta de entrada está al fondo del brazo derecho."
 }

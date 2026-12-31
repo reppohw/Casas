@@ -589,7 +589,461 @@
    }
   ]
  },
- "propuestas": [],
+ "propuestas": [
+  {
+   "id": "p1",
+   "name": "Tu idea: cocina abierta donde el baño, baño doble con lavadero en la cocina vieja",
+   "demo": [
+    "m10",
+    "m11"
+   ],
+   "items": [
+    {
+     "id": "re3",
+     "name": "Salón + cocina",
+     "x": 4.243,
+     "y": 0.178,
+     "w": 4.113,
+     "h": 2.769,
+     "t": "r"
+    },
+    {
+     "id": "re4",
+     "name": "Salón + cocina (junto al pasillo)",
+     "x": 4.243,
+     "y": 2.947,
+     "w": 4.113,
+     "h": 1.725,
+     "t": "r"
+    },
+    {
+     "id": "re5",
+     "name": "Salón + cocina (fondo, comedor)",
+     "x": 8.356,
+     "y": 3.093,
+     "w": 3.992,
+     "h": 1.579,
+     "t": "r"
+    },
+    {
+     "id": "re6",
+     "name": "Pasillo",
+     "x": 2.3,
+     "y": 3.741,
+     "w": 1.943,
+     "h": 0.931,
+     "t": "r"
+    },
+    {
+     "id": "re7",
+     "name": "Dormitorio 1",
+     "x": 0.146,
+     "y": 4.955,
+     "w": 3.19,
+     "h": 3.466,
+     "t": "r"
+    },
+    {
+     "id": "re8",
+     "name": "Dormitorio 2",
+     "x": 3.466,
+     "y": 4.874,
+     "w": 2.243,
+     "h": 3.547,
+     "t": "r"
+    },
+    {
+     "id": "re9",
+     "name": "Dormitorio 3",
+     "x": 5.83,
+     "y": 4.874,
+     "w": 2.389,
+     "h": 3.547,
+     "t": "r"
+    },
+    {
+     "id": "n1",
+     "t": "r",
+     "name": "Salón + cocina (cocina)",
+     "x": 2.3,
+     "y": 0.178,
+     "w": 1.943,
+     "h": 3.562
+    },
+    {
+     "id": "n2",
+     "t": "r",
+     "name": "Baño (inodoro 1)",
+     "x": 0.146,
+     "y": 0.178,
+     "w": 1.004,
+     "h": 0.972
+    },
+    {
+     "id": "n3",
+     "t": "r",
+     "name": "Baño (inodoro 2)",
+     "x": 1.2,
+     "y": 0.178,
+     "w": 0.97,
+     "h": 0.972
+    },
+    {
+     "id": "n4",
+     "t": "r",
+     "name": "Baño",
+     "x": 0.146,
+     "y": 1.25,
+     "w": 2.024,
+     "h": 2.2
+    },
+    {
+     "id": "n5",
+     "t": "r",
+     "name": "Baño (lavadero)",
+     "x": 0.146,
+     "y": 3.55,
+     "w": 1.154,
+     "h": 1.082
+    },
+    {
+     "id": "n6",
+     "t": "r",
+     "name": "Baño (entrada)",
+     "x": 1.3,
+     "y": 3.45,
+     "w": 0.87,
+     "h": 1.182
+    },
+    {
+     "id": "w1",
+     "t": "w",
+     "x1": 0.146,
+     "y1": 1.2,
+     "x2": 0.3,
+     "y2": 1.2,
+     "th": 0.08
+    },
+    {
+     "id": "w2",
+     "t": "w",
+     "x1": 0.9,
+     "y1": 1.2,
+     "x2": 1.45,
+     "y2": 1.2,
+     "th": 0.08
+    },
+    {
+     "id": "w3",
+     "t": "w",
+     "x1": 2.05,
+     "y1": 1.2,
+     "x2": 2.17,
+     "y2": 1.2,
+     "th": 0.08
+    },
+    {
+     "id": "w4",
+     "t": "w",
+     "x1": 1.175,
+     "y1": 0.178,
+     "x2": 1.175,
+     "y2": 1.2,
+     "th": 0.08
+    },
+    {
+     "id": "w5",
+     "t": "w",
+     "x1": 0.146,
+     "y1": 3.5,
+     "x2": 1.3,
+     "y2": 3.5,
+     "th": 0.1
+    },
+    {
+     "id": "d1",
+     "t": "d",
+     "x": 0.3,
+     "y": 1.2,
+     "w": 0.6,
+     "rot": 0,
+     "flip": true
+    },
+    {
+     "id": "d2",
+     "t": "d",
+     "x": 1.45,
+     "y": 1.2,
+     "w": 0.6,
+     "rot": 0,
+     "flip": true
+    },
+    {
+     "id": "d3",
+     "t": "d",
+     "x": 2.235,
+     "y": 3.77,
+     "w": 0.65,
+     "rot": 90,
+     "flip": true
+    },
+    {
+     "id": "b1",
+     "t": "f",
+     "k": "wc",
+     "x": 0.45,
+     "y": 0.3,
+     "w": 0.4,
+     "h": 0.65,
+     "rot": 0,
+     "label": "WC"
+    },
+    {
+     "id": "b2",
+     "t": "f",
+     "k": "wc",
+     "x": 1.48,
+     "y": 0.3,
+     "w": 0.4,
+     "h": 0.65,
+     "rot": 0,
+     "label": "WC"
+    },
+    {
+     "id": "b3",
+     "t": "f",
+     "k": "shower",
+     "x": 0.15,
+     "y": 1.85,
+     "w": 0.8,
+     "h": 1.6,
+     "rot": 0,
+     "label": "Plato de ducha 160×80"
+    },
+    {
+     "id": "b4",
+     "t": "f",
+     "k": "sink",
+     "x": 1.67,
+     "y": 1.9,
+     "w": 0.5,
+     "h": 1.2,
+     "rot": 0,
+     "label": "2 lavabos 120"
+    },
+    {
+     "id": "b5",
+     "t": "f",
+     "k": "wash",
+     "x": 0.15,
+     "y": 3.95,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Lavadora+secadora"
+    },
+    {
+     "id": "b6",
+     "t": "f",
+     "k": "ward",
+     "x": 0.8,
+     "y": 3.6,
+     "w": 0.45,
+     "h": 1.0,
+     "rot": 0,
+     "label": "Tendedero"
+    },
+    {
+     "id": "k1",
+     "t": "f",
+     "k": "counter",
+     "x": 2.3,
+     "y": 0.178,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Encimera (rincón)"
+    },
+    {
+     "id": "k2",
+     "t": "f",
+     "k": "counter",
+     "x": 2.9,
+     "y": 0.178,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Lavavajillas 60"
+    },
+    {
+     "id": "k3",
+     "t": "f",
+     "k": "counter",
+     "x": 3.5,
+     "y": 0.178,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Fregadero 60"
+    },
+    {
+     "id": "k4",
+     "t": "f",
+     "k": "counter",
+     "x": 2.3,
+     "y": 0.778,
+     "w": 0.6,
+     "h": 0.62,
+     "rot": 0,
+     "label": "Encimera"
+    },
+    {
+     "id": "k5",
+     "t": "f",
+     "k": "counter",
+     "x": 2.3,
+     "y": 1.4,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Placa + horno debajo"
+    },
+    {
+     "id": "k6",
+     "t": "f",
+     "k": "counter",
+     "x": 2.3,
+     "y": 2.0,
+     "w": 0.6,
+     "h": 0.9,
+     "rot": 0,
+     "label": "Encimera 90"
+    },
+    {
+     "id": "k7",
+     "t": "f",
+     "k": "fridge",
+     "x": 2.3,
+     "y": 2.9,
+     "w": 0.6,
+     "h": 0.6,
+     "rot": 0,
+     "label": "Frigo 60"
+    },
+    {
+     "id": "k8",
+     "t": "f",
+     "k": "island",
+     "x": 3.9,
+     "y": 1.0,
+     "w": 0.9,
+     "h": 1.6,
+     "rot": 0,
+     "label": "Isla 160×90"
+    },
+    {
+     "id": "s1",
+     "t": "f",
+     "k": "sofa3",
+     "x": 5.8,
+     "y": 0.6,
+     "w": 0.99,
+     "h": 1.98,
+     "rot": 0,
+     "label": "Söderhamn 198×99"
+    },
+    {
+     "id": "s2",
+     "t": "f",
+     "k": "table",
+     "x": 7.0,
+     "y": 1.25,
+     "w": 0.5,
+     "h": 0.7,
+     "rot": 0,
+     "label": "Mesa baja"
+    },
+    {
+     "id": "s3",
+     "t": "f",
+     "k": "tv",
+     "x": 8.16,
+     "y": 0.9,
+     "w": 0.2,
+     "h": 1.4,
+     "rot": 0,
+     "label": "Tele 140"
+    },
+    {
+     "id": "t1",
+     "t": "f",
+     "k": "table6",
+     "x": 9.3,
+     "y": 3.48,
+     "w": 1.6,
+     "h": 0.8,
+     "rot": 0,
+     "label": "Mesa 160×80"
+    },
+    {
+     "id": "t2",
+     "t": "f",
+     "k": "chair",
+     "x": 9.5,
+     "y": 3.09,
+     "w": 0.4,
+     "h": 0.4,
+     "rot": 0,
+     "label": ""
+    },
+    {
+     "id": "t3",
+     "t": "f",
+     "k": "chair",
+     "x": 10.3,
+     "y": 3.09,
+     "w": 0.4,
+     "h": 0.4,
+     "rot": 0,
+     "label": ""
+    },
+    {
+     "id": "t4",
+     "t": "f",
+     "k": "chair",
+     "x": 9.5,
+     "y": 4.28,
+     "w": 0.4,
+     "h": 0.4,
+     "rot": 0,
+     "label": ""
+    },
+    {
+     "id": "t5",
+     "t": "f",
+     "k": "chair",
+     "x": 10.3,
+     "y": 4.28,
+     "w": 0.4,
+     "h": 0.4,
+     "rot": 0,
+     "label": ""
+    },
+    {
+     "id": "t6",
+     "t": "f",
+     "k": "chair",
+     "x": 10.9,
+     "y": 3.68,
+     "w": 0.4,
+     "h": 0.4,
+     "rot": 0,
+     "label": ""
+    }
+   ],
+   "nota": "Se cambian de sitio cocina y baño, y cada uno queda sobre los desagües del otro, así que el agua es viable. Cocina en L donde estaba el baño, abierta al salón y al pasillo: fregadero y lavavajillas bajo la ventana, placa con horno y frigo en la pared del baño nuevo, e isla de 160×90 con 0,9-1 m de paso alrededor. Baño en la cocina vieja (9 m²), con entrada por la antigua puerta de la cocina: dos inodoros independientes de 1,0×1,0 m bajo la ventana, cada uno con su puerta (mejor correderas o abriendo hacia fuera); plato de ducha de 160×80 y mueble con dos lavabos; y al fondo el lavadero con lavadora y secadora en columna y tendedero plegable. El lavadero no tiene ventana: necesita extractor, o secadora de bomba de calor. Salón: el Söderhamn de espaldas a la isla (queda 0,9 m de paso entre los dos), mirando a la tele en la pared de la derecha. El comedor va en el brazo del fondo, con mesa de 160×80 para 5, y queda libre la franja de paso a los dormitorios. Ojo, el edificio es de 1940: es probable que algún muro interior sea de carga. El tabique entre el baño y el salón hay que confirmarlo con un arquitecto antes de contar con tirarlo."
+  }
+ ],
  "notas": [
   {
    "titulo": "Salón en L y baño grande",

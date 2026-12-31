@@ -664,131 +664,104 @@
      "x": 0.146,
      "y": 0.178,
      "w": 2.024,
-     "h": 0.8
+     "h": 0.782
     },
     {
      "id": "n3",
      "t": "r",
-     "name": "Baño (inodoro 1)",
+     "name": "Baño",
      "x": 0.146,
-     "y": 1.05,
-     "w": 1.004,
-     "h": 0.9
-    },
-    {
-     "id": "n4",
-     "t": "r",
-     "name": "Baño (inodoro 2)",
-     "x": 0.146,
-     "y": 2.0,
-     "w": 1.004,
-     "h": 0.9
+     "y": 0.96,
+     "w": 2.024,
+     "h": 1.96
     },
     {
      "id": "n5",
      "t": "r",
-     "name": "Baño",
-     "x": 1.15,
-     "y": 0.978,
-     "w": 1.02,
-     "h": 2.902
-    },
-    {
-     "id": "n7",
-     "t": "r",
-     "name": "Baño (junto al lavabo)",
-     "x": 0.146,
-     "y": 2.9,
-     "w": 1.004,
-     "h": 0.98
-    },
-    {
-     "id": "n6",
-     "t": "r",
      "name": "Baño (lavadero)",
      "x": 0.146,
-     "y": 3.88,
-     "w": 1.004,
-     "h": 0.752
+     "y": 2.92,
+     "w": 1.034,
+     "h": 0.88
     },
     {
      "id": "n8",
      "t": "r",
      "name": "Baño (entrada)",
-     "x": 1.15,
-     "y": 3.88,
-     "w": 1.02,
-     "h": 0.752
+     "x": 1.18,
+     "y": 2.92,
+     "w": 0.99,
+     "h": 1.712
+    },
+    {
+     "id": "n6",
+     "t": "r",
+     "name": "Aseo",
+     "x": 0.146,
+     "y": 3.8,
+     "w": 1.034,
+     "h": 0.832
     },
     {
      "id": "w1",
      "t": "w",
      "x1": 0.146,
-     "y1": 1.025,
-     "x2": 1.15,
-     "y2": 1.025,
+     "y1": 2.92,
+     "x2": 1.35,
+     "y2": 2.92,
      "th": 0.08
     },
     {
      "id": "w2",
      "t": "w",
-     "x1": 0.146,
-     "y1": 1.975,
-     "x2": 1.15,
-     "y2": 1.975,
+     "x1": 2.05,
+     "y1": 2.92,
+     "x2": 2.17,
+     "y2": 2.92,
      "th": 0.08
     },
     {
      "id": "w3",
      "t": "w",
      "x1": 0.146,
-     "y1": 2.925,
-     "x2": 1.15,
-     "y2": 2.925,
+     "y1": 3.8,
+     "x2": 1.18,
+     "y2": 3.8,
      "th": 0.08
     },
     {
      "id": "w4",
      "t": "w",
-     "x1": 1.15,
-     "y1": 1.025,
-     "x2": 1.15,
-     "y2": 1.15,
+     "x1": 1.18,
+     "y1": 3.8,
+     "x2": 1.18,
+     "y2": 3.95,
      "th": 0.08
     },
     {
      "id": "w5",
      "t": "w",
-     "x1": 1.15,
-     "y1": 1.85,
-     "x2": 1.15,
-     "y2": 2.1,
-     "th": 0.08
-    },
-    {
-     "id": "w6",
-     "t": "w",
-     "x1": 1.15,
-     "y1": 2.8,
-     "x2": 1.15,
-     "y2": 2.925,
+     "x1": 1.18,
+     "y1": 4.55,
+     "x2": 1.18,
+     "y2": 4.632,
      "th": 0.08
     },
     {
      "id": "d1",
      "t": "d",
-     "x": 1.15,
-     "y": 1.15,
+     "x": 1.35,
+     "y": 2.92,
      "w": 0.7,
-     "rot": 90,
+     "rot": 0,
      "flip": false
     },
     {
      "id": "d2",
      "t": "d",
-     "x": 1.15,
-     "y": 2.1,
-     "w": 0.7,
+     "x": 1.18,
+     "y": 3.95,
+     "w": 0.6,
      "rot": 90,
      "flip": false
     },
@@ -796,18 +769,40 @@
      "id": "d3",
      "t": "d",
      "x": 2.235,
-     "y": 3.77,
+     "y": 3.86,
      "w": 0.65,
      "rot": 90,
-     "flip": true
+     "flip": false
+    },
+    {
+     "id": "b3",
+     "t": "f",
+     "k": "shower",
+     "x": 0.17,
+     "y": 0.2,
+     "w": 1.98,
+     "h": 0.74,
+     "rot": 0,
+     "label": "Plato de ducha 200×75"
+    },
+    {
+     "id": "b4",
+     "t": "f",
+     "k": "sink",
+     "x": 0.15,
+     "y": 1.1,
+     "w": 0.5,
+     "h": 1.2,
+     "rot": 0,
+     "label": "Mueble 2 lavabos 120"
     },
     {
      "id": "b1",
      "t": "f",
      "k": "wc",
-     "x": 0.2,
-     "y": 1.3,
-     "w": 0.65,
+     "x": 1.55,
+     "y": 1.05,
+     "w": 0.6,
      "h": 0.4,
      "rot": 0,
      "label": "WC"
@@ -816,41 +811,19 @@
      "id": "b2",
      "t": "f",
      "k": "wc",
-     "x": 0.2,
-     "y": 2.25,
-     "w": 0.65,
+     "x": 1.55,
+     "y": 1.7,
+     "w": 0.6,
      "h": 0.4,
      "rot": 0,
-     "label": "WC"
-    },
-    {
-     "id": "b3",
-     "t": "f",
-     "k": "shower",
-     "x": 0.17,
-     "y": 0.2,
-     "w": 1.8,
-     "h": 0.78,
-     "rot": 0,
-     "label": "Plato de ducha 180×80"
-    },
-    {
-     "id": "b4",
-     "t": "f",
-     "k": "sink",
-     "x": 1.72,
-     "y": 2.95,
-     "w": 0.45,
-     "h": 0.88,
-     "rot": 0,
-     "label": "Lavabo 90"
+     "label": "Bidé"
     },
     {
      "id": "b5",
      "t": "f",
      "k": "wash",
      "x": 0.15,
-     "y": 3.95,
+     "y": 3.0,
      "w": 0.6,
      "h": 0.6,
      "rot": 0,
@@ -861,11 +834,22 @@
      "t": "f",
      "k": "ward",
      "x": 0.78,
-     "y": 3.95,
-     "w": 0.35,
-     "h": 0.65,
+     "y": 3.0,
+     "w": 0.38,
+     "h": 0.75,
      "rot": 0,
      "label": "Tendedero"
+    },
+    {
+     "id": "b7",
+     "t": "f",
+     "k": "wc",
+     "x": 0.2,
+     "y": 4.0,
+     "w": 0.6,
+     "h": 0.4,
+     "rot": 0,
+     "label": "WC"
     },
     {
      "id": "k1",
@@ -1033,7 +1017,7 @@
      "label": ""
     }
    ],
-   "nota": "Se cambian de sitio cocina y baño, y cada uno queda sobre los desagües del otro, así que el agua es viable. Cocina en L donde estaba el baño, abierta al salón y al pasillo: fregadero y lavavajillas bajo la ventana, placa con horno y frigo en la pared del baño nuevo, e isla de 160×90 con 0,9-1 m de paso alrededor. Baño en la cocina vieja (9 m²), con entrada por la antigua puerta de la cocina. Bajo la ventana va el plato de ducha de 180×80, a todo lo ancho. Debajo, contra la pared izquierda, los dos inodoros independientes (1,0×0,9 m cada uno), con puertas de 70 que abren hacia fuera, a un paso de 1 m. Enfrente del paso no va nada, para que no se estreche. Después, un lavabo de 90 en la pared derecha y, al fondo a la izquierda, el lavadero con lavadora y secadora en columna y tendedero plegable. No caben dos lavabos sin estrechar el paso a menos de 0,9 m. El lavadero no tiene ventana: necesita extractor, o una secadora de bomba de calor. Salón: el Söderhamn mirando a la tele, colgada entre las dos ventanas, y de espaldas al paso, con 0,98 m libres para ir de la entrada a los dormitorios. La mesa de 140×80 va contra la pared derecha, para 4 (5 apretados). La isla sirve también para desayunar. El brazo del fondo se queda como recibidor, con la puerta de la casa al final. Ojo, el edificio es de 1940: es probable que algún muro interior sea de carga. El tabique entre el baño y el salón hay que confirmarlo con un arquitecto antes de contar con tirarlo."
+   "nota": "Se cambian de sitio cocina y baño, y cada uno queda sobre los desagües del otro, así que el agua es viable. Cocina en L donde estaba el baño, abierta al salón y al pasillo: fregadero y lavavajillas bajo la ventana, placa con horno y frigo en la pared del baño nuevo, e isla de 160×90 con 0,9-1 m de paso alrededor. Baño en la cocina vieja (9 m²), según tu esbozo. Se entra por la antigua puerta de la cocina, que pasa a abrir hacia el pasillo, a un pequeño distribuidor. Desde ahí hay tres puertas: (1) el baño principal: plato de ducha de 200×75 a todo lo ancho bajo la ventana, mueble con dos lavabos de 120 a la izquierda, e inodoro y bidé en la pared de la cocina, con 0,9 m entre ellos y el mueble; (2) el lavadero, con lavadora y secadora en columna y tendedero plegable; (3) un aseo independiente con su inodoro. Así se pueden usar a la vez el baño y el segundo inodoro. El lavadero y el aseo no tienen ventana: necesitan extractor (y la secadora, mejor de bomba de calor). Los desagües del baño, del lavadero y del aseo van todos a la bajante que ya usaba la cocina. Salón: el Söderhamn mirando a la tele, colgada entre las dos ventanas, y de espaldas al paso, con 0,98 m libres para ir de la entrada a los dormitorios. La mesa de 140×80 va contra la pared derecha, para 4 (5 apretados). La isla sirve también para desayunar. El brazo del fondo se queda como recibidor, con la puerta de la casa al final. Ojo, el edificio es de 1940: es probable que algún muro interior sea de carga. El tabique entre el baño y el salón hay que confirmarlo con un arquitecto antes de contar con tirarlo."
   }
  ],
  "notas": [
